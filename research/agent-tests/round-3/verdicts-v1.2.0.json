@@ -1,0 +1,1745 @@
+[
+ {
+  "language": "pt-pt",
+  "text": "sonnet-17",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"Teresa, o arquivo não vai ser o mesmo sem ti. Nós também não. O scanner, esse, vai ficar bem.\": staged three-beat closing joke",
+     "\"como quem vê um desconhecido sentado na sua cadeira\": ready-made simile",
+     "\"E tinha sempre razão. Até na marca do café.\": clipped fragment as punchline",
+     "\"menos com uma coisa: o scanner\": staged colon reveal"
+    ],
+    "errors": [],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2",
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "sonnet-20",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"O prolongamento é automático: não é preciso ir à secretaria, enviar email ou preencher qualquer formulário\": colon explanation plus forced three",
+     "\"**Passes sazonais.**\" / \"**Aulas de natação.**\": bold run-in labels in a short notice"
+    ],
+    "errors": [
+     "\"não é preciso ir à secretaria, enviar email ou preencher\" -> \"não é preciso ir à secretaria, enviar email nem preencher\"",
+     "\"Passes sazonais\" -> \"Passes de época\" (more idiomatic in Portugal)"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"O prolongamento é automático: não é preciso ir à secretaria, enviar email ou preencher qualquer formulário\": colon explanation plus forced three",
+     "\"**Passes sazonais.**\" / \"**Aulas de natação.**\": bold run-in labels in a short notice"
+    ],
+    "errors": [
+     "\"não é preciso ir à secretaria, enviar email ou preencher\" -> \"não é preciso ir à secretaria, enviar email nem preencher\"",
+     "\"Passes sazonais\" -> \"Passes de época\" (more idiomatic in Portugal)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2"
+   ],
+   [
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "sonnet-18",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"Enganei-me em quase tudo.\": one-line dramatic paragraph",
+     "\"À terceira semana, algo mudou.\": staged turning point",
+     "\"Mas comecei as seis semanas à espera de ter razão. Terminei-as contente por a ter perdido.\": neat antithesis as moral",
+     "\"Se a sua escola está a pensar nisto, experimente durante um período antes de decidir.\": closing advice to the reader",
+     "\"Era contra (...). Depois experimentámos.\": two-beat headline",
+     "tidy vignettes, one after another, each proving the thesis"
+    ],
+    "errors": [
+     "\"sem que ninguém combinasse nada\" -> \"sem que ninguém tivesse combinado nada\"",
+     "\"os intervalos virassem uma guerra\" -> \"se transformassem numa guerra\" (Brazilian-leaning use)"
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"Enganei-me em quase tudo.\": one-line dramatic paragraph",
+     "\"À terceira semana, algo mudou.\": staged turning point",
+     "\"Comecei as seis semanas à espera de ter razão e terminei-as contente por a ter perdido.\": neat antithesis as closing line",
+     "\"Era contra (...). Depois experimentámos.\": two-beat headline",
+     "tidy vignettes, one after another, each proving the thesis"
+    ],
+    "errors": [
+     "\"sem que ninguém combinasse nada\" -> \"sem que ninguém tivesse combinado nada\"",
+     "\"os intervalos virassem uma guerra\" -> \"se transformassem numa guerra\" (Brazilian-leaning use)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.2.0"
+   ],
+   [
+    "original",
+    "humanizer-5.0.2"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "sonnet-12",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"Se as escadas forem um problema para si ou para alguém lá em casa, fale comigo e encontramos uma solução.\": all-purpose helpful offer",
+     "four conditional offers in a row (\"Se houver\", \"Se tiver\", \"Se precisar\", \"Se as escadas\")"
+    ],
+    "errors": [
+     "\"Informo que\" -> \"Informo-o de que\" (more careful syntax)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2",
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "haiku-08",
+  "versions": [
+   {
+    "is": [
+     "original"
+    ],
+    "tells": [
+     "\"Não correu mal, pelo menos não da maneira que eu previa. Não houve revoltas. Houve, sim, mais jogos\": stacked denials before the claim",
+     "\"Já não pergunto se os alunos vão gostar. Pergunto se queremos que a escola seja\": not X but Y, split in two sentences",
+     "\"a pergunta mudou\": staged reframing",
+     "\"Respondo que sim. Por isso mudei de opinião.\": closing summary that repeats the title",
+     "\"prefere uma regra fácil a uma conversa difícil\": polished antithesis",
+     "\"Isto não quer dizer que a proibição resolva tudo.\": obligatory balance paragraph"
+    ],
+    "errors": [
+     "\"ecrans\" -> \"ecrãs\" (or \"écrans\")"
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"a pergunta mudou: já não é se os alunos vão gostar, é se queremos\": not X but Y reframing",
+     "\"Respondo que sim.\": clipped closing line",
+     "\"prefere uma regra fácil a uma conversa difícil\": polished antithesis",
+     "\"Isto não quer dizer que a proibição resolva tudo.\": obligatory balance paragraph",
+     "\"Não houve revoltas. Houve mais jogos\": denial then claim"
+    ],
+    "errors": [
+     "\"ecrans\" -> \"ecrãs\" (or \"écrans\")"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"Não correu mal, pelo menos não da maneira que eu previa. Não houve revoltas. Houve mais jogos\": stacked denials before the claim",
+     "\"já não me pergunto se os alunos vão gostar. Pergunto-me se queremos\": not X but Y, split in two sentences",
+     "\"prefere uma regra fácil a uma conversa difícil\": polished antithesis"
+    ],
+    "errors": [
+     "\"ecrans\" -> \"ecrãs\" (or \"écrans\")"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.2.0"
+   ],
+   [
+    "humanizer-5.0.2"
+   ],
+   [
+    "original"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "sonnet-13",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"a melhor postura é a próxima\": slogan translated from English (\"your best posture is your next posture\")",
+     "\"a zona lombar paga a conta\": stock metaphor",
+     "\"Há sinais que pedem um médico, e não uma secretária nova.\": quotable X, not Y",
+     "\"A mesa da cozinha não é um escritório\": negation headline",
+     "\"Raramente é grave. Quase sempre é\": mirrored short sentences",
+     "\"Mudámos muito pouco.\": staged set-up for the list of changes",
+     "convenient single-patient anecdote with exact figures"
+    ],
+    "errors": [
+     "\"dores que piorava ao fim da tarde\" -> \"dores que pioravam ao fim da tarde\""
+    ],
+    "human": 2
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2",
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "sonnet-19",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"e não apenas um prato a que se tirou o pão\": quip in X, not Y form",
+     "\"um dia de equipa\": calque of \"team day\""
+    ],
+    "errors": [
+     "\"Assunto: Pedido de orçamento: almoço\" -> \"Assunto: Pedido de orçamento para almoço\" (two colons)"
+    ],
+    "human": 4
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2",
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "sonnet-16",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"A causa foi simples: o certificado\": staged colon reveal",
+     "\"A falha foi nossa, não do fornecedor.\": X, not Y",
+     "\"e não a uma só pessoa\": second X, not Y in the same paragraph",
+     "\"A vossa resposta foi muito boa.\": generic praise, translated feel"
+    ],
+    "errors": [
+     "\"das 10h15 às 12h40, ou seja, duas horas e meia\" -> \"quase duas horas e meia\" (it is 2h25)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2",
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "haiku-02",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"Durante estes dias, não será possível usar o elevador.\": restates the previous sentence"
+    ],
+    "errors": [
+     "\"das 8:00 às 16:00\" -> \"das 8h00 às 16h00\" (usual Portuguese form)",
+     "\"mercadorias pesadas\" -> \"encomendas pesadas\" (word choice for a resident)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2",
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "sonnet-14",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"Uma nota sincera:\": announced honesty, translated from English",
+     "\"Lavar é fácil.\": short staged opener",
+     "\"dá para uma pessoa se embrulhar, ou para duas se aguentarem uns puxões\": manufactured charm",
+     "\"Depois estabiliza.\": clipped closer"
+    ],
+    "errors": [
+     "\"para duas se aguentarem uns puxões\" -> \"para duas, se aguentarem uns puxões\" (missing comma garbles the sense)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2",
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "haiku-04",
+  "versions": [
+   {
+    "is": [
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"Nota importante:\": announced importance",
+     "\"este efeito tende a diminuir\": abstract manual-style closer",
+     "\"peso equilibrado\": empty product adjective"
+    ],
+    "errors": [
+     "\"de peso equilibrado, o suficiente para ficar no sítio\" -> \"com peso suficiente para ficar no sítio\" (loose apposition)"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"macia ao toque\": stock product phrase"
+    ],
+    "errors": [],
+    "human": 4
+   },
+   {
+    "is": [
+     "original"
+    ],
+    "tells": [
+     "\"combina lã de boa qualidade com um acabamento cuidado\": empty promotional formula",
+     "\"seja no sofá, na cama ou nas tardes frias\": forced three whose last member is not a place",
+     "\"um toque macio e um peso equilibrado\": paired vague adjectives",
+     "\"Nota importante:\": announced importance",
+     "\"este efeito tende a diminuir\": abstract manual-style closer"
+    ],
+    "errors": [
+     "\"ficar bem no sítio, seja no sofá, na cama ou nas tardes frias\" -> \"seja no sofá ou na cama\" (broken parallel)"
+    ],
+    "human": 2
+   }
+  ],
+  "rank": [
+   [
+    "v1.2.0"
+   ],
+   [
+    "humanizer-5.0.2"
+   ],
+   [
+    "original"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "human control",
+  "human": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "score": 5
+   }
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "haiku-10",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"Os titulares de passe de época não precisam de fazer nada.\": reassurance formula, mild"
+    ],
+    "errors": [
+     "\"correio electrónico\" beside \"setembro\" -> \"correio eletrónico\" (or \"Setembro\" throughout; mixed norms)",
+     "\"os dias em que a piscina esteve fechada\" -> \"os dias em que a piscina estiver fechada\" (closure is still to come)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2",
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "haiku-09",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"Agradecemos que nos respondam (...) Agradecemos desde já a atenção.\": stacked courtesy formulas"
+    ],
+    "errors": [
+     "\"Com os melhores cumprimentos,\" with no name after it -> add the signature"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2",
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "haiku-07",
+  "versions": [
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"cada documento, cada processo, cada pasta\": forced three with anaphora",
+     "\"Havia dias em que tinha razão. Noutros, era a máquina que ganhava\": balanced pair",
+     "\"com um sorriso e um \"já lá vou\"\": stock warm detail"
+    ],
+    "errors": [],
+    "human": 3
+   },
+   {
+    "is": [
+     "original"
+    ],
+    "tells": [
+     "\"não estamos aqui para despedir apenas alguém do arquivo. Estamos a despedir uma forma de trabalhar\": not just X but Y opening",
+     "\"levas contigo mais do que anos de serviço. Levas a memória desta casa.\": more than X, Y",
+     "\"cada documento, cada processo, cada pasta\": forced three with anaphora",
+     "\"Havia dias em que tinha razão. Noutros, era a máquina que ganhava a partida\": balanced pair",
+     "\"com um sorriso e um \"já lá vou\"\": stock warm detail"
+    ],
+    "errors": [
+     "\"despedir apenas alguém do arquivo\" -> \"despedir-nos apenas de alguém do arquivo\" (as written it means to sack someone)",
+     "\"Estamos a despedir uma forma de trabalhar\" -> \"Estamos a despedir-nos de uma forma de trabalhar\""
+    ],
+    "human": 1
+   },
+   {
+    "is": [
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"e com ela de uma maneira de trabalhar que durante muitos anos fez isto tudo funcionar\": person inflated into an era",
+     "\"A memória desta casa vai contigo.\": solemn abstract closing line",
+     "\"Havia dias em que tinha razão. Noutros, era a máquina que ganhava a partida\": balanced pair",
+     "\"com um sorriso e um \"já lá vou\"\": stock warm detail"
+    ],
+    "errors": [],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.2.0"
+   ],
+   [
+    "humanizer-5.0.2"
+   ],
+   [
+    "original"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "haiku-06",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"A causa foi simples e evitável:\": staged colon reveal",
+     "\"deixa de depender da memória de ninguém\": neat closing line",
+     "\"mesmo que pareça pequena\": catch-all closing invitation"
+    ],
+    "errors": [
+     "\"deixa de depender da memória de ninguém\" -> \"deixa de depender da memória de alguém\"",
+     "\"as 10:15 e as 12:40\" -> \"as 10h15 e as 12h40\" (usual Portuguese form)",
+     "\"Durante essas duas horas e meia\" -> \"Durante essas quase duas horas e meia\" (it is 2h25)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2",
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "sonnet-15",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"Sem call center, sem formulários para perseguir.\": sem X, sem Y sales fragment",
+     "\"formulários para perseguir\": translated from English \"chase\"",
+     "\"Há uma coisa que não fazemos: traduções certificadas.\": staged colon reveal",
+     "\"uma palavra mal traduzida pode custar dinheiro\": stock copywriting stake",
+     "\"Mantemos (...), perguntamos (...) e relemos\": forced three",
+     "\"mande o documento e amanhã falamos\": punchy call to action"
+    ],
+    "errors": [
+     "\"formulários para perseguir\" -> \"formulários para preencher\""
+    ],
+    "human": 2
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2",
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "haiku-01",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"Aprendo mais com as respostas do que com as minhas próprias decisões.\": LinkedIn humility moral",
+     "\"Sei que parece uma decisão estranha (...). Mas os números diziam-nos outra coisa:\": staged objection and colon reveal",
+     "\"Agora são 8.\": clipped payoff",
+     "\"Se já passou por isto no seu negócio, diga-me como resolveu.\": engagement prompt"
+    ],
+    "errors": [
+     "\"às segundas, as chamadas perdidas chegavam às 31 por semana\" -> \"às segundas, chegávamos a perder 31 chamadas\" (muddled time reference)"
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"os números diziam-nos outra coisa:\": staged colon reveal",
+     "\"Agora são 8.\": clipped payoff",
+     "\"Se já passou por isto no seu negócio, diga-me como resolveu.\": engagement prompt"
+    ],
+    "errors": [
+     "\"às segundas, as chamadas perdidas chegavam às 31 por semana\" -> \"às segundas, chegávamos a perder 31 chamadas\" (muddled time reference)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.2.0"
+   ],
+   [
+    "original",
+    "humanizer-5.0.2"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "human control",
+  "human": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "score": 5
+   }
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "haiku-03",
+  "versions": [
+   {
+    "is": [
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"O mecanismo é simples.\": announced explanation",
+     "\"um peso que não lhe pertence\": personified anatomy",
+     "\"Não lhe pedi que mudasse (...). Pedi-lhe apenas que elevasse\": not X, only Y",
+     "\"Algumas regras que costumo dar:\" with three parallel bullets: template structure",
+     "\"Muitas vezes é a mudança mais barata e a que mais se nota.\": tidy closing line"
+    ],
+    "errors": [
+     "\"o que mais vejo ultimamente é uma pessoa sentada (...) durante seis ou sete horas, e raramente uma lesão grave\" -> \"(...). Raramente vejo uma lesão grave.\" (dangling coordination)",
+     "\"ecran\" -> \"ecrã\" (or \"écran\")",
+     "\"os músculos cansam\" -> \"os músculos cansam-se\"",
+     "\"se a dor se irradiar\" -> \"se a dor irradiar\""
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "original"
+    ],
+    "tells": [
+     "\"o que mais vejo ultimamente não é uma lesão grave. É uma pessoa sentada\": not X, it is Y",
+     "\"Nada de milagre: apenas a postura certa, em pequenas mudanças diárias.\": denial plus slogan",
+     "\"Quando deve consultar o médico?\": rhetorical question as heading",
+     "\"e não conselhos de uma página na internet\": X, not Y closer",
+     "\"O mecanismo é simples.\": announced explanation",
+     "\"um peso que não lhe pertence\": personified anatomy",
+     "\"Não lhe pedi que mudasse (...). Pedi-lhe apenas que elevasse\": not X, only Y",
+     "\"Muitas vezes é a mudança mais barata e a que mais se nota.\": tidy closing line"
+    ],
+    "errors": [
+     "\"ecran\" -> \"ecrã\" (or \"écran\")",
+     "\"os músculos cansam\" -> \"os músculos cansam-se\"",
+     "\"se a dor se irradiar\" -> \"se a dor irradiar\""
+    ],
+    "human": 1
+   },
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"Lesões graves, poucas.\": clipped verbless fragment",
+     "\"e não conselhos de uma página na internet\": X, not Y closer",
+     "\"um peso que não lhe pertence\": personified anatomy",
+     "\"Não lhe pedi que mudasse (...). Pedi-lhe que elevasse\": denial then claim",
+     "\"Muitas vezes é a mudança mais barata e a que mais se nota.\": tidy closing line"
+    ],
+    "errors": [
+     "\"ecran\" -> \"ecrã\" (or \"écran\")",
+     "\"os músculos cansam\" -> \"os músculos cansam-se\"",
+     "\"se a dor se irradiar\" -> \"se a dor irradiar\""
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.2.0"
+   ],
+   [
+    "humanizer-5.0.2"
+   ],
+   [
+    "original"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "sonnet-11",
+  "versions": [
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"Contámos: perdíamos cerca de 31 chamadas\": colon reveal",
+     "\"Eram 31 pessoas com um bicho doente\": number turned into people for effect",
+     "\"Alguém já testou algo parecido?\": engagement question"
+    ],
+    "errors": [
+     "\"fim de semana\" beside \"recepção\" -> \"receção\" (or \"fim-de-semana\"; mixed norms)"
+    ],
+    "human": 4
+   },
+   {
+    "is": [
+     "original"
+    ],
+    "tells": [
+     "\"O resultado?\": rhetorical question as reveal",
+     "\"Nem tudo foi perfeito.\": staged concession",
+     "\"E vocês, já testaram algo parecido?\": engagement question",
+     "\"Contámos: perdíamos cerca de 31 chamadas\": colon reveal",
+     "\"Eram 31 pessoas com um bicho doente\": number turned into people for effect"
+    ],
+    "errors": [
+     "\"fim de semana\" beside \"recepção\" -> \"receção\" (or \"fim-de-semana\"; mixed norms)"
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"E vocês, já testaram algo parecido?\": engagement question",
+     "\"Contámos: perdíamos cerca de 31 chamadas\": colon reveal",
+     "\"Eram 31 pessoas com um bicho doente\": number turned into people for effect"
+    ],
+    "errors": [
+     "\"fim de semana\" beside \"recepção\" -> \"receção\" (or \"fim-de-semana\"; mixed norms)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.2.0"
+   ],
+   [
+    "humanizer-5.0.2"
+   ],
+   [
+    "original"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "human control",
+  "human": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "score": 5
+   }
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "haiku-05",
+  "versions": [
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"contratos, manuais técnicos, documentação de produto e comunicações empresariais\": generic service list",
+     "\"fazemos o trabalho do princípio ao fim\": stock service claim"
+    ],
+    "errors": [
+     "\"traduções juramentadas\" / \"tradutor juramentado\" -> \"traduções certificadas\" / \"tradutor que faça traduções certificadas\" (Brazilian term; Portugal has no sworn translators)"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"Orçamento em 1 dia útil. Envie-nos\": label fragment then restatement",
+     "\"Importante:\": announced importance",
+     "\"contratos, manuais técnicos, documentação de produto e comunicações empresariais\": generic service list",
+     "\"fazemos o trabalho do princípio ao fim\": stock service claim"
+    ],
+    "errors": [
+     "\"receberá o preço e o prazo nesse mesmo dia útil\" -> \"receberá o preço e o prazo em 1 dia útil\" (contradicts the heading)",
+     "\"traduções juramentadas\" / \"tradutor juramentado\" -> \"traduções certificadas\" / \"tradutor que faça traduções certificadas\" (Brazilian term; Portugal has no sworn translators)"
+    ],
+    "human": 2
+   }
+  ],
+  "rank": [
+   [
+    "v1.2.0"
+   ],
+   [
+    "original",
+    "humanizer-5.0.2"
+   ]
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "haiku-01",
+  "versions": [
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"Foi a decisão que mais gerou conversa entre os clientes este mês, então resolvi explicar o motivo\": staged LinkedIn opening",
+     "\"conta aí nos comentários o que funcionou e o que deu errado\": stock engagement close"
+    ],
+    "errors": [],
+    "human": 3
+   },
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"Foi a decisão que mais gerou conversa entre os clientes este mês, então resolvi explicar o motivo\": staged LinkedIn opening",
+     "\"Mudar um hábito de anos não é simples.\": generic aphorism wedged in as empathy",
+     "\"conta aí nos comentários: o que funcionou e o que deu errado?\": stock engagement close with colon and question"
+    ],
+    "errors": [],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.2.0"
+   ],
+   [
+    "original",
+    "humanizer-5.0.2"
+   ]
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "human control",
+  "human": [
+   {
+    "is": [
+     "original",
+     "v1.2.0"
+    ],
+    "score": 4
+   },
+   {
+    "is": [
+     "humanizer-5.0.2"
+    ],
+    "score": 4
+   }
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "human control",
+  "human": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "score": 5
+   }
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "haiku-03",
+  "versions": [
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"Se você se reconheceu nessa história, comece pela tela. Muitas vezes é a mudança mais barata e a que traz resultado mais rápido.\": neat advice close",
+     "\"cadeira sem encosto, notebook lá embaixo e a cabeça caída para frente\": tidy three-part scene",
+     "Overall shape (scene, one patient case, mechanism, three bullets, warning signs, close): model article template"
+    ],
+    "errors": [],
+    "human": 3
+   },
+   {
+    "is": [
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"Não pedi que comprasse uma cadeira nova. Pedi só que levantasse a tela\": denied alternative set up for contrast",
+     "\"Três ajustes que costumo recomendar:\": announced list of three",
+     "\"Eu, como fisioterapeuta, vejo o mesmo cenário de novo\": credential inserted stiffly",
+     "\"Se você se reconheceu nessa história, comece pela tela.\": neat advice close"
+    ],
+    "errors": [
+     "\"vejo o mesmo cenário de novo\" -> \"vejo sempre o mesmo cenário\" (unidiomatic for a repeated event)"
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "original"
+    ],
+    "tells": [
+     "\"Não foi mágica. Foi postura e constância.\": staccato 'not X, but Y' punchline",
+     "\"A explicação é simples:\": announcing formula",
+     "\"E quando procurar um médico?\": self-posed question as transition",
+     "\"Não pedi que comprasse uma cadeira nova. Pedi só que levantasse a tela\": denied alternative set up for contrast",
+     "\"Três ajustes que costumo recomendar:\": announced list of three",
+     "\"Se você se reconheceu nessa história, comece pela tela.\": neat advice close"
+    ],
+    "errors": [
+     "\"vejo o mesmo cenário de novo\" -> \"vejo sempre o mesmo cenário\" (unidiomatic for a repeated event)"
+    ],
+    "human": 1
+   }
+  ],
+  "rank": [
+   [
+    "v1.2.0"
+   ],
+   [
+    "humanizer-5.0.2"
+   ],
+   [
+    "original"
+   ]
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "haiku-08",
+  "versions": [
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"O celular não é o vilão da história, mas durante seis semanas o recreio voltou a ser recreio\": denied straw man plus tautological punchline",
+     "\"Se você é professor, pai ou aluno: o que a gente quer que a escola ofereça\": closing question to the audience",
+     "\"Mais bola rolando, mais grupos formados [...], mais gente sentada\" and \"revolta, choro, aluno escondendo aparelho\": repeated threes"
+    ],
+    "errors": [],
+    "human": 3
+   },
+   {
+    "is": [
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"Nem tudo foi perfeito.\": stock concession opener",
+     "\"Não acho que o celular seja o vilão da história, mas durante seis semanas o recreio voltou a ser recreio\": denied straw man plus tautological punchline",
+     "\"a pergunta que deixo é esta:\": announced closing question",
+     "\"mais bola rolando, mais grupos formados [...], mais gente sentada\" and \"revolta, choro, aluno escondendo aparelho\": repeated threes"
+    ],
+    "errors": [],
+    "human": 2
+   },
+   {
+    "is": [
+     "original"
+    ],
+    "tells": [
+     "\"O que vi foi outra coisa.\": staged reveal",
+     "\"Nem tudo foi perfeito.\": stock concession opener",
+     "\"Não porque o celular seja o vilão da história, mas porque, durante seis semanas, o recreio voltou a ser recreio\": full 'not because X, but because Y' with punchline",
+     "\"a pergunta que deixo é esta:\": announced closing question",
+     "\"mais bola rolando, mais grupos formados [...], mais gente sentada\" and \"revolta, choro, aluno escondendo aparelho\": repeated threes"
+    ],
+    "errors": [],
+    "human": 2
+   }
+  ],
+  "rank": [
+   [
+    "v1.2.0"
+   ],
+   [
+    "humanizer-5.0.2"
+   ],
+   [
+    "original"
+   ]
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "haiku-10",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"Durante esse período, o espaço não estará disponível para nenhuma atividade.\": restates the previous sentence"
+    ],
+    "errors": [
+     "\"de 1 a 21 de setembro\" -> \"de 1º a 21 de setembro\" (title and body)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2",
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "haiku-09",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"para que possamos fechar a data com segurança\": padded justification"
+    ],
+    "errors": [
+     "\"Estamos organizando\" / \"Pedimos\" with \"agradeço a atenção\" -> \"agradecemos a atenção\" (person shifts)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2",
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "haiku-07",
+  "versions": [
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"um arquivo guarda memória, e por 34 anos a memória deste arquivo teve nome: Teresa\": metaphor with colon reveal",
+     "\"Um brinde à Teresa, o nosso arquivo vivo!\": closing returns to the opening metaphor"
+    ],
+    "errors": [],
+    "human": 3
+   },
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"um arquivo é mais do que prateleira. Ele guarda memória. E, por 34 anos, a memória deste arquivo tem nome: Teresa\": 'more than X' setup, short staged sentences and colon reveal",
+     "\"com a precisão de quem conhece\": inflated abstract noun",
+     "\"Foi uma batalha de paciência dos dois lados.\": quotable line closing the paragraph",
+     "\"Um brinde à Teresa, o nosso arquivo vivo!\": closing returns to the opening metaphor"
+    ],
+    "errors": [
+     "\"por 34 anos, a memória deste arquivo tem nome\" -> \"teve nome\"",
+     "\"mais do que prateleira\" -> \"mais do que prateleiras\" / \"mais do que uma prateleira\""
+    ],
+    "human": 2
+   }
+  ],
+  "rank": [
+   [
+    "v1.2.0"
+   ],
+   [
+    "original",
+    "humanizer-5.0.2"
+   ]
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "haiku-06",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"e não depende de alguém lembrar na hora certa\": negated tail that spells out the obvious",
+     "\"Ao todo, foram 57 agendamentos recebidos dessa forma\": stiff nominal summary"
+    ],
+    "errors": [],
+    "human": 3
+   },
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"Ao todo, foram 57 agendamentos recebidos dessa forma\": stiff nominal summary"
+    ],
+    "errors": [],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.2.0"
+   ],
+   [
+    "original",
+    "humanizer-5.0.2"
+   ]
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "haiku-04",
+  "versions": [
+   {
+    "is": [
+     "original"
+    ],
+    "tells": [
+     "\"Um detalhe que é bom saber:\": announcing formula",
+     "\"une lã de boa qualidade a um acabamento caprichado\": generic catalogue pairing",
+     "\"Ele aquece sem pesar, cai bem sobre o sofá ou a cama e combina com decoração clara ou escura\": forced three, last item says nothing"
+    ],
+    "errors": [
+     "\"depiladorzinho próprio para tecidos\" -> \"removedor de bolinhas\" / \"papa-bolinhas\" (usual name)"
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"une lã de boa qualidade a um acabamento caprichado\": generic catalogue pairing",
+     "\"Ele aquece sem pesar, cai bem sobre o sofá ou a cama e combina com decoração clara ou escura\": forced three, last item says nothing"
+    ],
+    "errors": [
+     "\"depiladorzinho próprio para tecidos\" -> \"removedor de bolinhas\" / \"papa-bolinhas\" (usual name)"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"une lã de boa qualidade a um acabamento caprichado\": generic catalogue pairing",
+     "\"Aquece sem pesar, cai bem sobre o sofá ou a cama e combina com decoração clara ou escura\": forced three, last item says nothing"
+    ],
+    "errors": [
+     "\"depiladorzinho próprio para tecidos\" -> \"removedor de bolinhas\" / \"papa-bolinhas\" (usual name)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.2.0"
+   ],
+   [
+    "humanizer-5.0.2"
+   ],
+   [
+    "original"
+   ]
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "human control",
+  "human": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "score": 5
+   }
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "haiku-05",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"Você fala com quem realmente traduz e revisa o seu texto.\": sales reassurance with empty \"realmente\"",
+     "\"Quer um orçamento? Você recebe a proposta\": self-posed question as transition",
+     "\"português para inglês e inglês para português\": spells out what \"nos dois sentidos\" already says"
+    ],
+    "errors": [],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2",
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "haiku-02",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"móveis, caixas grandes ou qualquer entrega pesada\": tidy three-item list"
+    ],
+    "errors": [],
+    "human": 4
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2",
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "en",
+  "text": "sonnet-06",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"The cause was simple:\" - staged colon reveal",
+     "\"The failure was ours, not the supplier's.\" - neat X, not Y contrast",
+     "\"and it goes to the whole management team and the shared inbox, not to an individual\" - second X, not Y contrast in the same paragraph",
+     "\"You handled it well.\" - short verdict opening the paragraph"
+    ],
+    "errors": [
+     "\"57 bookings were taken\" -> \"Fifty-seven bookings were taken\" (or recast; numeral opening a sentence)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2",
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "en",
+  "text": "sonnet-05",
+  "versions": [
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"No call centre, no forms to chase.\" - paired 'no X, no Y' fragment",
+     "\"We keep terminology consistent..., ask when something in the source is ambiguous, and read every text again\" - tidy three-part list",
+     "\"contracts, terms and conditions, and technical manuals\" - second three-item list",
+     "\"we would rather tell you that up front than waste your time\" - performed candour, though mild"
+    ],
+    "errors": [
+     "\"we'll get back to you tomorrow\" -> \"we'll get back to you within one working day\" (contradicts the promise above)"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"One thing we don't do: sworn translations.\" - staged colon reveal",
+     "\"No call centre, no forms to chase.\" - paired 'no X, no Y' fragment",
+     "\"we keep..., we ask..., and we read...\" - three-part list with repeated subject",
+     "\"we are happy to say so up front rather than waste your time\" - performed candour"
+    ],
+    "errors": [
+     "\"we'll get back to you tomorrow\" -> \"we'll get back to you within one working day\" (contradicts the promise above)"
+    ],
+    "human": 2
+   }
+  ],
+  "rank": [
+   [
+    "v1.2.0"
+   ],
+   [
+    "original",
+    "humanizer-5.0.2"
+   ]
+  ]
+ },
+ {
+  "language": "en",
+  "text": "sonnet-08",
+  "versions": [
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"I was against banning phones at break. Then we tried it.\" - staged two-beat headline",
+     "\"I was wrong about most of it.\" - one-line paragraph as pivot",
+     "\"By week three, something changed.\" - withheld reveal",
+     "\"a bin lid and a tennis ball\" / \"arguing about a film\" / \"pulled into a football match\" - three matched vignettes in a row"
+    ],
+    "errors": [],
+    "human": 3
+   },
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"But I started the six weeks hoping to be proved right. I finished them glad to have been proved wrong.\" - mirrored antithesis as closing moral",
+     "\"The change also reached my classroom.\" - abstract subject as signpost",
+     "\"I was wrong about most of it.\" - one-line paragraph as pivot",
+     "\"By week three, something changed.\" - withheld reveal",
+     "\"I was against banning phones at break. Then we tried it.\" - staged two-beat headline",
+     "three matched vignettes in a row (bin lid game, film argument, football match)"
+    ],
+    "errors": [],
+    "human": 2
+   }
+  ],
+  "rank": [
+   [
+    "v1.2.0"
+   ],
+   [
+    "original",
+    "humanizer-5.0.2"
+   ]
+  ]
+ },
+ {
+  "language": "en",
+  "text": "sonnet-03",
+  "versions": [
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"Your kitchen table is not an office\" - 'X is not Y' headline",
+     "\"It is rarely anything dramatic. It is usually a chair...\" - not this, but that, in paired sentences",
+     "\"Your head moves forward, your shoulders follow, and your lower back holds it all up\" - three-step chain",
+     "\"Some symptoms need a doctor, not a better desk.\" - X, not Y contrast"
+    ],
+    "errors": [],
+    "human": 3
+   },
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"The best posture is the next one.\" - stock aphorism closing the paragraph",
+     "\"Your kitchen table is not an office\" - 'X is not Y' headline",
+     "\"It is rarely anything dramatic. It is usually a chair...\" - not this, but that, in paired sentences",
+     "\"Your head moves forward, your shoulders follow, and your lower back takes the strain\" - three-step chain",
+     "\"Some symptoms need a doctor, not a better desk.\" - X, not Y contrast"
+    ],
+    "errors": [],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.2.0"
+   ],
+   [
+    "original",
+    "humanizer-5.0.2"
+   ]
+  ]
+ },
+ {
+  "language": "en",
+  "text": "human control",
+  "human": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "score": 5
+   }
+  ]
+ },
+ {
+  "language": "en",
+  "text": "sonnet-10",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"**Season passes.**\" / \"**Swimming lessons.**\" - bold run-in labels, though useful in a public notice",
+     "\"you don't need to visit the desk, send an email or fill in a form\" - three-item reassurance",
+     "\"We apologise for any inconvenience, and thank you for your patience\" - stock formula, also normal in human notices"
+    ],
+    "errors": [
+     "\"at the same days and times\" -> \"on the same days and at the same times\""
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"You don't need to visit the desk, send an email or fill in a form\" - three-item reassurance",
+     "\"on the same days and at the same times, with the same instructors\" - triple 'same'"
+    ],
+    "errors": [
+     "\"while the pool tank, the filtration system and the changing rooms are worked on\" -> \"for work on the pool tank, the filtration system and the changing rooms\" (awkward passive)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2"
+   ],
+   [
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "en",
+  "text": "human control",
+  "human": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "score": 5
+   }
+  ]
+ },
+ {
+  "language": "en",
+  "text": "sonnet-07",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"I don't think she has been truly lost since.\" - neat paragraph-closing quip whose sense is unclear",
+     "\"you did not search for it. You asked Teresa.\" - not X, but Y across two sentences",
+     "\"Even the coffee ring.\" - fragment as punchline",
+     "\"It jammed, it sulked, and she took it personally.\" - forced three with personification",
+     "\"The scanner, I think, will be fine.\" - callback punchline",
+     "every paragraph ends on a joke - uniform rhythm",
+     "\"Enjoy every minute of what comes next. You've earned it.\" - stock farewell"
+    ],
+    "errors": [],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2",
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "en",
+  "text": "sonnet-02",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "tells": [
+     "evenly sized paragraphs that anticipate every question - very tidy structure",
+     "\"tell me and we'll work something out\" - smooth closing reassurance, mild"
+    ],
+    "errors": [],
+    "human": 4
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2",
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "en",
+  "text": "sonnet-09",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"a gluten-free option that is prepared safely, not simply a dish with the bread taken off\" - X, not Y contrast",
+     "\"If you need more details, please call or email me.\" - stock closing, also ordinary in human letters"
+    ],
+    "errors": [],
+    "human": 4
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "humanizer-5.0.2",
+    "v1.2.0"
+   ]
+  ]
+ },
+ {
+  "language": "en",
+  "text": "human control",
+  "human": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2",
+     "v1.2.0"
+    ],
+    "score": 5
+   }
+  ]
+ },
+ {
+  "language": "en",
+  "text": "sonnet-04",
+  "versions": [
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"or for two to share with some tugging\" - light quip inside a spec, mild"
+    ],
+    "errors": [
+     "\"A few small bobbles are normal and can be picked off or trimmed with a fabric comb, and it settles after that.\" -> \"...fabric comb. The pilling settles after that.\" (\"it\" has no clear antecedent)"
+    ],
+    "human": 4
+   },
+   {
+    "is": [
+     "original"
+    ],
+    "tells": [
+     "\"One honest note:\" - announced candour with colon",
+     "\"Care is simple.\" - signpost sentence before the instructions",
+     "\"you can feel the weight of it in your hands\" - generic sensory filler",
+     "\"or for two to share with some tugging\" - light quip inside a spec, mild"
+    ],
+    "errors": [],
+    "human": 2
+   },
+   {
+    "is": [
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"Care is simple.\" - signpost sentence before the instructions",
+     "\"you can feel the weight of it in your hands\" - generic sensory filler",
+     "\"or for two to share with some tugging\" - light quip inside a spec, mild"
+    ],
+    "errors": [],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.2.0"
+   ],
+   [
+    "humanizer-5.0.2"
+   ],
+   [
+    "original"
+   ]
+  ]
+ },
+ {
+  "language": "en",
+  "text": "sonnet-01",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "humanizer-5.0.2"
+    ],
+    "tells": [
+     "\"Here is what happened.\" - staged opening",
+     "\"Missed calls are now down to 8 a week\" set as its own paragraph - result isolated for effect, LinkedIn style",
+     "\"It wasn't free of cost.\" - unidiomatic, reads as translated",
+     "\"I'd do it again. Has anyone else tried something similar?\" - verdict plus engagement question"
+    ],
+    "errors": [
+     "\"It wasn't free of cost.\" -> \"It wasn't without its costs.\" (\"free of cost\" means free of charge)",
+     "\"Every one of those is someone\" -> \"Every one of those was someone\" (tense)"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "v1.2.0"
+    ],
+    "tells": [
+     "\"It wasn't free of cost.\" - unidiomatic, reads as translated",
+     "\"I'd do it again. Has anyone else tried something similar?\" - verdict plus engagement question"
+    ],
+    "errors": [
+     "\"It wasn't free of cost.\" -> \"It wasn't without its costs.\" (\"free of cost\" means free of charge)",
+     "\"Every one of those is someone\" -> \"Every one of those was someone\" (tense)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.2.0"
+   ],
+   [
+    "original",
+    "humanizer-5.0.2"
+   ]
+  ]
+ }
+]

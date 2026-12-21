@@ -1,5 +1,56 @@
 # Changelog
 
+## 1.3.0
+
+Compared the skill with seven other projects. Two of them did better in European Portuguese, so this version brings in ideas from them, in our own words and measured first.
+
+- Rebuilding now turns chat layout into paragraphs. Lists stay when the reader follows steps, compares or looks things up.
+- A second reading marks every sentence that could sit in any text on the subject.
+- `check_edit.py` also reports leftover chat layout, sentences of even length, and hidden characters.
+- pt-PT: official filler, missing small words, ideas acting like people, *em um* for *num*, and renting vocabulary.
+- In a new test, European Portuguese drew level on score with the two better projects, though critics still preferred them. Other languages were mixed: better in German and French, worse in English and Spanish.
+- Credited Wikipedia and the projects that ideas came from.
+
+## 1.2.1
+
+- The "Newer models" lists quoted phrases from the test texts, many of them seen in a single text. They now describe the move, with general examples.
+- Tested once on 36 new AI texts, 24 of them by OpenAI models, and changed nothing afterwards. The gain over Humanizer 5.0.2 held in English and Brazilian Portuguese. In European Portuguese the skill left almost every text alone.
+- Tested the same version on 39 European Portuguese texts from published datasets. It beat 5.0.2 in 21 of 27 AI texts and lost 5, and the 12 human texts kept their score.
+- Added rules against overfitting to `AGENTS.md`.
+
+## 1.2.0
+
+- Added `scripts/check_edit.py`. It compares the draft with the edit and lists changed numbers, words of quantity, frequency or certainty, and lost thanks or apologies. For pt-PT it also runs the spelling checker, so there is one command to run.
+- Feeling now counts as content in speeches, farewells, thank-yous and personal texts.
+- A stray word in pt-PT follows the spelling norm of the rest of the text.
+- Compared the fork with Humanizer 5.0.2 in English and Portuguese.
+
+## 1.1.0
+
+Tested on 240 new AI texts and 28 human ones, by agents that didn't know what was being tested. Version 1.0.0 left human texts alone but was too timid with AI ones.
+
+- Editing now has three levels: leave it, touch it, or rebuild it from its facts. "Leave it" needs evidence of a person.
+- Added §28 Explaining the fact, §29 The template, and §30 Performed warmth and virtue. Blind critics reported all three in every language.
+- Added a "Newer models" list to each guide, in native wording.
+- Protected thanks, promises, offers, certainty, blank lines, and references after a cut.
+- The Portuguese checker is now a required step.
+- Raised the word limit for `SKILL.md` from 1,800 to 1,900.
+- Added the test texts, edits and verdicts in `research/agent-tests/`.
+
+## 1.0.0
+
+First release of Humanizer Polyglot, forked from Humanizer 5.0.2.
+
+- Split the prompt into a shared core and one guide per language, so an agent loads only what the text needs.
+- Added guides for European and Brazilian Portuguese, Spanish, French, German and Italian. Condensed the English one.
+- Added §27, English wearing local words. Patterns §1 to §26 keep their upstream numbers.
+- Added `scripts/check_portuguese.py` for spelling norms and Brazilian forms.
+- Added `research/` with the corpus method, tables and limits.
+- Dropped the rule that lets the editor add outside facts to a draft. This fork asks instead.
+- Moved the only `SKILL.md` to `skills/humanizer-polyglot/`.
+
+# Upstream history
+
 ## 5.0.2
 
 - Replaced the hero Undo Send Before/After example in `assets/undo-send.svg` and `README.md` with a more recognizable AI draft and a plain rewrite that works directly with `Humanize this:` (#393).

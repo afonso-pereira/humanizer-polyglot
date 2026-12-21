@@ -1,0 +1,3026 @@
+{
+ "cd1e0": {
+  "lang": "pt-pt",
+  "source": "human-web",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 1
+     },
+     "original": {
+      "human": 3,
+      "patterns": 5,
+      "errors": 4
+     },
+     "arkanums": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 2
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "original",
+     "v1.3.0"
+    ]
+   },
+   "2": {
+    "versions": {
+     "arkanums": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 1
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 0
+     },
+     "original": {
+      "human": 3,
+      "patterns": 5,
+      "errors": 3
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "94e80": {
+  "lang": "pt-pt",
+  "source": "lusopol-EuroLLM-9B-Instruct-2512",
+  "critics": {
+   "1": {
+    "versions": {
+     "insforca": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 1
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 4
+     },
+     "arkanums": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "arkanums",
+     "v1.3.0",
+     "insforca",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 1
+     },
+     "arkanums": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 1
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "652c4": {
+  "lang": "pt-pt",
+  "source": "lusopol-Apertus-8B-Instruct-2509",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 0
+     },
+     "arkanums": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 6
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "insforca": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 5
+     },
+     "arkanums": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "230f1": {
+  "lang": "pt-pt",
+  "source": "news-gpt-4o",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 1
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 1
+     },
+     "arkanums": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "arkanums",
+     "insforca",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 2
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 1
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 1
+     },
+     "arkanums": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "9ce0b": {
+  "lang": "pt-pt",
+  "source": "human-news",
+  "critics": {
+   "1": {
+    "versions": {
+     "arkanums": {
+      "human": 4,
+      "patterns": 0,
+      "errors": 1
+     },
+     "insforca": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 1
+     },
+     "original = v1.3.0": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "original = v1.3.0",
+     "insforca",
+     "arkanums"
+    ]
+   },
+   "2": {
+    "versions": {
+     "original = v1.3.0": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 0
+     },
+     "insforca": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 0
+     },
+     "arkanums": {
+      "human": 4,
+      "patterns": 0,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "original = v1.3.0",
+     "insforca",
+     "arkanums"
+    ]
+   }
+  }
+ },
+ "fb93a": {
+  "lang": "pt-pt",
+  "source": "news-gpt-4o",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 5
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 0
+     },
+     "arkanums": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 1
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 4
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 0
+     },
+     "arkanums": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 3
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "insforca",
+     "v1.3.0",
+     "arkanums",
+     "original"
+    ]
+   }
+  }
+ },
+ "c4c67": {
+  "lang": "pt-pt",
+  "source": "news-Mistral",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 3
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 6
+     },
+     "arkanums": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 4
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "arkanums": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 2
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 9,
+      "errors": 6
+     }
+    },
+    "rank": [
+     "insforca",
+     "v1.3.0",
+     "arkanums",
+     "original"
+    ]
+   }
+  }
+ },
+ "d7440": {
+  "lang": "pt-pt",
+  "source": "lusopol-claude-sonnet-4.6",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 5
+     },
+     "insforca": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "arkanums": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 4
+     },
+     "insforca": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     },
+     "arkanums": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "insforca",
+     "v1.3.0",
+     "arkanums",
+     "original"
+    ]
+   }
+  }
+ },
+ "48702": {
+  "lang": "pt-pt",
+  "source": "gemma-3-27b",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "insforca": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     },
+     "arkanums": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 5
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "arkanums": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 1
+     },
+     "insforca": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 5
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "16317": {
+  "lang": "pt-pt",
+  "source": "human-web",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 2,
+      "errors": 3
+     },
+     "insforca": {
+      "human": 4,
+      "patterns": 0,
+      "errors": 1
+     },
+     "arkanums": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 3,
+      "errors": 7
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "arkanums": {
+      "human": 3,
+      "patterns": 1,
+      "errors": 0
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 3
+     },
+     "insforca": {
+      "human": 4,
+      "patterns": 0,
+      "errors": 1
+     },
+     "original": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 8
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "6de26": {
+  "lang": "pt-pt",
+  "source": "gemma-3-27b",
+  "critics": {
+   "1": {
+    "versions": {
+     "insforca": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "arkanums": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 4
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "insforca": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 1
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 1
+     },
+     "arkanums": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 4
+     }
+    },
+    "rank": [
+     "arkanums",
+     "v1.3.0",
+     "insforca",
+     "original"
+    ]
+   }
+  }
+ },
+ "55db4": {
+  "lang": "pt-pt",
+  "source": "news-Mistral",
+  "critics": {
+   "1": {
+    "versions": {
+     "arkanums": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 1
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 0
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "arkanums",
+     "insforca",
+     "v1.3.0",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 2
+     },
+     "insforca": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 0
+     },
+     "arkanums": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "arkanums",
+     "insforca",
+     "original"
+    ]
+   }
+  }
+ },
+ "8c174": {
+  "lang": "pt-pt",
+  "source": "lusopol-EuroLLM-9B-Instruct-2512",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "arkanums": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 8
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 0
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 6
+     },
+     "arkanums": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "insforca",
+     "v1.3.0",
+     "arkanums",
+     "original"
+    ]
+   }
+  }
+ },
+ "b8a28": {
+  "lang": "pt-pt",
+  "source": "news-Mistral",
+  "critics": {
+   "1": {
+    "versions": {
+     "insforca": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 1
+     },
+     "arkanums": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 3
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 4
+     }
+    },
+    "rank": [
+     "insforca",
+     "v1.3.0",
+     "arkanums",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "insforca": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 0
+     },
+     "arkanums": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 9,
+      "errors": 2
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "insforca",
+     "arkanums",
+     "original"
+    ]
+   }
+  }
+ },
+ "f0d39": {
+  "lang": "pt-pt",
+  "source": "lusopol-EuroLLM-9B-Instruct-2512",
+  "critics": {
+   "1": {
+    "versions": {
+     "arkanums": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "insforca": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 3
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "arkanums",
+     "v1.3.0",
+     "insforca",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "arkanums": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     },
+     "insforca": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "arkanums",
+     "insforca",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "bd8a2": {
+  "lang": "pt-pt",
+  "source": "lusopol-claude-sonnet-4.6",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     },
+     "insforca": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 3
+     },
+     "arkanums": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "arkanums",
+     "insforca",
+     "v1.3.0",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 1
+     },
+     "insforca": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 1
+     },
+     "arkanums": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "insforca",
+     "arkanums",
+     "original"
+    ]
+   }
+  }
+ },
+ "1dd6d": {
+  "lang": "pt-pt",
+  "source": "lusopol-claude-sonnet-4.6",
+  "critics": {
+   "1": {
+    "versions": {
+     "insforca": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     },
+     "arkanums": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 4
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "insforca",
+     "arkanums",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 3
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 5,
+      "errors": 0
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 1
+     },
+     "arkanums": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "insforca",
+     "v1.3.0",
+     "arkanums",
+     "original"
+    ]
+   }
+  }
+ },
+ "f25b5": {
+  "lang": "pt-pt",
+  "source": "human-news",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 2
+     },
+     "insforca": {
+      "human": 4,
+      "patterns": 0,
+      "errors": 1
+     },
+     "arkanums": {
+      "human": 4,
+      "patterns": 0,
+      "errors": 2
+     },
+     "original": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 5
+     }
+    },
+    "rank": [
+     "insforca",
+     "v1.3.0",
+     "arkanums",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "arkanums": {
+      "human": 4,
+      "patterns": 0,
+      "errors": 2
+     },
+     "original": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 5
+     },
+     "insforca": {
+      "human": 4,
+      "patterns": 0,
+      "errors": 1
+     },
+     "v1.3.0": {
+      "human": 4,
+      "patterns": 0,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "insforca",
+     "v1.3.0",
+     "arkanums",
+     "original"
+    ]
+   }
+  }
+ },
+ "c059b": {
+  "lang": "pt-pt",
+  "source": "lusopol-Apertus-8B-Instruct-2509",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 5
+     },
+     "arkanums": {
+      "human": 1,
+      "patterns": 4,
+      "errors": 1
+     },
+     "insforca": {
+      "human": 1,
+      "patterns": 4,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "insforca",
+     "v1.3.0",
+     "arkanums",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "insforca": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 5
+     },
+     "arkanums": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "d72c5": {
+  "lang": "pt-pt",
+  "source": "lusopol-EuroLLM-9B-Instruct-2512",
+  "critics": {
+   "1": {
+    "versions": {
+     "arkanums": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 1
+     },
+     "insforca": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "arkanums": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 1
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "a5d8c": {
+  "lang": "pt-pt",
+  "source": "lusopol-claude-sonnet-4.6",
+  "critics": {
+   "1": {
+    "versions": {
+     "arkanums": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 2
+     },
+     "insforca": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 2
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "insforca",
+     "arkanums",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 5,
+      "errors": 0
+     },
+     "arkanums": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 2
+     },
+     "insforca": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "insforca",
+     "arkanums",
+     "original"
+    ]
+   }
+  }
+ },
+ "31d48": {
+  "lang": "pt-pt",
+  "source": "gemma-3-27b",
+  "critics": {
+   "1": {
+    "versions": {
+     "arkanums": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 4,
+      "errors": 2
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 0
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "insforca",
+     "arkanums",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 3
+     },
+     "arkanums": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 2
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "insforca",
+     "v1.3.0",
+     "arkanums",
+     "original"
+    ]
+   }
+  }
+ },
+ "db6eb": {
+  "lang": "pt-pt",
+  "source": "lusopol-Apertus-8B-Instruct-2509",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 4
+     },
+     "insforca": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 2
+     },
+     "arkanums": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "arkanums",
+     "v1.3.0",
+     "insforca",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 0
+     },
+     "arkanums": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 4
+     },
+     "insforca": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "arkanums",
+     "v1.3.0",
+     "insforca",
+     "original"
+    ]
+   }
+  }
+ },
+ "6bc06": {
+  "lang": "pt-pt",
+  "source": "news-gpt-4o",
+  "critics": {
+   "1": {
+    "versions": {
+     "insforca": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 0
+     },
+     "arkanums": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 1
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 4
+     }
+    },
+    "rank": [
+     "arkanums",
+     "v1.3.0",
+     "insforca",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "insforca": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 1
+     },
+     "arkanums": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "arkanums",
+     "v1.3.0",
+     "insforca",
+     "original"
+    ]
+   }
+  }
+ },
+ "ccd64": {
+  "lang": "pt-pt",
+  "source": "gemma-3-27b",
+  "critics": {
+   "1": {
+    "versions": {
+     "insforca": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 0
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 9,
+      "errors": 5
+     },
+     "arkanums": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "arkanums",
+     "v1.3.0",
+     "insforca",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     },
+     "insforca": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 0
+     },
+     "arkanums": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 4
+     }
+    },
+    "rank": [
+     "arkanums",
+     "v1.3.0",
+     "insforca",
+     "original"
+    ]
+   }
+  }
+ },
+ "40b7b": {
+  "lang": "pt-pt",
+  "source": "human-web",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 2
+     },
+     "original": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 5
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 1,
+      "errors": 1
+     },
+     "arkanums": {
+      "human": 3,
+      "patterns": 1,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "arkanums",
+     "insforca",
+     "v1.3.0",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "original": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 5
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 1,
+      "errors": 1
+     },
+     "arkanums": {
+      "human": 3,
+      "patterns": 1,
+      "errors": 0
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "arkanums",
+     "insforca",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "2400a": {
+  "lang": "pt-pt",
+  "source": "news-gpt-4o",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 0
+     },
+     "insforca": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 0
+     },
+     "arkanums": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 0
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "arkanums",
+     "insforca",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "insforca": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 0
+     },
+     "arkanums": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "abdc8": {
+  "lang": "pt-pt",
+  "source": "human-news",
+  "critics": {
+   "1": {
+    "versions": {
+     "insforca": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 1
+     },
+     "original = v1.3.0": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 2
+     },
+     "arkanums": {
+      "human": 4,
+      "patterns": 0,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "arkanums",
+     "insforca",
+     "original = v1.3.0"
+    ]
+   },
+   "2": {
+    "versions": {
+     "original = v1.3.0": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 1
+     },
+     "arkanums": {
+      "human": 4,
+      "patterns": 1,
+      "errors": 1
+     },
+     "insforca": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "arkanums",
+     "insforca",
+     "original = v1.3.0"
+    ]
+   }
+  }
+ },
+ "f0ddb": {
+  "lang": "pt-pt",
+  "source": "lusopol-Apertus-8B-Instruct-2509",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 2
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 0
+     },
+     "insforca": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 0
+     },
+     "arkanums": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "insforca",
+     "v1.3.0",
+     "arkanums",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "arkanums": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     },
+     "insforca": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "insforca",
+     "v1.3.0",
+     "arkanums",
+     "original"
+    ]
+   }
+  }
+ },
+ "1d755": {
+  "lang": "pt-pt",
+  "source": "news-Mistral",
+  "critics": {
+   "1": {
+    "versions": {
+     "arkanums": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 3
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 8
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "arkanums": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 6
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 2
+     },
+     "insforca": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "insforca",
+     "arkanums",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "ea61d": {
+  "lang": "en",
+  "source": "o1-mini",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 0
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 0
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "1feb1": {
+  "lang": "en",
+  "source": "gpt-4o-mini",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "779a3": {
+  "lang": "en",
+  "source": "gpt-4o",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 0
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "6015b": {
+  "lang": "en",
+  "source": "gpt-3.5-turbo",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "8bcee": {
+  "lang": "en",
+  "source": "gpt-4",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 1
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "e2a81": {
+  "lang": "en",
+  "source": "gpt-4.1-mini",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 3
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 1,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "f1723": {
+  "lang": "en",
+  "source": "human-web",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = v1.3.0 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 6
+     }
+    },
+    "rank": []
+   }
+  }
+ },
+ "56828": {
+  "lang": "en",
+  "source": "human-web",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = v1.3.0 = v1.2.1": {
+      "human": 4,
+      "patterns": 0,
+      "errors": 4
+     }
+    },
+    "rank": []
+   }
+  }
+ },
+ "559fb": {
+  "lang": "en",
+  "source": "o1-preview",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 0
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "fc346": {
+  "lang": "en",
+  "source": "gpt-3.5-turbo",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 2,
+      "patterns": 7,
+      "errors": 6
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 0
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "41779": {
+  "lang": "de",
+  "source": "gpt-4o-mini",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 4
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 6
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "9ce7a": {
+  "lang": "de",
+  "source": "gpt-4o",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 3
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 5
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "8a04c": {
+  "lang": "de",
+  "source": "human-web",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = v1.3.0 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 6
+     }
+    },
+    "rank": []
+   }
+  }
+ },
+ "feab6": {
+  "lang": "de",
+  "source": "gpt-4o",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 3
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 2
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "bbfc5": {
+  "lang": "de",
+  "source": "gpt-3.5-turbo",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 7
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 2
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "1c511": {
+  "lang": "de",
+  "source": "gpt-4o-mini",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 6,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 9,
+      "errors": 6
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "88e8a": {
+  "lang": "de",
+  "source": "gpt-3.5-turbo",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 2
+     },
+     "original": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 3
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "1ea62": {
+  "lang": "de",
+  "source": "gpt-4",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 4
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 2
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "e4594": {
+  "lang": "de",
+  "source": "human-web",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = v1.3.0 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 5
+     }
+    },
+    "rank": []
+   }
+  }
+ },
+ "a9425": {
+  "lang": "de",
+  "source": "gpt-4",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 5
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 2
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "e0e18": {
+  "lang": "fr",
+  "source": "gpt-3.5-turbo",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 2
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "4cb21": {
+  "lang": "fr",
+  "source": "gpt-4.1-mini",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 5,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 5
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "b4d31": {
+  "lang": "fr",
+  "source": "human-web",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = v1.3.0 = v1.2.1": {
+      "human": 4,
+      "patterns": 0,
+      "errors": 11
+     }
+    },
+    "rank": []
+   }
+  }
+ },
+ "cfff7": {
+  "lang": "fr",
+  "source": "gpt-4o",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = v1.3.0 = v1.2.1": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 3
+     }
+    },
+    "rank": []
+   }
+  }
+ },
+ "21ff0": {
+  "lang": "fr",
+  "source": "gpt-4",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 4
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 2
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 6,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "4c2b2": {
+  "lang": "fr",
+  "source": "gpt-3.5-turbo",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = v1.3.0 = v1.2.1": {
+      "human": 2,
+      "patterns": 7,
+      "errors": 2
+     }
+    },
+    "rank": []
+   }
+  }
+ },
+ "4384d": {
+  "lang": "fr",
+  "source": "gpt-4o-mini",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 3
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "b5b82": {
+  "lang": "fr",
+  "source": "gpt-4.1-mini",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 4
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 5,
+      "errors": 1
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "60f2d": {
+  "lang": "fr",
+  "source": "gpt-4",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 2
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 5
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "a4c5a": {
+  "lang": "fr",
+  "source": "human-web",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = v1.3.0 = v1.2.1": {
+      "human": 4,
+      "patterns": 2,
+      "errors": 14
+     }
+    },
+    "rank": []
+   }
+  }
+ },
+ "14202": {
+  "lang": "es",
+  "source": "gpt-3.5-turbo",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 7
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 2
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "3fdff": {
+  "lang": "es",
+  "source": "o1-mini",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 9,
+      "errors": 2
+     },
+     "v1.3.0": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 0
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "d6e42": {
+  "lang": "es",
+  "source": "gpt-4o",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 5
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "852d9": {
+  "lang": "es",
+  "source": "gpt-4o-mini",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 1
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "39ce6": {
+  "lang": "es",
+  "source": "gpt-4",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 4
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 7
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "e1162": {
+  "lang": "es",
+  "source": "human-web",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 8
+     },
+     "v1.3.0": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 4
+     }
+    },
+    "rank": [
+     "v1.3.0",
+     "original = v1.2.1"
+    ]
+   }
+  }
+ },
+ "3f524": {
+  "lang": "es",
+  "source": "human-web",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = v1.3.0 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 6
+     }
+    },
+    "rank": []
+   }
+  }
+ },
+ "ffc26": {
+  "lang": "es",
+  "source": "gpt-4.1-mini",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 3
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "de017": {
+  "lang": "es",
+  "source": "o1-preview",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 6
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 4
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 5
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ },
+ "370f1": {
+  "lang": "es",
+  "source": "gpt-3.5-turbo",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 8
+     },
+     "v1.3.0": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "v1.3.0",
+     "original"
+    ]
+   }
+  }
+ }
+}

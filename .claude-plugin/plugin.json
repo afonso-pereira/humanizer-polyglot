@@ -1,14 +1,19 @@
 {
-  "name": "humanizer",
-  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
-  "version": "5.0.2",
+  "name": "humanizer-polyglot",
+  "version": "1.3.0",
+  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says, in English, Portuguese (Portugal or Brazil), Spanish, French, German or Italian.",
   "author": {
-    "name": "blader",
-    "url": "https://github.com/blader"
+    "name": "Afonso dos Santos Pereira",
+    "url": "https://github.com/afonso-pereira"
   },
-  "homepage": "https://github.com/blader/humanizer",
-  "repository": "https://github.com/blader/humanizer",
+  "homepage": "https://github.com/afonso-pereira/humanizer-polyglot",
+  "repository": "https://github.com/afonso-pereira/humanizer-polyglot",
   "license": "MIT",
-  "keywords": ["writing", "editing", "humanize", "prose", "style"],
-  "skills": ["./"]
+  "keywords": [
+    "writing",
+    "editing",
+    "humanize",
+    "multilingual",
+    "portuguese"
+  ]
 }

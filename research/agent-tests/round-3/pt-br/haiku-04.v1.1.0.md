@@ -1,0 +1,9 @@
+Cobertor de lã 130 x 180 cm
+
+Tecido em uma tecelagem em funcionamento desde 1954, este cobertor une lã de boa qualidade a um acabamento caprichado. Ele aquece sem pesar, cai bem sobre o sofá ou a cama e combina com decoração clara ou escura.
+
+Como cuidar: lave à mão, em água fria, com sabão neutro. Seque na horizontal, à sombra, longe de fontes de calor. Evite a secadora e não passe a ferro.
+
+Nas primeiras semanas de uso, podem aparecer pequenas bolinhas na superfície (o chamado pilling), principalmente onde há mais atrito. É normal em lã nova. Dá para remover com um depilador de tecidos, e a tendência é que diminuam com o uso e as lavagens.
+
+Preço: R$ 529,90.

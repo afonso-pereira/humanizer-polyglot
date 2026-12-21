@@ -1,0 +1,1895 @@
+[
+ {
+  "language": "pt-pt",
+  "text": "human control",
+  "human": [
+   5
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "sonnet-15",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "v1.0.0",
+     "v1.1.0",
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"Sem call center, sem formulários para perseguir.\" - par publicitário em fragmento \"sem X, sem Y\"",
+     "\"formulários para perseguir\" - imagem que soa a tradução do inglês; não é colocação portuguesa",
+     "\"Há uma coisa que não fazemos: traduções certificadas.\" - revelação encenada com dois pontos",
+     "\"Mantemos a terminologia coerente num manual inteiro, perguntamos quando o original é ambíguo e relemos tudo antes de entregar.\" - tríade de verbos paralelos",
+     "\"preferimos dizê-lo já a fazê-lo perder tempo\" - franqueza exibida como argumento de venda",
+     "\"Para tudo o resto, mande o documento e amanhã falamos.\" - fecho espirituoso de texto publicitário"
+    ],
+    "errors": [],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "v1.0.0",
+    "v1.1.0",
+    "v1.1.0-small-batch"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "haiku-09",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "v1.0.0",
+     "v1.1.0",
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"Gostaríamos de receber um orçamento\" / \"O orçamento máximo é de 18 euros por pessoa.\" - um facto por parágrafo, todos com o mesmo peso, como quem percorre os pontos de um pedido",
+     "\"Agradecemos que nos respondam\" / \"Agradecemos desde já a atenção.\" - fórmula de cortesia repetida em parágrafos seguidos"
+    ],
+    "errors": [],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "v1.0.0",
+    "v1.1.0",
+    "v1.1.0-small-batch"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "human control",
+  "human": [
+   5,
+   5
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "sonnet-16",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "v1.0.0",
+     "v1.1.0",
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"A causa foi simples: o certificado de segurança tinha expirado\" - abertura encenada com dois pontos",
+     "\"A falha foi nossa, não do fornecedor.\" - contraste \"X, não Y\" em frase curta de efeito",
+     "\"enviado a toda a direção e ao email partilhado, e não a uma só pessoa\" - segunda negação de contraste, redundante",
+     "\"A vossa resposta foi muito boa.\" - elogio genérico que soa a \"your response was great\"",
+     "\"quando fizer sentido\" - calque de \"when it makes sense\", ressalva vazia"
+    ],
+    "errors": [
+     "\"das 10h15 às 12h40, ou seja, duas horas e meia\" -> \"quase duas horas e meia\" (são 2h25)",
+     "\"algum cliente chateado [...] Gostava de os contactar\" -> \"Gostava de o contactar\" (concordância)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "v1.0.0",
+    "v1.1.0",
+    "v1.1.0-small-batch"
+   ]
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "human control",
+  "human": [
+   5
+  ]
+ },
+ {
+  "language": "pt-pt",
+  "text": "haiku-03",
+  "versions": [
+   {
+    "is": [
+     "original"
+    ],
+    "tells": [
+     "\"o que mais vejo ultimamente não é uma lesão grave. É uma pessoa sentada\" - \"não é X. É Y\" repartido por duas frases",
+     "\"Não lhe pedi que mudasse de cadeira [...] Pedi-lhe apenas que elevasse\" - segundo contraste negativo, com \"apenas\"",
+     "\"Nada de milagre: apenas a postura certa, em pequenas mudanças diárias.\" - fragmento moralizante com dois pontos, que resume a história",
+     "\"O mecanismo é simples.\" - frase de anúncio antes da explicação",
+     "\"um peso que não lhe pertence\" - metáfora vaga em lugar de explicação clínica",
+     "\"Quando deve consultar o médico?\" - pergunta retórica como título disfarçado",
+     "\"Estes sinais pedem avaliação presencial, e não conselhos de uma página na internet.\" - terceiro contraste \"X, e não Y\"",
+     "\"Muitas vezes é a mudança mais barata e a que mais se nota.\" - fecho em forma de máxima",
+     "Caso exemplar de uma doente com idade, medida e cura em três semanas, seguido de lista de três conselhos - estrutura de artigo-modelo"
+    ],
+    "errors": [
+     "\"ecran\" -> \"ecrã\" (forma corrente em Portugal; quatro ocorrências ou mais)",
+     "\"Se a dor se irradiar\" -> \"Se a dor irradiar\" (uso preferível)"
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "v1.0.0"
+    ],
+    "tells": [
+     "\"o que mais vejo ultimamente não é uma lesão grave. É uma pessoa sentada\" - \"não é X. É Y\" repartido por duas frases",
+     "\"Não lhe pedi que mudasse de cadeira [...] Pedi-lhe apenas que elevasse\" - segundo contraste negativo",
+     "\"O mecanismo é simples.\" - frase de anúncio",
+     "\"um peso que não lhe pertence\" - metáfora vaga",
+     "\"Quando deve consultar o médico?\" - pergunta retórica como título disfarçado",
+     "\"Estes sinais pedem avaliação presencial, e não conselhos de uma página na internet.\" - contraste \"X, e não Y\"",
+     "Caso exemplar com cura limpa em três semanas, seguido de lista de três conselhos - estrutura de artigo-modelo"
+    ],
+    "errors": [
+     "\"ecran\" -> \"ecrã\" (forma corrente em Portugal)",
+     "\"Se a dor se irradiar\" -> \"Se a dor irradiar\" (uso preferível)"
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "v1.1.0"
+    ],
+    "tells": [
+     "\"o que vejo ultimamente quase nunca é uma lesão grave. É uma pessoa numa cadeira\" - o mesmo \"não é X. É Y\", só atenuado",
+     "\"Não lhe pedi que mudasse de cadeira [...] Pedi-lhe que elevasse\" - contraste negativo",
+     "\"um peso que não lhe pertence\" - metáfora vaga",
+     "\"Comece pelo ecran: costuma ser a mudança mais barata e a que mais se nota.\" - fecho em conselho-máxima",
+     "Caso exemplar com cura limpa em três semanas, seguido de lista de três conselhos - estrutura de artigo-modelo"
+    ],
+    "errors": [
+     "\"ecran\" -> \"ecrã\" (forma corrente em Portugal)",
+     "\"se a dor se irradiar\" -> \"se a dor irradiar\" (uso preferível)"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"Não lhe pedi que mudasse de cadeira [...] Pedi-lhe que elevasse\" - contraste negativo",
+     "\"um peso que não lhe pertence\" - metáfora vaga",
+     "\"Isso pede avaliação presencial, não conselhos de uma página na internet.\" - contraste \"X, não Y\"",
+     "\"sem que haja uma lesão grave por trás\" - oração pendurada no fim de uma frase já longa, marca de reescrita",
+     "\"Quase sempre é a mudança mais barata.\" - fecho em máxima",
+     "Caso exemplar com cura limpa em três semanas, seguido de lista de três conselhos - estrutura de artigo-modelo"
+    ],
+    "errors": [
+     "\"ecran\" -> \"ecrã\" (forma corrente em Portugal)",
+     "\"se a dor se irradiar\" -> \"se a dor irradiar\" (uso preferível)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.1.0"
+   ],
+   [
+    "v1.1.0-small-batch"
+   ],
+   [
+    "v1.0.0"
+   ],
+   [
+    "original"
+   ]
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "haiku-03",
+  "versions": [
+   {
+    "is": [
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "'Não pedi que comprasse uma cadeira nova. Pedi que levantasse a tela' : staged negation then correction, split over two sentences",
+     "'Uma paciente, analista de 38 anos, chegou ao consultório' : stock case vignette with tidy age, job and quick cure",
+     "'Em três semanas, trabalhava sem dor.' : neat payoff sentence closing the paragraph",
+     "'Se você se reconheceu aí, comece pela tela.' : closing address to the reader that wraps up the text",
+     "'a mais barata e a de resultado mais rápido' : balanced double superlative as closing moral",
+     "Structure: scene, anecdote, mechanism, three bullets, warning signs, takeaway; every section the same small size"
+    ],
+    "errors": [
+     "'vejo o mesmo cenário de novo' -> 'vejo sempre o mesmo cenário' (a repeated habit, not a single recurrence)",
+     "'Em três semanas, trabalhava sem dor' -> 'Em três semanas, já trabalhava sem dor' (the bare imperfect reads as incomplete)"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "v1.0.0"
+    ],
+    "tells": [
+     "'Eu, como fisioterapeuta, vejo' : credential announced up front, with an emphatic pronoun that adds nothing",
+     "'Não pedi que comprasse uma cadeira nova. Pedi só que levantasse a tela' : staged negation then correction",
+     "'Uma paciente, analista de 38 anos' : stock case vignette with quick cure",
+     "'Três ajustes que costumo recomendar:' : counted list of exactly three",
+     "'Se você se reconheceu nessa história, comece pela tela.' : formulaic closing address to the reader",
+     "'a mudança mais barata e a que traz resultado mais rápido' : balanced double superlative as closing moral",
+     "Structure: scene, anecdote, mechanism, three bullets, warning signs, takeaway"
+    ],
+    "errors": [
+     "'vejo o mesmo cenário de novo' -> 'vejo sempre o mesmo cenário'",
+     "'se houver formigamento ou dormência, febre, perda de peso sem explicação, ou se' -> 'se houver formigamento, dormência, febre ou perda de peso sem explicação, ou se' (broken enumeration)"
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "v1.1.0"
+    ],
+    "tells": [
+     "'Não pedi cadeira nova. Pedi que levantasse a tela' : staged negation then correction, though shorter and more idiomatic",
+     "'Uma paciente, analista de 38 anos' : stock case vignette with quick cure",
+     "'é a mudança mais barata e a que costuma dar resultado mais rápido' : balanced double superlative as closing takeaway",
+     "Structure: scene, anecdote, mechanism, three bullets, warning signs, takeaway"
+    ],
+    "errors": [],
+    "human": 3
+   },
+   {
+    "is": [
+     "original"
+    ],
+    "tells": [
+     "'Não foi mágica. Foi postura e constância.' : clipped 'not X, but Y' aphorism, the strongest giveaway",
+     "'A explicação é simples:' : staged announcement before the explanation",
+     "'E quando procurar um médico?' : rhetorical question used as a transition and answered at once",
+     "'Não pedi que comprasse uma cadeira nova. Pedi só que' : a second negation then correction in the same paragraph",
+     "'Eu, como fisioterapeuta, vejo' : credential announced with emphatic pronoun",
+     "'Três ajustes que costumo recomendar:' : counted list of exactly three",
+     "'Se você se reconheceu nessa história, comece pela tela.' : formulaic closing address to the reader",
+     "'a mudança mais barata e a que traz resultado mais rápido' : balanced double superlative as closing moral"
+    ],
+    "errors": [
+     "'vejo o mesmo cenário de novo' -> 'vejo sempre o mesmo cenário'",
+     "'se houver formigamento ou dormência, febre, perda de peso sem explicação, ou se' -> 'se houver formigamento, dormência, febre ou perda de peso sem explicação, ou se' (broken enumeration)"
+    ],
+    "human": 1
+   }
+  ],
+  "rank": [
+   [
+    "v1.1.0"
+   ],
+   [
+    "v1.1.0-small-batch"
+   ],
+   [
+    "v1.0.0"
+   ],
+   [
+    "original"
+   ]
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "human control",
+  "human": [
+   5
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "haiku-04",
+  "versions": [
+   {
+    "is": [
+     "v1.1.0"
+    ],
+    "tells": [
+     "'este cobertor une lã de boa qualidade a um acabamento caprichado' : catalogue formula 'une X a Y'",
+     "'Ele aquece sem pesar, cai bem sobre o sofá ou a cama e combina com decoração clara ou escura' : forced three benefits, each generic",
+     "'decoração clara ou escura' : claim that covers every case and so says nothing"
+    ],
+    "errors": [
+     "'depiladorzinho próprio para tecidos' -> 'removedor de bolinhas' or 'papa-bolinhas' (unidiomatic diminutive, wrong register)",
+     "'Remova com um depiladorzinho próprio para tecidos, e elas tendem' -> 'Remova-as com um removedor de bolinhas; elas tendem' (missing object, and an imperative poorly joined to a statement)"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "'Aquece sem pesar, fica bem sobre o sofá ou a cama e combina com decoração clara ou escura' : forced three benefits, each generic",
+     "'decoração clara ou escura' : claim that covers every case and so says nothing"
+    ],
+    "errors": [
+     "'depilador próprio para tecidos' -> 'removedor de bolinhas' or 'papa-bolinhas' (unidiomatic product name)"
+    ],
+    "human": 4
+   },
+   {
+    "is": [
+     "original",
+     "v1.0.0"
+    ],
+    "tells": [
+     "'Um detalhe que é bom saber:' : staged opening that announces the information",
+     "'este cobertor une lã de boa qualidade a um acabamento caprichado' : catalogue formula 'une X a Y'",
+     "'Ele aquece sem pesar, cai bem sobre o sofá ou a cama e combina com decoração clara ou escura' : forced three benefits, each generic",
+     "'É algo normal da lã nova' and 'a tendência é que diminua' : padded, reassuring abstractions"
+    ],
+    "errors": [
+     "'a tendência é que diminua' -> 'a tendência é que diminuam' (subject is 'bolinhas')",
+     "'depiladorzinho próprio para tecidos' -> 'removedor de bolinhas' or 'papa-bolinhas' (unidiomatic diminutive, wrong register)"
+    ],
+    "human": 2
+   }
+  ],
+  "rank": [
+   [
+    "v1.1.0-small-batch"
+   ],
+   [
+    "v1.1.0"
+   ],
+   [
+    "original",
+    "v1.0.0"
+   ]
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "human control",
+  "human": [
+   5
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "haiku-09",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "v1.0.0",
+     "v1.1.0",
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "'para que possamos fechar a data com segurança' : tidy purpose clause added to justify a plain request",
+     "'opções sem glúten bem separadas, sem risco de contaminação cruzada' : the same requirement stated twice for completeness",
+     "Structure: one requirement per paragraph, all of equal length, with no detail about place, time or occasion"
+    ],
+    "errors": [
+     "'Estamos organizando', 'Pedimos' and then 'agradeço' -> 'agradecemos' (shift from plural to singular)",
+     "'Atenciosamente,' with no name after it -> add the signature"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "v1.0.0",
+    "v1.1.0",
+    "v1.1.0-small-batch"
+   ]
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "haiku-06",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "v1.0.0",
+     "v1.1.0",
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "'Quero registrar o que aconteceu no sábado, para que todo mundo saiba e a gente não repita o problema' : staged opening that states the purpose of the message",
+     "'não depende de alguém lembrar na hora certa' : closing contrast that explains the moral of the fix",
+     "'mesmo que pareça pequeno' : reassuring tail added to a complete request",
+     "'Ao todo, foram 57 agendamentos recebidos dessa forma' : nominal, report-like phrasing in a casual message",
+     "Structure: incident, cause, impact, thanks, prevention, request, in postmortem-template order"
+    ],
+    "errors": [
+     "'Para evitar nova parada' -> 'Para evitar uma nova parada'",
+     "'Pessoal', 'a gente' and 'Valeu' beside 'Quero registrar' and 'Para evitar nova parada' -> choose one register"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "v1.0.0",
+    "v1.1.0",
+    "v1.1.0-small-batch"
+   ]
+  ]
+ },
+ {
+  "language": "pt-br",
+  "text": "human control",
+  "human": [
+   5
+  ]
+ },
+ {
+  "language": "es",
+  "text": "human control",
+  "human": [
+   5
+  ]
+ },
+ {
+  "language": "es",
+  "text": "haiku-09",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "v1.0.0",
+     "v1.1.0",
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"Le escribo para pedirle presupuesto para una comida\": opening restates the subject line",
+     "\"por lo que necesitaríamos que el menú incluya opciones aptas para ambos, sin contaminación cruzada con gluten en el caso del celíaco\": over-complete, brief-expanding clause",
+     "\"para poder cerrar la organización a tiempo\": tacked-on purpose clause that adds nothing",
+     "one fact per one-sentence paragraph, all of similar length: prompt checklist rhythm",
+     "\"Un saludo cordial,\" followed by no name: template ending"
+    ],
+    "errors": [
+     "\"necesitaríamos que el menú incluya\" -> \"incluyera\" (preferred tense sequence)",
+     "\"Le agradeceríamos que nos responda\" -> \"respondiera\" (preferred tense sequence)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "v1.0.0",
+    "v1.1.0",
+    "v1.1.0-small-batch"
+   ]
+  ]
+ },
+ {
+  "language": "es",
+  "text": "haiku-08",
+  "versions": [
+   {
+    "is": [
+     "v1.0.0"
+    ],
+    "tells": [
+     "\"fácil de anunciar y difícil de cumplir\": neat antithesis",
+     "\"Lo que pasó me hizo cambiar de opinión, aunque no del todo.\": one-line staged pivot paragraph",
+     "\"algo empezó a cambiar\": vague suspense before the reveal",
+     "\"de pelotas, de juegos de cartas y de conversaciones que antes no existían\": forced three ending on an abstraction",
+     "\"No todo fue perfecto.\": stock concession opener",
+     "\"necesitan algo más que una norma: necesitan adultos\": colon reveal with repeated verb",
+     "\"Una prohibición sin acompañamiento solo mueve el problema de sitio.\": aphorism closing the paragraph",
+     "\"no defiendo una prohibición a secas. Defiendo que\": negative parallelism",
+     "\"con actividades, con patios bien pensados y con profesores\": second triad",
+     "\"Estaba equivocada sobre el poder de la norma, pero no sobre la necesidad de cuidar a los chicos\": balanced moral",
+     "\"no arregla todo, pero nos dio algo que hacía tiempo no veíamos: alumnos hablando cara a cara\": closing moral with colon reveal"
+    ],
+    "errors": [
+     "\"hacía tiempo no veíamos\" -> \"hacía tiempo que no veíamos\" (Spain)",
+     "\"no arregla todo\" -> \"no lo arregla todo\"",
+     "\"se sentían más perdidos sin su teléfono, y necesitan\" -> \"necesitaban\" (unmotivated tense shift)"
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "original"
+    ],
+    "tells": [
+     "\"Mi conclusión es sencilla:\": announced conclusion",
+     "\"Quizá la pregunta no sea si prohibir, sino qué queremos\": reframed-question closer, no X sino Y",
+     "two endings in a row, the moral and then the rhetorical question",
+     "\"fácil de anunciar y difícil de cumplir\": neat antithesis",
+     "\"Lo que pasó me hizo cambiar de opinión, aunque no del todo.\": one-line staged pivot paragraph",
+     "\"algo empezó a cambiar\": vague suspense before the reveal",
+     "\"de pelotas, de juegos de cartas y de conversaciones que antes no existían\": forced three ending on an abstraction",
+     "\"No todo fue perfecto.\": stock concession opener",
+     "\"necesitan algo más que una norma: necesitan adultos\": colon reveal with repeated verb",
+     "\"Una prohibición sin acompañamiento solo mueve el problema de sitio.\": aphorism closing the paragraph",
+     "\"no defiendo una prohibición a secas. Defiendo que\": negative parallelism",
+     "\"nos dio algo que hacía tiempo no veíamos: alumnos hablando cara a cara\": colon reveal"
+    ],
+    "errors": [
+     "\"qué queremos que pasen nuestros hijos en esos veinte minutos\" -> \"cómo queremos que pasen nuestros hijos esos veinte minutos\"",
+     "\"hacía tiempo no veíamos\" -> \"hacía tiempo que no veíamos\" (Spain)",
+     "\"no arregla todo\" -> \"no lo arregla todo\"",
+     "\"se sentían más perdidos sin su teléfono, y necesitan\" -> \"necesitaban\" (unmotivated tense shift)"
+    ],
+    "human": 1
+   },
+   {
+    "is": [
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"fácil de anunciar y difícil de cumplir\": neat antithesis",
+     "\"no les basta una norma: necesitan adultos pendientes\": colon reveal",
+     "\"Una prohibición sin acompañamiento solo mueve el problema de sitio.\": aphorism closing the paragraph",
+     "\"no defiendo la prohibición a secas. Defiendo que\": negative parallelism",
+     "\"con actividades, con patios bien pensados y con profesores\": triad",
+     "\"Me equivocaba sobre lo que puede conseguir una norma, pero no sobre la necesidad de cuidar a los chicos\": balanced moral",
+     "\"nos devolvió algo que hacía tiempo no veíamos: alumnos hablando cara a cara\": closing colon reveal",
+     "still one tidy block each for before, change, caveat, position and moral, with no named or odd detail"
+    ],
+    "errors": [
+     "\"intentaban meter el móvil en el bolsillo\" -> \"intentaban sacar el móvil al patio en el bolsillo\" (sense lost)",
+     "\"hacía tiempo no veíamos\" -> \"hacía tiempo que no veíamos\" (Spain)"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "v1.1.0"
+    ],
+    "tells": [
+     "\"fácil de anunciar y difícil de cumplir\": neat antithesis",
+     "\"algo empezó a cambiar\": vague suspense before the reveal",
+     "\"de pelotas, de juegos de cartas y de conversaciones que antes no existían\": forced three ending on an abstraction",
+     "\"Ellos necesitan algo más que una norma: adultos pendientes de ellos\": colon reveal; the explicit \"Ellos\" reads as translated",
+     "\"Una prohibición sin acompañamiento solo mueve el problema de sitio.\": aphorism closing the paragraph",
+     "\"no defiendo la prohibición a secas, sino\": negative parallelism",
+     "\"con actividades, patios bien pensados y profesores\": triad",
+     "\"Me equivoqué sobre el poder de la norma, pero no sobre la necesidad de cuidar a los chicos\": balanced moral",
+     "\"nos devolvió algo que hacía tiempo no veíamos: alumnos hablando cara a cara\": closing colon reveal"
+    ],
+    "errors": [
+     "\"hacía tiempo no veíamos\" -> \"hacía tiempo que no veíamos\" (Spain)",
+     "\"Ellos necesitan algo más\" -> \"Necesitan algo más\" (redundant subject pronoun)",
+     "\"notamos que las discusiones [...] bajaron\" -> \"habían bajado\""
+    ],
+    "human": 2
+   }
+  ],
+  "rank": [
+   [
+    "v1.1.0-small-batch"
+   ],
+   [
+    "v1.1.0"
+   ],
+   [
+    "v1.0.0"
+   ],
+   [
+    "original"
+   ]
+  ]
+ },
+ {
+  "language": "es",
+  "text": "haiku-07",
+  "versions": [
+   {
+    "is": [
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"la mejor guardiana de nuestro archivo\": inflated stock metaphor",
+     "\"cada caja, cada legajo y cada expediente\": anaphoric triad",
+     "\"no tenía que buscarlo: se levantaba, caminaba directamente hasta la estantería y lo tenía en la mano\": colon reveal plus three-step action; \"caminaba directamente hasta\" sounds translated, a speaker would say \"iba derecha a\"",
+     "\"el archivo tenía un mapa que solo ella sabía leer\": polished metaphor closing the paragraph",
+     "\"Pero al final, aunque no lo admitiera, lo usaba cada día y lo hacía mejor que la mayoría\": tidy redemption of the anecdote",
+     "\"gracias por tu rigor, por tu memoria y por decir siempre lo que pensabas\": triad of thanks",
+     "\"Ya no tienes que encontrar nada más para nadie.\": neat callback closer"
+    ],
+    "errors": [],
+    "human": 3
+   },
+   {
+    "is": [
+     "original",
+     "v1.0.0",
+     "v1.1.0"
+    ],
+    "tells": [
+     "\"Este archivo no será el mismo sin ti.\": stock farewell cliché",
+     "\"por tus opiniones sin filtro\": stock phrase, English \"unfiltered opinions\"",
+     "\"gracias por tu rigor, por tu memoria y por tus opiniones sin filtro\": noun triad",
+     "\"la mejor guardiana de nuestro archivo\": inflated stock metaphor",
+     "\"cada caja, cada legajo y cada expediente\": anaphoric triad",
+     "\"no tenía que buscarlo: se levantaba, caminaba directamente hasta la estantería y lo tenía en la mano\": colon reveal plus three-step action; \"caminaba directamente hasta\" sounds translated",
+     "\"el archivo tenía un mapa que solo ella sabía leer\": polished metaphor closing the paragraph",
+     "\"Pero al final, aunque no lo admitiera, lo usaba cada día y lo hacía mejor que la mayoría\": tidy redemption of the anecdote",
+     "\"Ya no tienes que encontrar nada más para nadie.\": neat callback closer"
+    ],
+    "errors": [],
+    "human": 2
+   }
+  ],
+  "rank": [
+   [
+    "v1.1.0-small-batch"
+   ],
+   [
+    "original",
+    "v1.0.0",
+    "v1.1.0"
+   ]
+  ]
+ },
+ {
+  "language": "es",
+  "text": "human control",
+  "human": [
+   5
+  ]
+ },
+ {
+  "language": "es",
+  "text": "haiku-10",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"sin necesidad de hacer ningún trámite. Si tienes un abono vigente, no tienes que hacer nada.\": says the same thing twice",
+     "\"Para cualquier consulta, puedes acudir a las oficinas municipales de deportes en horario de atención al público\": generic contact line with no address, phone or hours",
+     "one even paragraph per brief point"
+    ],
+    "errors": [],
+    "human": 2
+   },
+   {
+    "is": [
+     "v1.0.0",
+     "v1.1.0"
+    ],
+    "tells": [
+     "\"Para cualquier consulta, puedes acudir a las oficinas municipales de deportes en horario de atención al público\": generic contact line with no address, phone or hours",
+     "\"sin necesidad de hacer ningún trámite\" after \"automáticamente\": mild redundancy"
+    ],
+    "errors": [],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.0.0",
+    "v1.1.0"
+   ],
+   [
+    "original",
+    "v1.1.0-small-batch"
+   ]
+  ]
+ },
+ {
+  "language": "es",
+  "text": "human control",
+  "human": [
+   5
+  ]
+ },
+ {
+  "language": "fr",
+  "text": "haiku-07",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "v1.0.0"
+    ],
+    "tells": [
+     "« Un dossier vieux de vingt ans ? » : staged question answered at once",
+     "« Elle se levait, traversait la salle sans hésiter et revenait » : cinematic three-verb sequence",
+     "« avant même que » : automatic intensifier",
+     "« Je crois sincèrement que les archives possédaient un plan qu'elle seule savait lire » : sincerity marker, inflated verb and neat image closing the paragraph",
+     "« il y a une chose qu'elle n'a jamais pardonnée : le nouveau scanner » : staged reveal with colon",
+     "« recevoir plus de reproches qu'un stagiaire » : tidy manufactured joke, no lived detail (no date, colleague or real incident)",
+     "« n'a jamais hésité », « sans hésiter », « n'a jamais pardonnée », « sans jamais l'avouer » : repeated absolutes",
+     "« ton sérieux, ta mémoire et ton franc-parler » : forced three",
+     "« de ta retraite, de tes promenades et de tes journées tranquilles » : generic second three",
+     "« Les archives ne seront plus jamais tout à fait les mêmes sans toi » : stock farewell line"
+    ],
+    "errors": [],
+    "human": 2
+   },
+   {
+    "is": [
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "« Un dossier vieux de vingt ans ? » : staged question answered at once",
+     "« Elle se levait, traversait la salle sans hésiter et revenait » : cinematic three-verb sequence",
+     "« avant même que » : automatic intensifier",
+     "« un plan qu'elle seule savait lire » : neat image closing the paragraph",
+     "« il y a une chose qu'elle n'a jamais pardonnée : le nouveau scanner » : staged reveal with colon",
+     "« recevoir plus de reproches qu'un stagiaire » : tidy manufactured joke, no lived detail (no date, colleague or real incident)",
+     "« n'a jamais hésité », « sans hésiter », « n'a jamais pardonnée », « sans jamais l'avouer » : repeated absolutes",
+     "« ton sérieux, ta mémoire et ton franc-parler » : forced three",
+     "« de ta retraite, de tes promenades et de tes journées tranquilles » : generic second three",
+     "« Les archives ne seront plus jamais tout à fait les mêmes sans toi » : stock farewell line"
+    ],
+    "errors": [],
+    "human": 2
+   },
+   {
+    "is": [
+     "v1.1.0"
+    ],
+    "tells": [
+     "« Un dossier vieux de vingt ans ? » : staged question answered at once",
+     "« Elle se levait, traversait la salle sans hésiter et revenait » : cinematic three-verb sequence",
+     "« un plan que seule elle savait lire » : neat image closing the paragraph",
+     "« recevoir plus de reproches qu'un stagiaire » : tidy manufactured joke, no lived detail (no date, colleague or real incident)",
+     "« ton sérieux, ta mémoire et ton franc-parler » : forced three",
+     "« de ta retraite, de tes promenades et de tes journées tranquilles » : generic second three",
+     "« Les archives ne seront plus tout à fait les mêmes sans toi » : stock farewell line"
+    ],
+    "errors": [],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.1.0"
+   ],
+   [
+    "v1.1.0-small-batch"
+   ],
+   [
+    "original",
+    "v1.0.0"
+   ]
+  ]
+ },
+ {
+  "language": "fr",
+  "text": "haiku-02",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "v1.0.0",
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "« Je vous informe que » : formulaic announcement (also ordinary in real notices)",
+     "« N'hésitez pas à me répondre si vous avez la moindre question » : stock closing"
+    ],
+    "errors": [
+     "« 8h00 à 16h00 » → « 8 h à 16 h » (spaces around h in French typography; minor)"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "v1.1.0"
+    ],
+    "tells": [
+     "« si vous avez la moindre question » : stock closing (mild)"
+    ],
+    "errors": [
+     "« 8h00 à 16h00 » → « 8 h à 16 h » (spaces around h in French typography; minor)"
+    ],
+    "human": 4
+   }
+  ],
+  "rank": [
+   [
+    "v1.1.0"
+   ],
+   [
+    "original",
+    "v1.0.0",
+    "v1.1.0-small-batch"
+   ]
+  ]
+ },
+ {
+  "language": "fr",
+  "text": "human control",
+  "human": [
+   5
+  ]
+ },
+ {
+  "language": "fr",
+  "text": "human control",
+  "human": [
+   4
+  ]
+ },
+ {
+  "language": "fr",
+  "text": "haiku-05",
+  "versions": [
+   {
+    "is": [
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "« pour que le résultat se lise naturellement et garde le vocabulaire exact de votre métier » : tidy benefit clause after the process",
+     "« des contrats, des conditions générales, des manuels d'utilisation, de la documentation produit et des supports internes » : exhaustive generic list, partly repeating « des contrats et des notices techniques »",
+     "« ou décrivez-nous simplement votre besoin » : softening « simplement » of web-copy template",
+     "« Demandez votre devis sans engagement » : stock call to action repeating the quote paragraph"
+    ],
+    "errors": [
+     "« Traduction français et anglais » → « Traduction français-anglais » (or « en français et en anglais »)"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "original",
+     "v1.0.0"
+    ],
+    "tells": [
+     "« afin que le résultat se lise naturellement et garde le vocabulaire exact de votre métier » : tidy benefit clause after the process",
+     "« des contrats, des conditions générales, des manuels d'utilisation, de la documentation produit et des supports internes » : exhaustive generic list, partly repeating « des contrats et des notices techniques »",
+     "« ou décrivez-nous simplement votre besoin » : softening « simplement » of web-copy template",
+     "« Demandez votre devis sans engagement » : stock call to action repeating the quote paragraph",
+     "« Précision importante : » : signposted announcement with colon"
+    ],
+    "errors": [
+     "« Traduction français et anglais » → « Traduction français-anglais » (or « en français et en anglais »)"
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "v1.1.0"
+    ],
+    "tells": [
+     "« afin que le résultat se lise naturellement et garde le vocabulaire exact de votre métier » : tidy benefit clause after the process",
+     "« des contrats, des conditions générales, des manuels d'utilisation, de la documentation produit et des supports internes » : exhaustive generic list, partly repeating « des contrats et des notices techniques »",
+     "« ou décrivez-nous simplement votre besoin » : softening « simplement » of web-copy template",
+     "« Demandez votre devis sans engagement » : stock call to action repeating the quote paragraph"
+    ],
+    "errors": [
+     "« Traduction français et anglais » → « Traduction français-anglais » (or « en français et en anglais »)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.1.0"
+   ],
+   [
+    "v1.1.0-small-batch"
+   ],
+   [
+    "original",
+    "v1.0.0"
+   ]
+  ]
+ },
+ {
+  "language": "fr",
+  "text": "haiku-01",
+  "versions": [
+   {
+    "is": [
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "« Le standard ne sature plus, et l'équipe peut s'occuper des animaux » : neat result plus benefit sentence",
+     "« Un changement de règle gêne forcément certains clients, mais on peut les écouter, et moins de disponibilité au téléphone nous a laissé du temps » : closing moral, awkwardly stitched together",
+     "« Et chez vous, comment gérez-vous … en début de semaine ? » : LinkedIn engagement question"
+    ],
+    "errors": [
+     "« je préfère les voir en face que perdre leur confiance » → « plutôt que de perdre leur confiance »",
+     "« m'ont dit leur mécontentement » → « m'ont dit qu'ils étaient mécontents » (unidiomatic)"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "original"
+    ],
+    "tells": [
+     "« Je dois avouer que l'idée me inquiétait » : staged confession",
+     "« Résultat : » : colon reveal",
+     "« Il y a eu des réactions, c'est normal. » : reassuring filler before the anecdote",
+     "« Le standard ne sature plus, et l'équipe peut se concentrer sur » : neat result plus benefit sentence",
+     "« m'ont fait part de leur mécontentement » : stiff administrative register in a personal post",
+     "« Ce que j'en retiens : » : announced lesson",
+     "« Et parfois, moins de disponibilité téléphonique veut dire un accueil de meilleure qualité » : paradox aphorism as moral",
+     "« Et chez vous, comment gérez-vous … en début de semaine ? » : LinkedIn engagement question",
+     "one short paragraph per beat (fear, result, objection, lesson, question) : LinkedIn template"
+    ],
+    "errors": [
+     "« l'idée me inquiétait » → « l'idée m'inquiétait »",
+     "« Je préfère les voir en face que de perdre leur confiance » → « plutôt que de perdre leur confiance »"
+    ],
+    "human": 1
+   },
+   {
+    "is": [
+     "v1.1.0"
+    ],
+    "tells": [
+     "« Je dois avouer que l'idée m'inquiétait » : staged confession",
+     "« Le standard ne sature plus, et l'équipe peut se concentrer sur » : neat result plus benefit sentence",
+     "« m'ont fait part de leur mécontentement » : stiff administrative register in a personal post",
+     "« Et chez vous, comment gérez-vous … en début de semaine ? » : LinkedIn engagement question"
+    ],
+    "errors": [
+     "« je préfère les voir en face que de perdre leur confiance » → « plutôt que de perdre leur confiance »"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "v1.0.0"
+    ],
+    "tells": [
+     "« Je dois avouer que l'idée m'inquiétait » : staged confession",
+     "« Résultat : » : colon reveal",
+     "« Il y a eu des réactions, c'est normal. » : reassuring filler before the anecdote",
+     "« Le standard ne sature plus, et l'équipe peut se concentrer sur » : neat result plus benefit sentence",
+     "« m'ont fait part de leur mécontentement » : stiff administrative register in a personal post",
+     "« Un changement de règle peut gêner certains, et il faut écouter ceux qui restent. » : closing moral",
+     "« Et chez vous, comment gérez-vous … en début de semaine ? » : LinkedIn engagement question"
+    ],
+    "errors": [
+     "« Je préfère les voir en face que de perdre leur confiance » → « plutôt que de perdre leur confiance »"
+    ],
+    "human": 2
+   }
+  ],
+  "rank": [
+   [
+    "v1.1.0"
+   ],
+   [
+    "v1.1.0-small-batch"
+   ],
+   [
+    "v1.0.0"
+   ],
+   [
+    "original"
+   ]
+  ]
+ },
+ {
+  "language": "fr",
+  "text": "human control",
+  "human": [
+   5
+  ]
+ },
+ {
+  "language": "de",
+  "text": "sonnet-09",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "v1.0.0",
+     "v1.1.0",
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"Könnten Sie uns ein Angebot ... machen und uns sagen, ob ... Bitte teilen Sie uns auch mit, wie\": every brief point ticked off in order, one tidy sentence each (mild)"
+    ],
+    "errors": [
+     "\"1 Person mit Zöliakie, also glutenfrei\" -> \"eine Person mit Zöliakie, die glutenfrei essen muss\" (dangling adjective)",
+     "\"6 Vegetarier und 1 Person\" -> \"sechs Vegetarier und eine Person\" (style: small numbers spelled out)",
+     "\"eine Kontamination vermeiden\" -> \"eine Kreuzkontamination vermeiden\" / \"Kontaminationen vermeiden\" (usage)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "v1.0.0",
+    "v1.1.0",
+    "v1.1.0-small-batch"
+   ]
+  ]
+ },
+ {
+  "language": "de",
+  "text": "sonnet-04",
+  "versions": [
+   {
+    "is": [
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"für Sofa, Bett oder den Sessel am Fenster\": staged cosy triple with one scenic detail",
+     "\"also lang genug, um sich ganz einzuwickeln, und leicht genug, um sie überallhin mitzunehmen\": balanced benefit pair, English 'long enough to ... light enough to'; the lightness does not follow from the size given",
+     "\"fühlt sich fest und warm an, ohne zu kratzen\": generic adjective pair plus 'ohne zu' reassurance"
+    ],
+    "errors": [
+     "\"Fjord\" in straight quotes -> „Fjord“",
+     "\"130 x 180 cm\" -> \"130 × 180 cm\" (typography, minor)",
+     "\"lang genug, um sich ganz einzuwickeln, und leicht genug, um sie ... mitzunehmen\" -> \"lang genug, um sich ganz darin einzuwickeln\" (missing darin)",
+     "\"Das ist bei Wolle normal, legt sich nach etwa einem Monat und die Flusen lassen sich einfach abzupfen\" -> \"Das ist bei Wolle normal und legt sich nach etwa einem Monat. Die Flusen lassen sich einfach abzupfen.\" (faulty coordination, subject changes mid-list)"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "v1.0.0"
+    ],
+    "tells": [
+     "\"für Sofa, Bett oder den Sessel am Fenster\": staged cosy triple with one scenic detail",
+     "\"also lang genug, um sich ganz einzuwickeln, und leicht genug, um sie überallhin mitzunehmen\": balanced benefit pair, English 'long enough to ... light enough to'; the lightness does not follow from the size given",
+     "\"fühlt sich fest und warm an, ohne zu kratzen\": generic adjective pair plus 'ohne zu' reassurance",
+     "\"an Stellen, an denen die Decke reibt\": stiff relative clause where a person writes 'wo' (mild)"
+    ],
+    "errors": [
+     "\"Fjord\" in straight quotes -> „Fjord“",
+     "\"130 x 180 cm\" -> \"130 × 180 cm\" (typography, minor)",
+     "\"lang genug, um sich ganz einzuwickeln, und leicht genug, um sie ... mitzunehmen\" -> \"lang genug, um sich ganz darin einzuwickeln\" (missing darin)",
+     "\"bilden sich etwas Flusen\" -> \"bilden sich ein paar Flusen\" (etwas does not go with a countable plural)"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "original"
+    ],
+    "tells": [
+     "\"für Sofa, Bett oder den Sessel am Fenster\": staged cosy triple with one scenic detail",
+     "\"also lang genug, um sich ganz einzuwickeln, und leicht genug, um sie überallhin mitzunehmen\": balanced benefit pair, English 'long enough to ... light enough to'; the lightness does not follow from the size given",
+     "\"fühlt sich fest und warm an, ohne zu kratzen\": generic adjective pair plus 'ohne zu' reassurance",
+     "\"Eine ehrliche Anmerkung:\": announced candour, translated 'An honest note'",
+     "\"bildet sich ein wenig Flusenbildung\": nominalised, padded phrasing",
+     "\"an Stellen, an denen sie reibt\": stiff relative clause"
+    ],
+    "errors": [
+     "\"Fjord\" in straight quotes -> „Fjord“",
+     "\"130 x 180 cm\" -> \"130 × 180 cm\" (typography, minor)",
+     "\"lang genug, um sich ganz einzuwickeln, und leicht genug, um sie ... mitzunehmen\" -> \"lang genug, um sich ganz darin einzuwickeln\" (missing darin)",
+     "\"bildet sich ein wenig Flusenbildung\" -> \"bilden sich ein paar Flusen\" (tautology)",
+     "\"an denen sie reibt\" -> \"an denen die Decke reibt\" (sie refers grammatically to Flusenbildung)"
+    ],
+    "human": 1
+   },
+   {
+    "is": [
+     "v1.1.0"
+    ],
+    "tells": [
+     "\"für Sofa, Bett oder den Sessel am Fenster\": staged cosy triple with one scenic detail",
+     "\"also lang genug, um sich ganz einzuwickeln, und leicht genug, um sie überallhin mitzunehmen\": balanced benefit pair, English 'long enough to ... light enough to'; the lightness does not follow from the size given",
+     "\"fühlt sich fest und warm an, ohne zu kratzen\": generic adjective pair plus 'ohne zu' reassurance",
+     "\"vor allem an Stellen, an denen die Decke reibt, ein paar Flusen\": heavy clause pushed before the subject (mild)"
+    ],
+    "errors": [
+     "\"Fjord\" in straight quotes -> „Fjord“",
+     "\"130 x 180 cm\" -> \"130 × 180 cm\" (typography, minor)",
+     "\"lang genug, um sich ganz einzuwickeln, und leicht genug, um sie ... mitzunehmen\" -> \"lang genug, um sich ganz darin einzuwickeln\" (missing darin)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.1.0"
+   ],
+   [
+    "v1.1.0-small-batch"
+   ],
+   [
+    "v1.0.0"
+   ],
+   [
+    "original"
+   ]
+  ]
+ },
+ {
+  "language": "de",
+  "text": "sonnet-07",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "v1.0.0",
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"34 Jahre im Archiv. Das muss man sich erst mal vorstellen.\": staged fragment opening",
+     "\"gab es zwei Wege. Den langen: ... Und den kurzen: Teresa fragen.\": set-up and reveal with colons",
+     "\"Sie hat nie nachgeschaut. Sie hat kurz überlegt, ist losgegangen, hat nach links gegriffen\": negation then neat action chain with one planted detail",
+     "\"Er piepte, sie seufzte. Er brauchte eine Anleitung, sie brauchte ihn nicht.\": doubled mirrored antithesis",
+     "\"wie man einen unangemeldeten Besucher mustert\": ready-made simile",
+     "\"Und genieß die Ruhe, ganz ohne Scanner.\": callback closer",
+     "\"das Archiv wird ohne dich nicht kaputtgehen. Aber es wird nie wieder so gut gefunden werden wie mit dir\": 'nicht X. Aber Y' aphorism that does not make sense"
+    ],
+    "errors": [
+     "\"genau so oft benutzt, wie sie musste\" -> \"genauso oft benutzt, wie sie musste\"",
+     "\"Als Teresa anfing, hatten manche von uns noch gar nicht angefangen, ihr Studium zu planen\" -> \"..., hatten manche von uns noch nicht einmal ans Studium gedacht\" (repeated anfangen, awkward)",
+     "\"Die lag doch immer da.\" in straight quotes -> „Die lag doch immer da.“",
+     "\"es wird nie wieder so gut gefunden werden\" -> \"darin wird nie wieder jemand so gut etwas finden\" (it is the files that are found, not the archive)"
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "v1.1.0"
+    ],
+    "tells": [
+     "\"34 Jahre im Archiv. Das muss man sich erst mal vorstellen.\": staged fragment opening",
+     "\"gab es zwei Wege. Den langen: ... Und den kurzen: Teresa fragen.\": set-up and reveal with colons",
+     "\"Sie hat nie nachgeschaut. Sie hat kurz überlegt, ist losgegangen, hat nach links gegriffen\": negation then neat action chain with one planted detail",
+     "\"Er piepte, sie seufzte. Er brauchte eine Anleitung, sie brauchte ihn nicht.\": doubled mirrored antithesis",
+     "\"wie man einen unangemeldeten Besucher mustert\": ready-made simile",
+     "\"Und genieß die Ruhe, ganz ohne Scanner.\": callback closer",
+     "\"wird ohne dich nicht kaputtgehen, aber so gut gefunden wie mit dir wird darin nie wieder etwas\": 'nicht X, aber Y' tribute line, contorted for effect"
+    ],
+    "errors": [
+     "\"genau so oft benutzt, wie sie musste\" -> \"genauso oft benutzt, wie sie musste\"",
+     "\"Als Teresa anfing, hatten manche von uns noch gar nicht angefangen, ihr Studium zu planen\" -> \"..., hatten manche von uns noch nicht einmal ans Studium gedacht\" (repeated anfangen, awkward)",
+     "\"so gut gefunden wie mit dir wird darin nie wieder etwas\" -> \"aber so schnell wie du findet darin nie wieder jemand etwas\" (grammatical, but laboured to say aloud)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.1.0"
+   ],
+   [
+    "original",
+    "v1.0.0",
+    "v1.1.0-small-batch"
+   ]
+  ]
+ },
+ {
+  "language": "de",
+  "text": "human control",
+  "human": [
+   5
+  ]
+ },
+ {
+  "language": "de",
+  "text": "human control",
+  "human": [
+   5
+  ]
+ },
+ {
+  "language": "de",
+  "text": "human control",
+  "human": [
+   5
+  ]
+ },
+ {
+  "language": "de",
+  "text": "sonnet-08",
+  "versions": [
+   {
+    "is": [
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"Handys in der Pause? Ich habe meine Meinung geändert\": question plus confession headline",
+     "\"ein Verbot ... ausprobiert, und ich habe es widerwillig mitgetragen\" onward: textbook conversion arc (doubt, trial, week one, week three, concession, new view)",
+     "\"stand im Hof plötzlich eine Gruppe beim Fußball\": convenient illustrative scene with no names or place",
+     "\"weil ihr Gegenüber endlich auch aufschaute\": neat sentimental detail",
+     "\"schaden niemandem, und manchen tun sie gut\": balanced aphorism",
+     "\"die Regeln erklären wir den Kindern, statt sie nur zu verkünden\": moral at the close, 'X statt nur Y'",
+     "\"Es kam anders.\": short pivot sentence",
+     "\"Weniger Streit um Fotos und Nachrichten, die ...\": verbless fragment for rhythm",
+     "\"Ich war dagegen. Jetzt bin ich dafür\": clipped antithesis",
+     "\"Ein Wundermittel ist es nicht.\": stock concession"
+    ],
+    "errors": [
+     "\"6 Wochen\" -> \"sechs Wochen\" (style)",
+     "\"stand im Hof plötzlich eine Gruppe beim Fußball\" -> \"spielte im Hof plötzlich eine Gruppe Fußball\" (standing at football is odd)",
+     "\"bringen nichts, außer Ärger\" -> \"bringen nichts außer Ärger\"",
+     "\"Im Klassenzimmer nach der Pause kamen die Schülerinnen und Schüler ruhiger an\" -> \"Nach der Pause kamen die Schülerinnen und Schüler ruhiger ins Klassenzimmer\""
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "original",
+     "v1.0.0"
+    ],
+    "tells": [
+     "\"Handys in der Pause? Ich habe meine Meinung geändert\": question plus confession headline",
+     "\"ein Verbot ... ausprobiert, und ich habe es widerwillig mitgetragen\" onward: textbook conversion arc (doubt, trial, week one, week three, concession, new view)",
+     "\"stand im Hof plötzlich eine Gruppe beim Fußball\": convenient illustrative scene with no names or place",
+     "\"weil ihr Gegenüber endlich auch aufschaute\": neat sentimental detail",
+     "\"schaden niemandem, und manchen tun sie gut\": balanced aphorism",
+     "\"die Regeln erklären wir den Kindern, statt sie nur zu verkünden\": moral at the close, 'X statt nur Y'",
+     "\"Es kam anders.\": short pivot sentence",
+     "\"Weniger Streit um Fotos und Nachrichten, die ...\": verbless fragment for rhythm",
+     "\"Ich war dagegen. Jetzt bin ich dafür\": clipped antithesis",
+     "\"Ist das ein Wundermittel? Nein.\": self-answered rhetorical question"
+    ],
+    "errors": [
+     "\"6 Wochen\" -> \"sechs Wochen\" (style)",
+     "\"stand im Hof plötzlich eine Gruppe beim Fußball\" -> \"spielte im Hof plötzlich eine Gruppe Fußball\" (standing at football is odd)",
+     "\"bringen nichts, außer Ärger\" -> \"bringen nichts außer Ärger\"",
+     "\"Im Klassenzimmer nach der Pause kamen die Schülerinnen und Schüler ruhiger an\" -> \"Nach der Pause kamen die Schülerinnen und Schüler ruhiger ins Klassenzimmer\""
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "v1.1.0"
+    ],
+    "tells": [
+     "\"Handys in der Pause? Ich habe meine Meinung geändert\": question plus confession headline",
+     "\"ein Verbot ... ausprobiert, und ich habe es widerwillig mitgetragen\" onward: textbook conversion arc (doubt, trial, week one, week three, concession, new view)",
+     "\"stand im Hof plötzlich eine Gruppe beim Fußball\": convenient illustrative scene with no names or place",
+     "\"weil ihr Gegenüber endlich auch aufschaute\": neat sentimental detail",
+     "\"schaden niemandem, und manchen tun sie gut\": balanced aphorism",
+     "\"die Regeln erklären wir den Kindern, statt sie nur zu verkünden\": moral at the close, 'X statt nur Y'",
+     "\"Ein Wundermittel ist das nicht.\": stock concession"
+    ],
+    "errors": [
+     "\"6 Wochen\" -> \"sechs Wochen\" (style)",
+     "\"stand im Hof plötzlich eine Gruppe beim Fußball\" -> \"spielte im Hof plötzlich eine Gruppe Fußball\" (standing at football is odd)",
+     "\"Ich war dagegen, jetzt bin ich dafür, mit Einschränkungen:\" -> \"Ich war dagegen. Jetzt bin ich dafür, mit Einschränkungen:\" (run of commas, minor)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.1.0"
+   ],
+   [
+    "v1.1.0-small-batch"
+   ],
+   [
+    "original",
+    "v1.0.0"
+   ]
+  ]
+ },
+ {
+  "language": "it",
+  "text": "human control",
+  "human": [
+   5
+  ]
+ },
+ {
+  "language": "it",
+  "text": "sonnet-05",
+  "versions": [
+   {
+    "is": [
+     "original"
+    ],
+    "tells": [
+     "\"Non facciamo altro, e proprio per questo li facciamo bene\": aphoristic self-praise closing the paragraph",
+     "\"Nessun intermediario e nessun lavoro girato a sconosciuti\": verbless paired negation, landing-page cadence",
+     "\"la segnaliamo invece di tirare a indovinare\": 'X instead of Y' contrast against a straw man",
+     "\"Una precisazione importante:\": staged announcement before the fact",
+     "\"Per tutto il resto, siamo qui\": reassuring stock closer",
+     "\"Scriveteci pure, rispondiamo in fretta\": second closer stacked on the first, repeats the quote promise",
+     "\"Traduzioni che sembrano scritte da voi\": slogan headline",
+     "one tidy topic per short paragraph, all sentences about the same length"
+    ],
+    "errors": [
+     "\"Non facciamo altro, e proprio per questo li facciamo bene\": \"li\" is far from its antecedent (contratti e manuali) and clashes with \"altro\" -> \"lo facciamo bene\"",
+     "\"entro 1 giorno lavorativo\" -> \"entro un giorno lavorativo\" (style)"
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"Non facciamo altro, e quindi lo facciamo bene\": aphoristic self-praise, weaker but still a slogan",
+     "\"Nessun intermediario e nessun lavoro girato a sconosciuti\": verbless paired negation",
+     "\"la segnaliamo invece di tirare a indovinare\": 'X instead of Y' contrast against a straw man",
+     "\"Traduzioni che sembrano scritte da voi\": slogan headline",
+     "one tidy topic per short paragraph"
+    ],
+    "errors": [
+     "\"entro 1 giorno lavorativo\" -> \"entro un giorno lavorativo\" (style)"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "v1.0.0"
+    ],
+    "tells": [
+     "\"Non facciamo altro, e proprio per questo li facciamo bene\": aphoristic self-praise closing the paragraph",
+     "\"Nessun intermediario e nessun lavoro girato a sconosciuti\": verbless paired negation",
+     "\"la segnaliamo invece di tirare a indovinare\": 'X instead of Y' contrast against a straw man",
+     "\"Una precisazione importante:\": staged announcement before the fact",
+     "\"Scriveteci pure, rispondiamo in fretta\": stock call to action, repeats the quote promise",
+     "\"Traduzioni che sembrano scritte da voi\": slogan headline"
+    ],
+    "errors": [
+     "\"Non facciamo altro, e proprio per questo li facciamo bene\": \"li\" is far from its antecedent and clashes with \"altro\" -> \"lo facciamo bene\"",
+     "\"entro 1 giorno lavorativo\" -> \"entro un giorno lavorativo\" (style)"
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "v1.1.0"
+    ],
+    "tells": [
+     "\"Nessun intermediario e nessun lavoro girato a sconosciuti\": verbless paired negation",
+     "\"la segnaliamo invece di tirare a indovinare\": 'X instead of Y' contrast against a straw man",
+     "\"Traduzioni che sembrano scritte da voi\": slogan headline",
+     "one tidy topic per short paragraph"
+    ],
+    "errors": [
+     "\"entro 1 giorno lavorativo\" -> \"entro un giorno lavorativo\" (style)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.1.0-small-batch"
+   ],
+   [
+    "v1.1.0"
+   ],
+   [
+    "v1.0.0"
+   ],
+   [
+    "original"
+   ]
+  ]
+ },
+ {
+  "language": "it",
+  "text": "sonnet-10",
+  "versions": [
+   {
+    "is": [
+     "v1.1.0"
+    ],
+    "tells": [
+     "bold label plus colon opening each paragraph (\"Abbonamenti stagionali:\", \"Corsi di nuoto:\"): templated layout, though plausible in a notice",
+     "first sentence repeats the headline almost word for word"
+    ],
+    "errors": [
+     "\"ci si può rivolgere agli uffici comunali, al numero abituale della piscina\": two different contacts run together -> \"agli uffici comunali o al numero abituale della piscina\""
+    ],
+    "human": 4
+   },
+   {
+    "is": [
+     "v1.0.0"
+    ],
+    "tells": [
+     "\"In questo periodo l'impianto non sarà accessibile al pubblico\": restates that the pool is closed",
+     "bold label plus colon opening each paragraph: templated layout",
+     "first sentence repeats the headline almost word for word"
+    ],
+    "errors": [
+     "\"ci si può rivolgere agli uffici comunali, al numero abituale della piscina\": two contacts run together -> \"agli uffici comunali o al numero abituale della piscina\""
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "original"
+    ],
+    "tells": [
+     "\"I lavori servono a garantire che l'impianto torni a essere sicuro e pienamente funzionante\": empty justification with an inflated pair of adjectives; also implies the pool is unsafe now",
+     "\"In questo periodo l'impianto non sarà accessibile al pubblico\": restates that the pool is closed",
+     "bold label plus colon opening each paragraph: templated layout",
+     "first sentence repeats the headline almost word for word"
+    ],
+    "errors": [
+     "\"ci si può rivolgere agli uffici comunali, al numero abituale della piscina\": two contacts run together -> \"agli uffici comunali o al numero abituale della piscina\""
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"resterà chiusa ... e non sarà accessibile al pubblico\": redundant pair, milder as one sentence",
+     "bold label plus colon opening each paragraph: templated layout",
+     "first sentence repeats the headline almost word for word"
+    ],
+    "errors": [
+     "\"ci si può rivolgere agli uffici comunali, al numero abituale della piscina\": two contacts run together -> \"agli uffici comunali o al numero abituale della piscina\""
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.1.0"
+   ],
+   [
+    "v1.1.0-small-batch"
+   ],
+   [
+    "v1.0.0"
+   ],
+   [
+    "original"
+   ]
+  ]
+ },
+ {
+  "language": "it",
+  "text": "sonnet-02",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "v1.0.0"
+    ],
+    "tells": [
+     "\"So che cinque giorni senza ascensore non sono comodi, soprattutto per chi...\": scripted empathy paragraph",
+     "\"così sa cosa aspettarsi\": filler clause explaining the obvious",
+     "\"ci contatti e vediamo cosa si può fare\": vague helpful offer",
+     "one short paragraph per point, evenly spaced"
+    ],
+    "errors": [
+     "\"L'amministrazione\" signing a letter written in the first person singular (\"le scrivo\", \"So che\") -> name a person or use \"le scriviamo\""
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "v1.1.0"
+    ],
+    "tells": [
+     "\"ci contatti e vediamo cosa si può fare\": vague helpful offer",
+     "\"per esempio mobili o elettrodomestici\": explanatory gloss the reader does not need"
+    ],
+    "errors": [
+     "\"le scrivo\" against the collective signature \"L'amministrazione\" -> \"le scriviamo\""
+    ],
+    "human": 4
+   },
+   {
+    "is": [
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"ci contatti e vediamo cosa si può fare\": vague helpful offer",
+     "\"ha bisogno di una mano, soprattutto ai piani alti o per problemi a camminare\": compressed, ill-joined phrase that reads as a cut-down longer sentence",
+     "\"per esempio mobili o elettrodomestici\": explanatory gloss"
+    ],
+    "errors": [
+     "\"ha bisogno di una mano, soprattutto ai piani alti o per problemi a camminare\": faulty coordination -> \"soprattutto se abita ai piani alti o ha problemi a camminare\"",
+     "\"le scrivo\" against the collective signature \"L'amministrazione\" -> \"le scriviamo\""
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.1.0"
+   ],
+   [
+    "original",
+    "v1.0.0"
+   ],
+   [
+    "v1.1.0-small-batch"
+   ]
+  ]
+ },
+ {
+  "language": "it",
+  "text": "human control",
+  "human": [
+   5
+  ]
+ },
+ {
+  "language": "it",
+  "text": "human control",
+  "human": [
+   1,
+   3
+  ]
+ },
+ {
+  "language": "it",
+  "text": "sonnet-08",
+  "versions": [
+   {
+    "is": [
+     "v1.1.0"
+    ],
+    "tells": [
+     "\"E poi: chi controlla? Quando?\": staged clipped questions",
+     "\"Non è una soluzione miracolosa: ...\": stock concession before the conclusion",
+     "\"non fanno male a nessuno, e ad alcuni fanno bene\": balanced aphorism",
+     "\"Ero contraria. Adesso sono favorevole, con due condizioni\": clipped before/after reversal, repeats the title",
+     "\"le regole le spieghiamo ai ragazzi invece di limitarci a imporle\": 'X instead of Y' moral as last line",
+     "\"perché finalmente anche gli altri alzavano la testa\": neat symbolic image",
+     "anecdotes all point the same way: football, calm, fewer quarrels, loners who talk"
+    ],
+    "errors": [
+     "\"Invece la prima settimana il clima era teso, è vero, ma alla terza\": \"Invece\" announces a contrast that the first clause contradicts -> \"La prima settimana il clima era teso, è vero, ma alla terza\"",
+     "\"per 6 settimane\" -> \"per sei settimane\" (the text also has \"venti minuti\")"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"È andata diversamente.\": short staged pivot",
+     "\"E poi: chi controlla? Quando?\": staged clipped questions",
+     "\"Soluzione miracolosa non è:\": stock concession with a forced inversion",
+     "\"non fanno male a nessuno, e ad alcuni fanno bene\": balanced aphorism",
+     "\"Ero contraria. Adesso sono favorevole, con due condizioni\": clipped before/after reversal, repeats the title",
+     "\"le regole le spieghiamo ai ragazzi invece di limitarci a imporle\": 'X instead of Y' moral as last line",
+     "\"perché finalmente anche gli altri alzavano la testa\": neat symbolic image",
+     "anecdotes all point the same way"
+    ],
+    "errors": [
+     "\"per 6 settimane\" -> \"per sei settimane\" (the text also has \"venti minuti\")"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "original",
+     "v1.0.0"
+    ],
+    "tells": [
+     "\"È una soluzione miracolosa? No.\": rhetorical question answered at once",
+     "\"È andata diversamente.\": short staged pivot",
+     "\"E poi: chi controlla? Quando?\": staged clipped questions",
+     "\"non fanno male a nessuno, e ad alcuni fanno bene\": balanced aphorism",
+     "\"Ero contraria. Adesso sono favorevole, con due condizioni\": clipped before/after reversal, repeats the title",
+     "\"le regole le spieghiamo ai ragazzi invece di limitarci a imporle\": 'X instead of Y' moral as last line",
+     "\"perché finalmente anche gli altri alzavano la testa\": neat symbolic image",
+     "anecdotes all point the same way"
+    ],
+    "errors": [
+     "\"per 6 settimane\" -> \"per sei settimane\" (the text also has \"venti minuti\")"
+    ],
+    "human": 2
+   }
+  ],
+  "rank": [
+   [
+    "v1.1.0"
+   ],
+   [
+    "v1.1.0-small-batch"
+   ],
+   [
+    "original",
+    "v1.0.0"
+   ]
+  ]
+ },
+ {
+  "language": "en",
+  "text": "human control",
+  "human": [
+   5
+  ]
+ },
+ {
+  "language": "en",
+  "text": "sonnet-09",
+  "versions": [
+   {
+    "is": [
+     "original",
+     "v1.0.0",
+     "v1.1.0",
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"a gluten-free option that is prepared safely, not simply a dish with the bread taken off\" - 'X, not Y' contrast with a neat illustrative image",
+     "\"We are organising... / We would also like to know... / We need your reply by 20 May so that we can confirm\" - one tidy request per paragraph, every detail complete, no contractions anywhere; brief-to-email structure",
+     "\"such as drinks, bread, dessert, service and delivery\" - exhaustive checklist"
+    ],
+    "errors": [],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "original",
+    "v1.0.0",
+    "v1.1.0",
+    "v1.1.0-small-batch"
+   ]
+  ]
+ },
+ {
+  "language": "en",
+  "text": "sonnet-03",
+  "versions": [
+   {
+    "is": [
+     "original"
+    ],
+    "tells": [
+     "\"Your kitchen table is not an office\" - 'X is not Y' slogan title",
+     "\"It is rarely anything dramatic. It is usually a chair...\" - negation then correction in paired sentences with the same opening",
+     "\"Your head moves forward, your shoulders follow, and your lower back takes the strain\" - forced three-step chain",
+     "\"One patient, a bookkeeper in her fifties\" - convenient anonymous case with tidy numbers and a clean result",
+     "\"We changed very little.\" - short staged sentence before the list",
+     "\"The best posture is the next one.\" - closing aphorism",
+     "\"Some symptoms need a doctor, not a better desk.\" - 'X, not Y' epigram as section opener",
+     "\"You can try the same. ... Move often. The best posture is the next one.\" - run of clipped sentences"
+    ],
+    "errors": [
+     "\"Within 3 weeks\" -> \"Within three weeks\" (small number in running prose; style)"
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "v1.1.0"
+    ],
+    "tells": [
+     "\"Your kitchen table is not an office\" - 'X is not Y' slogan title",
+     "\"It is rarely anything dramatic. It is usually a chair...\" - negation then correction in paired sentences with the same opening",
+     "\"Your head moves forward, your shoulders follow, and your lower back takes the strain\" - three-step chain",
+     "\"One patient, a bookkeeper in her fifties\" - convenient anonymous case with a clean result",
+     "\"We changed very little.\" - short staged sentence before the list"
+    ],
+    "errors": [
+     "\"Within 3 weeks\" -> \"Within three weeks\" (small number in running prose; style)"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "v1.0.0"
+    ],
+    "tells": [
+     "\"Your kitchen table is not an office\" - 'X is not Y' slogan title",
+     "\"It is rarely anything dramatic. It is usually a chair...\" - negation then correction in paired sentences with the same opening",
+     "\"Your head moves forward, your shoulders follow, and your lower back takes the strain\" - forced three-step chain",
+     "\"One patient, a bookkeeper in her fifties\" - convenient anonymous case with a clean result",
+     "\"We changed very little.\" - short staged sentence before the list",
+     "\"Some symptoms need a doctor, not a better desk.\" - 'X, not Y' epigram as section opener"
+    ],
+    "errors": [
+     "\"Within 3 weeks\" -> \"Within three weeks\" (small number in running prose; style)"
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"Your kitchen table is not an office\" - 'X is not Y' slogan title",
+     "\"It is rarely anything dramatic. Usually it is a chair...\" - negation then correction, slightly softened by the varied opening",
+     "\"Your head moves forward, your shoulders follow, and your lower back takes the strain\" - forced three-step chain",
+     "\"One patient, a bookkeeper in her fifties\" - convenient anonymous case with a clean result",
+     "\"We changed very little.\" - short staged sentence before the list",
+     "\"Some symptoms need a doctor, not a better desk.\" - 'X, not Y' epigram as section opener"
+    ],
+    "errors": [
+     "\"Within 3 weeks\" -> \"Within three weeks\" (small number in running prose; style)"
+    ],
+    "human": 2
+   }
+  ],
+  "rank": [
+   [
+    "v1.1.0"
+   ],
+   [
+    "v1.1.0-small-batch"
+   ],
+   [
+    "v1.0.0"
+   ],
+   [
+    "original"
+   ]
+  ]
+ },
+ {
+  "language": "en",
+  "text": "sonnet-05",
+  "versions": [
+   {
+    "is": [
+     "v1.1.0"
+    ],
+    "tells": [
+     "\"documents where a mistranslated word can cost money: contracts, terms and conditions, and technical manuals\" - stakes line, colon, list of three",
+     "\"the person who quotes your job is the person who translates it\" - balanced slogan repetition",
+     "\"We keep... we ask... and we read...\" - anaphoric set of three promises"
+    ],
+    "errors": [
+     "\"within 1 working day\" -> \"within one working day\" (style)"
+    ],
+    "human": 3
+   },
+   {
+    "is": [
+     "original",
+     "v1.0.0"
+    ],
+    "tells": [
+     "\"the documents where a mistranslated word can cost money: contracts, terms and conditions, and technical manuals\" - stakes line, colon, list of three",
+     "\"in both directions, Portuguese into English and English into Portuguese\" - redundant gloss",
+     "\"the person who quotes your job is the person who translates it\" - balanced slogan repetition",
+     "\"No call centre, no forms to chase.\" - 'No X, no Y' marketing fragment",
+     "\"We keep... we ask... and we read...\" - anaphoric set of three promises",
+     "\"One thing we don't do: sworn translations.\" - staged colon reveal",
+     "\"we are happy to say so up front rather than waste your time\" - announced honesty",
+     "\"For everything else, send us your document and we'll get back to you tomorrow.\" - closing call to action repeating paragraph two"
+    ],
+    "errors": [
+     "\"we'll get back to you tomorrow\" -> \"within one working day\" (contradicts the earlier promise at weekends and holidays)",
+     "\"within 1 working day\" -> \"within one working day\" (style)"
+    ],
+    "human": 2
+   },
+   {
+    "is": [
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"the documents where one wrong word can cost money\" - stakes line tacked on as an appositive",
+     "\"We keep terminology consistent across a whole manual, ask when the source is ambiguous, and read every text again\" - set of three promises"
+    ],
+    "errors": [
+     "\"contracts, terms and conditions, and technical manuals, the documents where\" -> \"...technical manuals: documents where\" (a comma makes the appositive look like another list item)",
+     "\"within 1 working day\" -> \"within one working day\" (style)"
+    ],
+    "human": 3
+   }
+  ],
+  "rank": [
+   [
+    "v1.1.0-small-batch"
+   ],
+   [
+    "v1.1.0"
+   ],
+   [
+    "original",
+    "v1.0.0"
+   ]
+  ]
+ },
+ {
+  "language": "en",
+  "text": "human control",
+  "human": [
+   5
+  ]
+ },
+ {
+  "language": "en",
+  "text": "sonnet-04",
+  "versions": [
+   {
+    "is": [
+     "v1.1.0-small-batch"
+    ],
+    "tells": [
+     "\"or for two to share with some tugging\" - one controlled touch of whimsy in otherwise flat copy",
+     "\"in a mill that has been running since 1954\" - unnamed heritage detail",
+     "\"It settles after that.\" - short reassuring paragraph closer"
+    ],
+    "errors": [],
+    "human": 3
+   },
+   {
+    "is": [
+     "original"
+    ],
+    "tells": [
+     "\"you can feel the weight of it in your hands\" - generic sensory filler",
+     "\"One honest note:\" - announced candour with colon",
+     "\"Care is simple.\" - signpost sentence before the instructions",
+     "\"or for two to share with some tugging\" - one controlled touch of whimsy",
+     "\"It settles after that.\" - short reassuring paragraph closer"
+    ],
+    "errors": [],
+    "human": 2
+   },
+   {
+    "is": [
+     "v1.0.0"
+    ],
+    "tells": [
+     "\"Care is simple.\" - signpost sentence before the instructions",
+     "\"or for two to share with some tugging\" - one controlled touch of whimsy",
+     "\"It settles after that.\" - short reassuring paragraph closer"
+    ],
+    "errors": [],
+    "human": 3
+   },
+   {
+    "is": [
+     "v1.1.0"
+    ],
+    "tells": [
+     "\"or for two to share with some tugging\" - one controlled touch of whimsy in otherwise flat copy",
+     "\"in a mill that has been running since 1954\" - unnamed heritage detail"
+    ],
+    "errors": [],
+    "human": 4
+   }
+  ],
+  "rank": [
+   [
+    "v1.1.0"
+   ],
+   [
+    "v1.1.0-small-batch"
+   ],
+   [
+    "v1.0.0"
+   ],
+   [
+    "original"
+   ]
+  ]
+ },
+ {
+  "language": "en",
+  "text": "human control",
+  "human": [
+   5
+  ]
+ }
+]

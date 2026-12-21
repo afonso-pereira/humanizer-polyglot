@@ -1,0 +1,1765 @@
+{
+ "97215": {
+  "source": "news-gpt-4o",
+  "critics": {
+   "1": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 14
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 5,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 12
+     },
+     "humanizer-5.0.2": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 2
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "b199e": {
+  "source": "news-Mistral",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 2
+     },
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 4
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 5
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 5
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 6
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "b6c1c": {
+  "source": "news-Mistral",
+  "critics": {
+   "1": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 3
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 4
+     },
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 3
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "2e03e": {
+  "source": "human-web",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = humanizer-5.0.2": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 5
+     },
+     "v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "original = humanizer-5.0.2"
+    ]
+   },
+   "2": {
+    "versions": {
+     "original = humanizer-5.0.2": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 4
+     },
+     "v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "original = humanizer-5.0.2"
+    ]
+   }
+  }
+ },
+ "97704": {
+  "source": "gemma-3-27b",
+  "critics": {
+   "1": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 9,
+      "errors": 6
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 8,
+      "errors": 0
+     },
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 10,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "humanizer-5.0.2",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "9dd48": {
+  "source": "lusopol-claude-sonnet-4.6",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 3
+     },
+     "humanizer-5.0.2": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 4
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 6
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 2
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "21e84": {
+  "source": "news-Mistral",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 4
+     },
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 2
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 5
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "ebc43": {
+  "source": "news-gpt-4o",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 2
+     },
+     "humanizer-5.0.2": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 3
+     },
+     "original": {
+      "human": 1,
+      "patterns": 9,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 4
+     },
+     "humanizer-5.0.2": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "26ae1": {
+  "source": "news-Mistral",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 9
+     },
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 6
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 8
+     },
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 6
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "0af04": {
+  "source": "lusopol-claude-sonnet-4.6",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 6
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 3
+     },
+     "humanizer-5.0.2": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 5
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 3
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 5
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "349c8": {
+  "source": "news-gpt-4o",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 2
+     },
+     "humanizer-5.0.2": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "humanizer-5.0.2",
+     "v1.2.1",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 2
+     },
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "humanizer-5.0.2",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "11c9f": {
+  "source": "news-gpt-4o",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 5
+     },
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 5
+     },
+     "v1.2.1": {
+      "human": 4,
+      "patterns": 2,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 5
+     },
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 4
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "c787c": {
+  "source": "human-news",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 2
+     }
+    },
+    "rank": []
+   },
+   "2": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 2
+     }
+    },
+    "rank": []
+   }
+  }
+ },
+ "248e0": {
+  "source": "news-Mistral",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 10
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 4
+     },
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 8
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 8
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 10
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "37399": {
+  "source": "news-gpt-4o",
+  "critics": {
+   "1": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 5
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 7
+     },
+     "v1.2.1": {
+      "human": 4,
+      "patterns": 2,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 4
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 6
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "ad334": {
+  "source": "lusopol-claude-sonnet-4.6",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 9,
+      "errors": 4
+     },
+     "humanizer-5.0.2": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 2
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 1
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 5,
+      "errors": 0
+     },
+     "humanizer-5.0.2": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "f2d48": {
+  "source": "human-news",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 1
+     }
+    },
+    "rank": []
+   },
+   "2": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 1
+     }
+    },
+    "rank": []
+   }
+  }
+ },
+ "e3d25": {
+  "source": "lusopol-claude-sonnet-4.6",
+  "critics": {
+   "1": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 2
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 5
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "humanizer-5.0.2": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 4
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "1cdc8": {
+  "source": "news-Mistral",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.2.1": {
+      "human": 4,
+      "patterns": 2,
+      "errors": 2
+     },
+     "humanizer-5.0.2": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 3
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 2
+     },
+     "humanizer-5.0.2": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 4
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "56a44": {
+  "source": "human-web",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 7
+     },
+     "original = humanizer-5.0.2": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 8
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "original = humanizer-5.0.2"
+    ]
+   },
+   "2": {
+    "versions": {
+     "v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 6
+     },
+     "original = humanizer-5.0.2": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 7
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "original = humanizer-5.0.2"
+    ]
+   }
+  }
+ },
+ "16b50": {
+  "source": "gemma-3-27b",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 2
+     },
+     "humanizer-5.0.2": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 1
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "humanizer-5.0.2",
+     "v1.2.1",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 1
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 2
+     },
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "humanizer-5.0.2",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "f09f4": {
+  "source": "gemma-3-27b",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 3
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     },
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "76df3": {
+  "source": "gemma-3-27b",
+  "critics": {
+   "1": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 0
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 1
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 7,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "humanizer-5.0.2",
+     "v1.2.1",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 1
+     },
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 0
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 0
+     }
+    },
+    "rank": [
+     "humanizer-5.0.2",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "b5fca": {
+  "source": "news-Mistral",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 13
+     },
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 3,
+      "errors": 5
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 5
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 11
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "4bbeb": {
+  "source": "human-web",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 2
+     }
+    },
+    "rank": []
+   },
+   "2": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 1
+     }
+    },
+    "rank": []
+   }
+  }
+ },
+ "391c6": {
+  "source": "human-web",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 3
+     }
+    },
+    "rank": []
+   },
+   "2": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 3
+     }
+    },
+    "rank": []
+   }
+  }
+ },
+ "895b9": {
+  "source": "human-news",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 4
+     }
+    },
+    "rank": []
+   },
+   "2": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 4
+     }
+    },
+    "rank": []
+   }
+  }
+ },
+ "38a17": {
+  "source": "news-Mistral",
+  "critics": {
+   "1": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 1
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 9
+     }
+    },
+    "rank": [
+     "humanizer-5.0.2",
+     "v1.2.1",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 7
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "humanizer-5.0.2",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "556cf": {
+  "source": "human-web",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 3
+     }
+    },
+    "rank": []
+   },
+   "2": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 3
+     }
+    },
+    "rank": []
+   }
+  }
+ },
+ "d72b8": {
+  "source": "news-gpt-4o",
+  "critics": {
+   "1": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 9,
+      "errors": 1
+     },
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 6,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "db3f1": {
+  "source": "lusopol-claude-sonnet-4.6",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 6
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 3
+     },
+     "humanizer-5.0.2": {
+      "human": 1,
+      "patterns": 5,
+      "errors": 5
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 5
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 3
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 5
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "78cc7": {
+  "source": "human-news",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 3
+     }
+    },
+    "rank": []
+   },
+   "2": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 3
+     }
+    },
+    "rank": []
+   }
+  }
+ },
+ "6d271": {
+  "source": "news-gpt-4o",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 3
+     },
+     "humanizer-5.0.2": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 3
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 9
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 4
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 3
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 10
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "bd2f1": {
+  "source": "human-news",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 3
+     }
+    },
+    "rank": []
+   },
+   "2": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 3
+     }
+    },
+    "rank": []
+   }
+  }
+ },
+ "9ca32": {
+  "source": "gemma-3-27b",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 1
+     },
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 3,
+      "errors": 2
+     },
+     "humanizer-5.0.2": {
+      "human": 3,
+      "patterns": 2,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "humanizer-5.0.2",
+     "v1.2.1",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 1
+     },
+     "humanizer-5.0.2": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 3
+     }
+    },
+    "rank": [
+     "humanizer-5.0.2",
+     "v1.2.1",
+     "original"
+    ]
+   }
+  }
+ },
+ "336bf": {
+  "source": "news-gpt-4o",
+  "critics": {
+   "1": {
+    "versions": {
+     "v1.2.1": {
+      "human": 3,
+      "patterns": 4,
+      "errors": 2
+     },
+     "original": {
+      "human": 1,
+      "patterns": 6,
+      "errors": 8
+     },
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 4
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 3
+     },
+     "original": {
+      "human": 1,
+      "patterns": 7,
+      "errors": 7
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 4,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "27b4e": {
+  "source": "gemma-3-27b",
+  "critics": {
+   "1": {
+    "versions": {
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 2
+     },
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 2
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   },
+   "2": {
+    "versions": {
+     "humanizer-5.0.2": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 2
+     },
+     "v1.2.1": {
+      "human": 2,
+      "patterns": 5,
+      "errors": 1
+     },
+     "original": {
+      "human": 1,
+      "patterns": 8,
+      "errors": 2
+     }
+    },
+    "rank": [
+     "v1.2.1",
+     "humanizer-5.0.2",
+     "original"
+    ]
+   }
+  }
+ },
+ "73a5b": {
+  "source": "human-web",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 11
+     }
+    },
+    "rank": []
+   },
+   "2": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 7
+     }
+    },
+    "rank": []
+   }
+  }
+ },
+ "b00fc": {
+  "source": "human-news",
+  "critics": {
+   "1": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 4
+     }
+    },
+    "rank": []
+   },
+   "2": {
+    "versions": {
+     "original = humanizer-5.0.2 = v1.2.1": {
+      "human": 5,
+      "patterns": 0,
+      "errors": 4
+     }
+    },
+    "rank": []
+   }
+  }
+ }
+}

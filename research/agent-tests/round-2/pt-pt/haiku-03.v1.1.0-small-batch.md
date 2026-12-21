@@ -1,0 +1,17 @@
+Dores nas costas numa mesa de cozinha
+
+Trabalhar em casa tornou-se a rotina de muitos dos meus doentes. Como fisioterapeuta, vejo cada vez mais pessoas sentadas numa cadeira de cozinha, com o portátil em cima da mesa e a cabeça inclinada para a frente durante seis ou sete horas, sem que haja uma lesão grave por trás.
+
+Uma doente, professora de 42 anos, chegou ao consultório com dores lombares e cervicais que a acordavam à noite. Não lhe pedi que mudasse de cadeira nem que comprasse equipamento caro. Pedi-lhe que elevasse o ecran 12 cm, com livros por baixo, e que aproximasse o teclado do corpo. Ao fim de três semanas já trabalhava sem dor.
+
+Com o ecran baixo, a cabeça desce e a coluna cervical passa a suportar um peso que não lhe pertence. Ao fim de horas, os músculos cansam e as dores aparecem.
+
+Algumas regras que costumo dar:
+
+- Alinhe o topo do ecran com os olhos ou ligeiramente abaixo.
+- Mantenha os cotovelos junto ao corpo, com os pés apoiados no chão.
+- Levante-se de meia em meia hora, mesmo que seja só para encher um copo de água.
+
+Marque consulta se a dor se irradiar para uma perna ou um braço, se sentir formigueiro ou dormência, se tiver febre ou perda de peso sem explicação, ou se a dor não melhorar ao fim de duas semanas de ajustes. Isso pede avaliação presencial, não conselhos de uma página na internet.
+
+Se se reconhece nesta descrição, comece pelo ecran. Quase sempre é a mudança mais barata.
