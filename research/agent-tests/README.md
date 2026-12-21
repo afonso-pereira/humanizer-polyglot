@@ -1,6 +1,6 @@
 # Agent tests
 
-Run in December 2026 to test versions 1.0.0 to 1.2.1. Every step was done by a separate agent that saw only its own files.
+Run in December 2026 to test versions 1.0.0 to 1.3.0. Every step was done by a separate agent that saw only its own files.
 
 1. **Writers** (Claude Sonnet, Haiku, and Opus for pt-PT) wrote from plain briefs. They weren't told what the texts were for.
 2. **Editors** (Claude Sonnet) loaded the skill in a fresh session. Human web texts from before 2021 were mixed in.
@@ -104,6 +104,52 @@ Half the texts were for finding a weakness and half were sealed. In the first ha
 - Edits still drop minor points. Critics noted something missing in 37 of 54 judgements, against 47 for 5.0.2.
 
 The texts aren't copied here because some sources state no licence. `split.py` rebuilds the draw and `scores.json` has every score.
+
+## Round 6: against other projects
+
+Version 1.2.1 against three skills for European Portuguese (19 AI texts, two critics), and against one dedicated skill in each of four languages (10 AI texts each, one critic). Every skill was edited with the same model and instructions, without subagents.
+
+| | Unedited | 1.2.1 | Other project | Preferred: 1.2.1 / other / same |
+|---|---|---|---|---|
+| pt-PT, [insforca/PortuguesSkill](https://github.com/insforca/PortuguesSkill) | 1.53 | 2.66 | 3.00 | 6 / **32** / 0 |
+| pt-PT, [arkanums/humanizar](https://github.com/arkanums/humanizar) | 1.53 | 2.66 | 3.18 | 10 / **24** / 4 |
+| pt-PT, [Blackspirits/humanizer-pt-pt](https://github.com/Blackspirits/humanizer-pt-pt) | 1.53 | 2.66 | 2.32 | 18 / 14 / 6 |
+| French, [ferr079/humanizer-fr](https://github.com/ferr079/humanizer-fr) | 1.20 | 2.50 | 2.10 | 9 / 1 / 0 |
+| German, [marmbiz/humanizer-de](https://github.com/marmbiz/humanizer-de) | 1.00 | 2.60 | 2.10 | 6 / 4 / 0 |
+| Italian, [scrittura-italiana](https://github.com/hypnosdesign/claude-skill-scrittura-italiana) | 1.20 | 2.50 | 2.30 | 6 / 4 / 0 |
+| Spanish, [humanamente](https://github.com/vicentealvarezasencio/humanamente) | 1.20 | 2.40 | 2.50 | 4 / 6 / 0 |
+
+**In European Portuguese, two projects were clearly better.** 1.2.1 left the numbered lists, bold labels and headings of a chat answer in place, retouched stock sentences instead of cutting them, and left more language errors (1.7 per text, against 0.4 for insforca).
+
+Ideas from those projects were measured on human and AI text before anything was added:
+
+| Share of texts with the form | Human | AI |
+|---|---|---|
+| Bold labels in prose | 0.2% | 65 to 67% in chat answers |
+| *sublinhou a importância, reafirmou o compromisso* | 0.7% | up to 35% in news |
+| *, o que mostra / reflecte* | 0.9% | 6 to 19% |
+| *em um* for *num* | 2% | 1 to 27% |
+| Sentence lengths that vary little, in six languages | 6 to 14% | 28 to 51% |
+| *ter que* for *ter de* | 2.7% | under 1%, so **not added** |
+
+## Round 7: version 1.3.0
+
+Frozen before the test, on new texts. European Portuguese: 24 AI texts, two critics. The others: 8 AI texts each, one critic, against 1.2.1.
+
+| | Unedited | 1.3.0 | Compared with | Preferred: 1.3.0 / other / same |
+|---|---|---|---|---|
+| pt-PT, insforca | 1.00 | 2.31 | 2.35 | 18 / 30 / 0 |
+| pt-PT, arkanums | 1.00 | 2.31 | 2.33 | 19 / 29 / 0 |
+| German, 1.2.1 | 1.12 | 2.88 | 2.25 | 8 / 0 / 0 |
+| French, 1.2.1 | 1.12 | 2.50 | 2.00 | 5 / 1 / 2 |
+| English, 1.2.1 | 1.25 | 2.50 | 2.62 | 2 / 6 / 0 |
+| Spanish, 1.2.1 | 1.00 | 2.12 | 2.38 | 1 / 7 / 0 |
+
+- **In European Portuguese the scores are now level, but critics still prefer the other two about three times in five.** No chat layout was left. insforca still makes fewer errors: 0.4 per text, against 0.8.
+- **Across the other languages 1.3.0 is no clear gain:** 16 preferences against 14. English and Spanish got worse in this small sample, with no common cause found.
+- 1.3.0 loses more detail. Critics noted something missing in 39 of 48 judgements in European Portuguese, against 25 for insforca.
+- 1.3.0 changed 4 of 6 Portuguese human texts and 1 of 8 in the other languages. The Portuguese ones went from 3.75 to 3.83.
+- Nothing was changed after this round. As in round 5, the texts aren't copied here.
 
 ## What the tests changed
 

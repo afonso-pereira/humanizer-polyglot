@@ -24,29 +24,33 @@ The clearest sign that a pt-PT text came from a model. In our sample only 3 of 9
 | está fazendo | está a fazer | gerund: 1 / 17 / 12 |
 | sua empresa, meu pai | **a** sua empresa, **o** meu pai | article: 44 / 22 / 15 |
 | se trata, me disse | trata-se, disse-me | enclisis: 54 / 22 / 32 |
+| em um, em uma | num, numa | 2 / 18 / 10 to 27 |
 | você pode | pode, podes, or the noun: *o cliente pode* | você: 5 / 25 / 29 |
 
-**The missing article before a possessive is easy to overlook.** Restore it, except in address (*meu caro*), after *ser* when it is natural (*é meu*), and in set phrases (*a meu ver, em meu nome*).
+**Restore the missing article before a possessive,** except in address (*meu caro*), after *ser* when it is natural (*é meu*), and in set phrases (*a meu ver, em meu nome*).
 
-**Pronoun placement.** After the verb in a plain affirmative main clause. Before it after a negative, *que* and other subordinators, question words, *já, ainda, também, só, sempre, talvez*, and *todos, tudo, alguém, ninguém*: *não se trata, já lhe disse, quem me ligou*. Mesoclisis (*dir-lhe-ei, far-se-ia*) is correct in formal text. Keep it there, and prefer *vou dizer-lhe* in conversation.
+**Pronoun placement.** After the verb in a plain affirmative main clause. Before it after a negative, *que* and other subordinators, question words, *já, ainda, também, só, sempre, talvez*, and *todos, tudo, alguém, ninguém*: *não se trata, já lhe disse, quem me ligou*. Mesoclisis (*dir-lhe-ei, far-se-ia*) is correct in formal text. In conversation, prefer *vou dizer-lhe*.
 
-**Address.** Keep *tu*, *o senhor* or *a senhora*, or the bare third person. Written *você* to a customer can sound blunt. *Vocês* is the normal plural.
+**Address.** Keep *tu*, *o senhor* or *a senhora*, or the bare third person. Written *você* can sound blunt. *Vocês* is the normal plural.
 
-**Vocabulary.** ecrã (tela), telemóvel (celular), utilizador (usuário), ficheiro (arquivo), equipa (equipe), registo (registro, cadastro), planear (planejar), gerir (gerenciar), monitorização (monitoramento), formação (treinamento), aceder a (acessar), apagar (deletar), partilhar (compartilhar), transferir or descarregar (baixar), palavra-passe (senha), desporto, autocarro, comboio, casa de banho, pequeno-almoço, telefonema (ligação), morada (endereço, but a website has an *endereço*), tradução certificada (juramentada), fato = suit, facto = fact. Also *económico, género, António* with an acute accent, and *connosco*.
+**Vocabulary.** ecrã (tela), telemóvel (celular), utilizador (usuário), ficheiro (arquivo), equipa (equipe), registo (registro, cadastro), planear (planejar), gerir (gerenciar), monitorização (monitoramento), formação (treinamento), aceder a (acessar), apagar (deletar), partilhar (compartilhar), transferir or descarregar (baixar), palavra-passe (senha), desporto, autocarro, comboio, casa de banho, pequeno-almoço, telefonema (ligação), arrendar and renda for a home (alugar, aluguel), morada (endereço, except for a website), tradução certificada (juramentada), fato = suit, facto = fact. Also *económico, género, António, connosco*.
 
 ## 3. The patterns in Portuguese
 
 - **§1** não se trata apenas de X, mas de Y; não só X como também Y (AI 4, PT 1); mais do que X, é Y; the split "Não é X. É Y."
 - **§2** E isso faz toda a diferença. É simples assim. Fica a reflexão. O futuro começa agora.
-- **§3** no fundo, a verdade é que; a chave está em; em última análise. *No fundo* alone is everyday speech.
+- **§3** no fundo, a verdade é que; a chave está em; em última análise.
 - **§4** vamos por partes; vamos mergulhar em; é com enorme satisfação que; a boa notícia?; sejamos honestos.
 - **§5** não me interpretem mal; isto não significa que; há quem diga que.
 - **§12** in clusters: crucial (4 / 0.5), abordagem (5 / 0.8), fundamental (8 / 3), essencial (7 / 3), significativamente, de forma eficaz, robusto, abrangente, explorar and mergulhar (figurative), optimizar, jornada.
-- **§15** , garantindo; , promovendo; , permitindo; , reflectindo; , contribuindo para. Gerund clauses are normal Portuguese (39% of PT pages). The tell is one that comments on a plain fact.
+- **§15** , garantindo; , promovendo; , permitindo; , reflectindo; , contribuindo para. Gerund clauses are normal Portuguese (39% of PT pages). The tell is one that comments on a plain fact. So is *, o que mostra / reflecte / permite* (8 to 19 / 1).
 - **§18** serve como, afigura-se como, constitui, assume-se como. Use *é*, *tem*.
 - **§22** Claro!; Aqui está uma sugestão (10 / 0); É importante notar que (4 / 0); Lembre-se de que; Em resumo; Se quiser, posso.
+- **Official filler:** *sublinhou a importância de, reafirmou o compromisso com, destacou a necessidade de* (up to 35 / 0.7 in news). Say what was decided or said, or cut it.
+- **Missing small words:** *inscrição através de email, aula com início em Outubro*. Put back the articles, prepositions and verbs: *inscreva-se por email*. Check the preposition in relatives: *a primeira coisa em que reparei*.
+- **Ideas acting like people:** *a escola acredita, o método convida*. If it is a habit, name who does it.
 - **Noun piles:** *a optimização da gestão do tempo permitiu a melhoria da produtividade*. Put the verbs back: *a equipa organizou melhor o tempo e passou a fazer mais*.
-- **Office Portuguese** in a friendly text: venho por este meio, no sentido de, proceder a, o mesmo as a pronoun. Old human habit, not AI. Fix it only when the register is wrong.
+- **Office Portuguese** in a friendly text: venho por este meio, no sentido de, proceder a, o mesmo as a pronoun. Fix it only when the register is wrong.
 
 **Newer models:**
 
@@ -81,9 +85,6 @@ These appear on lists of "AI words" but were as common or more common in human t
 > **Depois:** Com a nova funcionalidade, os seus colaboradores podem editar o mesmo ficheiro em tempo real.
 
 (If the writer measured the productivity gain, ask for the number and keep the claim.)
-
-> **Antes:** É importante notar que a loja estará encerrada no dia 24. Lembre-se de levantar a sua encomenda até dia 23!
-> **Depois:** A loja está encerrada no dia 24. Levante a sua encomenda até dia 23.
 
 > **Antes:** A actualização do sistema foi concluída com sucesso, reflectindo o nosso compromisso contínuo com a segurança.
 > **Depois:** Concluímos a actualização do sistema.

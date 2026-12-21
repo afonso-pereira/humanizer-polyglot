@@ -34,6 +34,8 @@ Version 1.2.1 was tested blind on texts it had never seen, against Humanizer 5.0
 | Brazilian Portuguese (12) | 1.1 | 1.8 | 2.9 | 11 / 0 |
 | European Portuguese (27) | 1.0 | 2.1 | 2.6 | 21 / 5 |
 
+**Other projects do better in European Portuguese.** In a later test, critics preferred [insforca/PortuguesSkill](https://github.com/insforca/PortuguesSkill) (30 to 18) and [arkanums/humanizar](https://github.com/arkanums/humanizar) (29 to 19) to version 1.3.0, with almost the same scores. Version 1.3.0 also did worse than 1.2.1 in small English and Spanish samples, and better in German and French.
+
 It isn't invisible: real human texts score near 5. It can leave a tidy AI text alone, as it did with 11 of 12 by Claude Haiku in European Portuguese, and it edited 4 of 9 human texts in one run and 2 of 12 in another, so tell it when a text is yours. The critics were AI agents, not people. Details and scores: [research/agent-tests](research/agent-tests/README.md).
 
 ## Install
@@ -72,6 +74,14 @@ python3 skills/humanizer-polyglot/scripts/check_portuguese.py --norm pre text.md
 - It improves writing. It doesn't promise to pass AI detectors, and it doesn't tell you who wrote a text.
 - The Spanish, French, German and Italian guides have not been reviewed by native speakers. Corrections are welcome.
 - No person has blind-tested it yet, only AI agents.
+
+## Credits
+
+- [Humanizer](https://github.com/blader/humanizer) by Siqi Chen: the method and patterns §1 to §26, which draw on Wikipedia's [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing).
+- Ideas in version 1.3.0, reworded and measured here:
+  - [arkanums/humanizar](https://github.com/arkanums/humanizar): the second reading, missing small words, ideas acting like people.
+  - [insforca/PortuguesSkill](https://github.com/insforca/PortuguesSkill): sentence length as a sign, and measuring it.
+  - [marmbiz/humanizer-de](https://github.com/marmbiz/humanizer-de): the check for hidden characters.
 
 ## License
 

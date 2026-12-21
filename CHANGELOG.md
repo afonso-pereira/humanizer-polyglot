@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.3.0
+
+Compared the skill with seven other projects. Two of them did better in European Portuguese, so this version brings in ideas from them, in our own words and measured first.
+
+- Rebuilding now turns chat layout into paragraphs. Lists stay when the reader follows steps, compares or looks things up.
+- A second reading marks every sentence that could sit in any text on the subject.
+- `check_edit.py` also reports leftover chat layout, sentences of even length, and hidden characters.
+- pt-PT: official filler, missing small words, ideas acting like people, *em um* for *num*, and renting vocabulary.
+- In a new test, European Portuguese drew level on score with the two better projects, though critics still preferred them. Other languages were mixed: better in German and French, worse in English and Spanish.
+- Credited Wikipedia and the projects that ideas came from.
+
 ## 1.2.1
 
 - The "Newer models" lists quoted phrases from the test texts, many of them seen in a single text. They now describe the move, with general examples.

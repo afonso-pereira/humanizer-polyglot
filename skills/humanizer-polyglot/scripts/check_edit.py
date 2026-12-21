@@ -5,12 +5,15 @@
     python3 check_edit.py --lang en BEFORE_DIR AFTER_DIR    # pairs files by name
 
 Lists numbers, and words of quantity, frequency or certainty, that were lost or
-added, and thanks or apologies that disappeared. For pt-pt it also runs check_portuguese.py; add --norm pre or --norm ao.
+added, and thanks or apologies that disappeared. In the edited text it also
+reports leftover chat layout, sentences of even length, and hidden characters.
+For pt-pt it runs check_portuguese.py; add --norm pre or --norm ao.
 It never edits. A finding is a question: restore the word, or be sure that the
 meaning is the same. No dependencies. Exit code 1 means findings.
 """
 import argparse
 import re
+import statistics
 import sys
 from collections import Counter
 from pathlib import Path
@@ -77,6 +80,33 @@ def compare(before, after, lang):
     return out
 
 
+LAYOUT = {
+    "bold labels": re.compile(r"\*\*[^*\n]{2,60}(?::\*\*|\*\*\s*:)"),
+    "list items": re.compile(r"(?m)^\s*(?:[-*•]|\d+[.)])\s"),
+    "headings": re.compile(r"(?m)^#{1,6}\s"),
+}
+HIDDEN = re.compile("[\u200b-\u200d\u2060-\u2064\u202a-\u202e\u2066-\u2069\ufeff\U000e0000-\U000e007f]")
+EVEN = 0.30  # spread / mean: 28 to 51% of AI texts fall below it, 6 to 14% of human ones
+
+
+def shape(text):
+    """Describe layout and rhythm left in an edited text. Each is a question, not an error."""
+    out = []
+    left = [f"{len(rx.findall(text))} {name}" for name, rx in LAYOUT.items() if rx.search(text)]
+    if left:
+        out.append(f"layout: {', '.join(left)}. Write paragraphs unless the reader follows steps, compares or looks things up")
+    prose = " ".join(p for p in text.splitlines() if not any(rx.match(p) for rx in LAYOUT.values()))
+    lengths = [len(s.split()) for s in re.split(r"(?<=[.!?])[\"»”]?\s+(?=[\"«“]?[^\W\d_a-zà-ÿ])", prose)]
+    lengths = [n for n in lengths if n > 1]
+    if len(lengths) >= 6 and statistics.pstdev(lengths) / statistics.mean(lengths) < EVEN:
+        out.append(f"rhythm: sentences all run about {statistics.mean(lengths):.0f} words. Join two, or let one be short")
+    # A joiner inside an emoji is legitimate.
+    hidden = [m for m in HIDDEN.finditer(text) if not (m.group() == "\u200d" and ord(text[m.start() - 1]) > 0x2000)]
+    if hidden:
+        out.append(f"hidden characters: {len(hidden)}. Delete them")
+    return out
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("before", type=Path)
@@ -103,6 +133,9 @@ def main():
                 if words:
                     lines.append(f"  {kind}: {', '.join(words)}")
                     total += len(words)
+            notes = shape(after)
+            lines += ["  " + note for note in notes]
+            total += len(notes)
         if args.lang == "pt-pt":
             for number, kind, word, hint in sorted(set(check_portuguese.check(after, args.norm))):
                 lines.append(f"  line {number}: {word} ({kind} form)" + (f" -> {hint}" if hint else ""))
