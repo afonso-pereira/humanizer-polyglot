@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.0.0
+
+First release of Humanizer Polyglot, forked from Humanizer 5.0.2.
+
+- Split the prompt into a shared core and one guide per language, so an agent loads only what the text needs.
+- Added guides for European and Brazilian Portuguese, Spanish, French, German and Italian. Condensed the English one.
+- Added §27, English wearing local words. Patterns §1 to §26 keep their upstream numbers.
+- Added `scripts/check_portuguese.py` for spelling norms and Brazilian forms.
+- Added `research/` with the corpus method, tables and limits.
+- Dropped the rule that lets the editor add outside facts to a draft. This fork asks instead.
+- Moved the only `SKILL.md` to `skills/humanizer-polyglot/`.
+
+# Upstream history
+
 ## 5.0.2
 
 - Replaced the hero Undo Send Before/After example in `assets/undo-send.svg` and `README.md` with a more recognizable AI draft and a plain rewrite that works directly with `Humanize this:` (#393).

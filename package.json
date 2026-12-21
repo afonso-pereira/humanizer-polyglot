@@ -1,11 +1,15 @@
 {
-  "name": "humanizer",
+  "name": "humanizer-polyglot",
   "private": true,
-  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
+  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says, in English, Portuguese (Portugal or Brazil), Spanish, French, German or Italian.",
   "license": "MIT",
-  "repository": "github:blader/humanizer",
-  "keywords": ["pi-package"],
+  "repository": "github:afonso-pereira/humanizer-polyglot",
+  "keywords": [
+    "pi-package"
+  ],
   "pi": {
-    "skills": ["./"]
+    "skills": [
+      "./skills"
+    ]
   }
 }
