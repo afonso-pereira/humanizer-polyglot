@@ -1,6 +1,6 @@
 # Agent tests
 
-Run in December 2026 to test versions 1.0.0 and 1.1.0. Every step was done by a separate agent that saw only its own files.
+Run in December 2026 to test versions 1.0.0 to 1.2.0. Every step was done by a separate agent that saw only its own files.
 
 1. **Writers** (Claude Sonnet, Haiku, and Opus for pt-PT) wrote from plain briefs. They weren't told what the texts were for.
 2. **Editors** (Claude Sonnet) loaded the skill in a fresh session. Human web texts from before 2021 were mixed in.
@@ -33,12 +33,36 @@ It returned 134 of the 240 AI texts unchanged. Of the 106 it changed, critics pr
 
 Where 1.1.0 and 1.0.0 differed, critics ranked 1.1.0 higher in 18 of 18. The 21 human texts scored 4.76 before and 4.86 after. 19 came back unchanged; the other two were a machine-translated page and one with a typo fixed.
 
+## Round 3: against Humanizer 5.0.2
+
+The 40 AI texts and 9 human texts of round 2 in European Portuguese, Brazilian Portuguese and English. The same model edited them with the original Humanizer 5.0.2 and with this fork. Each version of the fork had its own blind critics, so compare within a table, not across them.
+
+| 1.1.0, human score | Unedited | Humanizer 5.0.2 | Fork | Critics preferred (fork / 5.0.2 / same text) |
+|---|---|---|---|---|
+| pt-PT (20) | 2.85 | 3.20 | 3.45 | 10 / 2 / 8 |
+| pt-BR (10) | 2.60 | 2.90 | 3.30 | 5 / 0 / 5 |
+| English (10) | 2.60 | 2.70 | 3.20 | 5 / 1 / 4 |
+| All 40 | 2.73 | 3.00 | 3.35 | 20 / 3 / 17 |
+
+| 1.2.0, human score | Unedited | Humanizer 5.0.2 | Fork | Critics preferred (fork / 5.0.2 / same text) |
+|---|---|---|---|---|
+| pt-PT (20) | 2.45 | 2.75 | 3.05 | 8 / 1 / 11 |
+| pt-BR (10) | 2.60 | 2.80 | 3.10 | 6 / 0 / 4 |
+| English (10) | 2.90 | 3.00 | 3.30 | 5 / 1 / 4 |
+| All 40 | 2.60 | 2.83 | 3.12 | 19 / 2 / 19 |
+
+- Humanizer 5.0.2 left 31 of the 40 AI texts unchanged. Version 1.1.0 left 17, and 1.2.0 left 19. Upstream is written for English.
+- 1.1.0 still shifted meaning ("uma parte enorme" became "boa parte") and its editor skipped the spelling checker. In 1.2.0 all three editors ran `check_edit.py` and restored words because of it.
+- Version 1.2.0 returned all 9 human texts unchanged.
+- Both losses of 1.2.0 came from a deleted thank-you. The checker now reports that too, along with stray spelling in texts that are left alone. **That addition was checked against these edits, but not in a new agent run.**
+- 1.2.0 was tuned on these same texts, so its result shows that quality held, not that it generalizes.
+
 ## What the tests changed
 
 - "Leave it" now needs evidence of a person.
 - Smooth but generic drafts are rebuilt from their facts.
 - New patterns §28 to §30, and a "Newer models" list in each guide.
-- After round 2, step 6 was tightened, because edits had sometimes hardened a claim ("muitas vezes" became "quase sempre") or dropped a promise. **That last change has not been retested.**
+- After round 2, step 6 was tightened, because edits had sometimes hardened a claim ("muitas vezes" became "quase sempre") or dropped a promise. Round 3 showed that this wording wasn't enough.
 
 ## Limits
 

@@ -1,0 +1,9 @@
+Boa noite a todos,
+
+Por 34 anos, quem precisou de um documento daqui falou com a Teresa. Nunca foi preciso perguntar duas vezes onde estava uma pasta: a resposta vinha de cabeça, de quem conhece cada caixa pela cor da etiqueta. Muita gente passou pela mesa dela para resolver um problema e saiu com a solução e um cafezinho.
+
+Todo mundo aqui sabe também que a Teresa nunca foi fã do scanner novo. A máquina era lenta, travava com papel amassado e exigia um manual que ninguém lia. Ainda assim, no fim, os documentos chegavam digitalizados e o trabalho ficava em dia.
+
+Teresa, 34 anos é muito tempo. A casa vai sentir a sua falta, principalmente na hora de encontrar qualquer coisa.
+
+Um brinde à Teresa, o nosso arquivo vivo!

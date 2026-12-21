@@ -5,10 +5,11 @@ Percentages show the share of texts with the form. "PT" is pages on `.pt` sites 
 ## 1. Spelling norm: decide first
 
 - **Keep the norm the text uses.** Never "update" *actualização* to *atualização*, or the reverse.
-- **If the text mixes norms, or you are writing something new, ask or follow the user's saved preference.** With neither, use **pre-AO90**, this fork's default, and say so in one line.
+- **One or two stray words** follow the norm of the rest.
+- **If the text is evenly mixed, or you are writing something new, ask or follow the user's saved preference.** With neither, use **pre-AO90**, this fork's default, and say so in one line.
 - To change the default, edit the line above.
 
-**You must run the checker on every result** when you can run scripts: `python3 scripts/check_portuguese.py --norm pre FILE`, or `--norm ao`. It also flags Brazilian forms. For several files, loop over them. If you can't run scripts, check by eye. The usual slip is a lowercase month or season in a pre-AO90 text (*14 de novembro* beside *actualização*).
+`check_edit.py` (see `SKILL.md`) reports mixed norms and Brazilian forms. Add `--norm pre` or `--norm ao` to test for one norm. Without scripts, check by eye. The usual slip is a lowercase month in a pre-AO90 text (*14 de novembro* beside *actualização*).
 
 Pre-AO90 in brief: *acção, direcção, projecto, objectivo, actual, óptimo, adoptar, excepção, percepção, facto*; *vêem, lêem*; *pára* (verb); *jóia, heróico*; *hão-de, há-de*; *fim-de-semana, auto-estrada, anti-social*; *Janeiro, Primavera*.
 
@@ -31,7 +32,7 @@ The clearest sign that a pt-PT text came from a model. In our sample only 3 of 9
 
 **Address.** Keep *tu*, *o senhor* or *a senhora*, or the bare third person. Written *você* to a customer can sound blunt. *Vocês* is the normal plural.
 
-**Vocabulary.** ecrã (tela), telemóvel (celular), utilizador (usuário), ficheiro (arquivo), equipa (equipe), registo (registro, cadastro), planear (planejar), gerir (gerenciar), monitorização (monitoramento), formação (treinamento), aceder a (acessar), apagar (deletar), partilhar (compartilhar), transferir or descarregar (baixar), palavra-passe (senha), desporto, autocarro, comboio, casa de banho, pequeno-almoço, telefonema (ligação), morada (endereço), fato = suit, facto = fact. Also *económico, género, António* with an acute accent, and *connosco*.
+**Vocabulary.** ecrã (tela), telemóvel (celular), utilizador (usuário), ficheiro (arquivo), equipa (equipe), registo (registro, cadastro), planear (planejar), gerir (gerenciar), monitorização (monitoramento), formação (treinamento), aceder a (acessar), apagar (deletar), partilhar (compartilhar), transferir or descarregar (baixar), palavra-passe (senha), desporto, autocarro, comboio, casa de banho, pequeno-almoço, telefonema (ligação), morada (endereço, but a website has an *endereço*), tradução certificada (juramentada), fato = suit, facto = fact. Also *económico, género, António* with an acute accent, and *connosco*.
 
 ## 3. The patterns in Portuguese
 

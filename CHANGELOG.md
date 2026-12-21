@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0
+
+- Added `scripts/check_edit.py`. It compares the draft with the edit and lists changed numbers, words of quantity, frequency or certainty, and lost thanks or apologies. For pt-PT it also runs the spelling checker, so there is one command to run.
+- Feeling now counts as content in speeches, farewells, thank-yous and personal texts.
+- A stray word in pt-PT follows the spelling norm of the rest of the text.
+- Compared the fork with Humanizer 5.0.2 in English and Portuguese.
+
 ## 1.1.0
 
 Tested on 240 new AI texts and 28 human ones, by agents that didn't know what was being tested. Version 1.0.0 left human texts alone but was too timid with AI ones.

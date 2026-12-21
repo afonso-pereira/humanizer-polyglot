@@ -26,7 +26,7 @@ Method, tables and limits: [research/measurements.md](research/measurements.md).
 
 ## Does it work?
 
-In a blind test on 28 unseen AI texts in seven varieties, critics preferred version 1.1 to the original in 19 and never preferred the original; the other 9 were left unchanged. The average "sounds human" score rose from 2.2 to 3.1 out of 5. Real human texts score about 4.8, so read the result yourself before you publish. The critics were AI agents, not people. Details, texts and verdicts: [research/agent-tests](research/agent-tests/README.md).
+In a blind test on 40 AI texts in European Portuguese, Brazilian Portuguese and English, critics compared this fork with Humanizer 5.0.2. They preferred the fork in 19, the original in 2, and got the same text from both in 19. The average "sounds human" score was 2.6 out of 5 unedited, 2.8 with the original and 3.1 with the fork. Real human texts score about 4.9, so read the result yourself before you publish. The critics were AI agents, not people. Details, texts and verdicts: [research/agent-tests](research/agent-tests/README.md).
 
 ## Install
 
@@ -46,6 +46,12 @@ If you also have the original Humanizer installed, disable one of them. Both ans
 - `/humanizer-polyglot` and then the text.
 - "Revê este texto em português de Portugal, sem Acordo Ortográfico."
 - Paste two or three paragraphs of your own writing to match your voice.
+
+Check an edit for changed numbers, hedges and lost thanks, in any of the seven varieties:
+
+```
+python3 skills/humanizer-polyglot/scripts/check_edit.py --lang pt-pt before.md after.md
+```
 
 Check Portuguese spelling directly:
 
