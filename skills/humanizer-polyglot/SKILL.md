@@ -64,10 +64,10 @@ Don't make natural writing more formal. In chats, comments, and rants, keep lowe
 4. **Mend the joins.** After a cut, check that every pronoun, "but", and "so" still has something to point at. Keep the greeting, sign-off, and blank lines between paragraphs.
 5. **Read it aloud.** Would this writer say it? Look for new patterns and translated phrasing.
 6. **Compare with your list.** Check quotations character by character, then numbers, names, tense, promises, and the writer's own doubts or change of mind. "Often" must not become "almost always", nor "can" become "does". Don't swap words for synonyms. Restore anything lost.
-7. **Run the checker whenever you can run scripts.** Save the draft and your edit as files, then run `python3 scripts/check_edit.py --lang CODE BEFORE AFTER` from this folder. CODE is the guide's name, such as `pt-pt`. Two folders work for a batch. It lists changed numbers and words of quantity, frequency, or certainty, lost thanks, and pt-PT spelling. Restore each one, or be sure the meaning is the same. Fix the spelling it finds even in a text you leave.
+7. **Run the checker whenever you can run scripts.** Save the draft and your edit as files, then run `python3 scripts/check_edit.py --lang CODE BEFORE AFTER` from this folder. CODE is the guide's name, such as `pt-pt`. Two folders work for a batch. It lists changed numbers and words of quantity, frequency, or certainty, lost thanks, and pt-PT spelling. Restore each, or be sure the meaning is the same. Fix spelling even in a text you leave.
 8. **Do the final check** in the language file. Keep checks private.
 
-Fix clear slips in a draft, such as a typo. Leave them in quotations and casual messages.
+Fix clear slips in a draft, but not in quotations or casual messages.
 
 ## What to return
 
