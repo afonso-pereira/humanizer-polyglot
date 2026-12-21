@@ -24,11 +24,14 @@ Percentages show AI replies, then human web pages from before 2021. Points marke
 
 **Newer models:**
 
-- **§1** No produce calor, sino que lo traslada, as an opening; un lugar para estar, no solo para atravesar.
-- **§4** La respuesta corta es que depende; Aprendimos tres cosas; con una idea sencilla:; conviene hacerse tres preguntas.
-- **§28** Es una mejora clara; No es una cifra espectacular, pero sí reveladora; Eso dice mucho sobre; justo lo que hace falta para un buen café.
-- **§29** Algunos no tenían... otros desconfiaban... y otros; Durante ese periodo... En paralelo... Al final; desde la bici de paseo hasta la de carretera; conviene pedir, as the ending.
-- **§30** y ahí está lo lindo; de toda la vida; Seguro que tiene arreglo.
+These are shapes, not a phrase list. The same move in other words counts, and the same words doing honest work don't.
+
+- **§1** Lo más difícil no fue X. Fue Y.; No es motivo para abandonar. Es motivo para hacerlo bien.
+- **§4** La respuesta corta (o sincera) es; Aprendimos tres cosas; una idea sencilla:
+- **§28** *es una mejora clara*, *eso dice mucho*, or the same figure worked out again
+- **§29** Si prefieres A... Si prefieres B...; Algunos... Otros...; Al principio... En paralelo... Al final
+- **§30** Eso lo explica, pero no lo justifica.; No todo salió bien.; Gracias por compartir tu experiencia
+- **Endings and copy:** *conviene* plus a verb as the closing advice; *desde X hasta Y* for range
 
 ## 3. English in disguise (§27)
 

@@ -25,11 +25,14 @@ Percentages show AI replies, then human web pages from before 2021. The method i
 
 **Newer models:**
 
-- **§1** La partie la plus difficile n'a pas été technique. Ce sont les clients.; un complément, pas une obligation; elle ne produit pas de chaleur : elle la déplace.
-- **§4** Ce que j'en retiens :; La réponse honnête :; Sur le papier, c'était simple. En pratique; la cause est la même :.
-- **§28** ce qui explique; ce qui limite; signe de; Cette baisse confirme; Ces échanges permettront de.
-- **§29** Certains rangeaient... D'autres n'avaient...; two courtesies in a row; two or three polished sentences in every section.
-- **§30** Nous aimons aussi transmettre; une petite irrégularité qui fait sa personnalité; Pour moi, la performance repose sur; Ensemble, faisons.
+These are shapes, not a phrase list. The same move in other words counts, and the same words doing honest work don't.
+
+- **§1** Le plus difficile n'a pas été X. C'est Y.; un complément, pas une obligation
+- **§4** Ce que j'en retiens :; La réponse courte (ou honnête) :; Sur le papier... En pratique
+- **§28** *ce qui explique*, *signe de*, *cette baisse confirme* right after a fact
+- **§29** Si vous préférez A... Si vous préférez B...; Certains... D'autres...
+- **§30** Cela explique le retard, sans l'excuser.; Tout n'a pas été parfait.; Merci d'avoir partagé votre expérience
+- **Endings and copy:** two courtesies in a row; *Ensemble, ...* as a civic ending
 
 ## 3. English in disguise (§27)
 
@@ -47,8 +50,6 @@ Percentages show AI replies, then human web pages from before 2021. The method i
 | prendre avantage de | profiter de |
 | opportunité, everywhere | occasion, possibilité |
 | J'espère que ce message vous trouve bien | cut it |
-| compatible lave-vaisselle | passe au lave-vaisselle |
-| foire aux sciences | fête de la science, expo-sciences |
 
 Trade loanwords (*feedback, brief, sprint*) stay when the reader uses them. Quebec often prefers French terms.
 

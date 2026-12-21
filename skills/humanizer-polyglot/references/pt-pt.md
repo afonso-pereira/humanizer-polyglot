@@ -50,16 +50,18 @@ The clearest sign that a pt-PT text came from a model. In our sample only 3 of 9
 
 **Newer models:**
 
-- **§1** A parte mais difícil não foi a tecnologia. Foram os clientes.; Não é razão para desistir. É razão para fazer bem.
-- **§4** O que aprendi:; o meu conselho é simples:; A resposta curta é: depende.; Os benefícios são fáceis de ver.
-- **§28** por isso é fácil de limpar; o que a torna; É uma melhoria clara; Parece um detalhe, mas explica quase tudo.
-- **§29** Se quiser manter... Se preferir cancelar...; Alguns... Outros...; Faz sentido. / Vale a pena. as a one-line verdict.
-- **§30** fazem parte do seu encanto; Nem tudo correu bem.; Falhámos nisso.; Obrigado por ter partilhado a sua experiência; Acreditamos que; por isso cada cliente conta.
-- **Product copy:** Côdea escura, miolo denso, sabor com carácter; Ideal para o pequeno-almoço, para o chá ou para; manhãs lentas.
+These are shapes, not a phrase list. The same move in other words counts, and the same words doing honest work don't.
+
+- **§1** A parte mais difícil não foi X. Foi Y.; Não é razão para desistir. É razão para fazer bem.
+- **§4** O que aprendi:; A resposta curta (ou honesta) é; o meu conselho é simples:
+- **§28** *por isso*, *o que a torna*, *é uma melhoria clara* right after a fact
+- **§29** Se preferir A... Se preferir B...; Alguns... Outros...; Vale a pena. / Faz sentido. as a one-line verdict
+- **§30** Nem tudo correu bem.; Isso explica, mas não desculpa.; Obrigado por ter partilhado a sua experiência; Acreditamos que
+- **Endings and copy:** *Ideal para* plus three moments; fragments without a verb, in threes
 
 ## 4. English in disguise (§27)
 
-fazer sentido is fine; *faz a diferença* is fine. Replace: endereçar um problema (tratar, resolver); assumir que for *supor que*; eventualmente meaning "in the end" (por fim); suportar for *apoiar* or *ser compatível com*; aplicar a uma vaga (candidatar-se a); no final do dia as "in the end"; realizar for *perceber*; em ordem a; tomar vantagem de (aproveitar); ter um impacto em, repeated (afectar, or say how); começar pequeno (começar por pouco); a resposta curta é; os resultados de que mais me orgulho; queimar algo (queimar combustível). Bread has a *côdea*, and ceramics are *vidradas*.
+fazer sentido is fine; *faz a diferença* is fine. Replace: endereçar um problema (tratar, resolver); assumir que for *supor que*; eventualmente meaning "in the end" (por fim); suportar for *apoiar* or *ser compatível com*; aplicar a uma vaga (candidatar-se a); no final do dia as "in the end"; realizar for *perceber*; em ordem a; tomar vantagem de (aproveitar); ter um impacto em, repeated (afectar, or say how); começar pequeno (começar por pouco); a resposta curta é.
 
 ## 5. Punctuation and format
 

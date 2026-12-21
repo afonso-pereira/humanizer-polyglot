@@ -18,12 +18,14 @@ Condensed from Humanizer 5.0.2 by Siqi Chen, with counts from this repo's `resea
 
 ## Newer models
 
-- **§1** The hard part wasn't X. It was Y.; on the floor, not just in the office.
-- **§4** The honest answer is; What I learned:; So when does it make sense?
-- **§28** so you can wash it without worry; That may sound small, but; This is a clear improvement.
-- **§29** If you'd like to wait... If you'd rather cancel...; how X works, where Y breaks, and what Z needs.
-- **§30** That explains what happened, but it doesn't excuse it.; and that's on us; We don't believe in overselling.
-- **Endings:** Come in, say hello, and let us...; I'd love to hear your experience in the comments.
+These are shapes, not a phrase list. The same move in other words counts, and the same words doing honest work don't.
+
+- **§1** The hard part wasn't X. It was Y. / That's no reason to stop. It's a reason to do it well.
+- **§4** The short (or honest) answer is; What I learned:
+- **§28** a benefit, a verdict, or the same figure again, straight after the fact: "a clear improvement"
+- **§29** If you prefer A... If you prefer B...; Some... Others...
+- **§30** That explains it, but doesn't excuse it.; Not everything went well.; Thank you for sharing your experience.
+- **Endings and copy:** an invitation in three verbs, or a question to readers
 
 ## Leave alone
 

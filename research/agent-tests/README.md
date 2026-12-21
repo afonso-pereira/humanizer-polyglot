@@ -1,6 +1,6 @@
 # Agent tests
 
-Run in December 2026 to test versions 1.0.0 to 1.2.0. Every step was done by a separate agent that saw only its own files.
+Run in December 2026 to test versions 1.0.0 to 1.2.1. Every step was done by a separate agent that saw only its own files.
 
 1. **Writers** (Claude Sonnet, Haiku, and Opus for pt-PT) wrote from plain briefs. They weren't told what the texts were for.
 2. **Editors** (Claude Sonnet) loaded the skill in a fresh session. Human web texts from before 2021 were mixed in.
@@ -57,6 +57,26 @@ The 40 AI texts and 9 human texts of round 2 in European Portuguese, Brazilian P
 - Both losses of 1.2.0 came from a deleted thank-you. The checker now reports that too, along with stray spelling in texts that are left alone. **That addition was checked against these edits, but not in a new agent run.**
 - 1.2.0 was tuned on these same texts, so its result shows that quality held, not that it generalizes.
 
+## Round 4: one run on new texts
+
+Rounds 1 to 3 shaped the skill, so they can't show that it generalizes. An audit found that the "Newer models" lists quoted round-1 texts, mostly phrases seen in one text. Version 1.2.1 replaced them with general descriptions. Shared four-word sequences between the seven guides and the round-1 files fell from 264 to 79.
+
+The version was then frozen and tested once. [The protocol](round-4/PROTOCOL.md) was written before the edits, and nothing in the instructions changed afterwards. The set has 36 AI texts: 24 real chat replies by OpenAI models (WildChat, English and Brazilian Portuguese) and 12 in European Portuguese by Claude Haiku, which chose its own subjects. Nine human texts were mixed in.
+
+| Human score | Unedited | Humanizer 5.0.2 | 1.2.0 | 1.2.1 | Critics preferred (1.2.1 / 5.0.2 / same text) |
+|---|---|---|---|---|---|
+| English (12) | 1.00 | 1.58 | 2.08 | 2.08 | 10 / 2 / 0 |
+| pt-BR (12) | 1.08 | 1.75 | 2.58 | 2.92 | 11 / 0 / 1 |
+| pt-PT (12) | 2.50 | 2.50 | 2.58 | 2.50 | 1 / 0 / 11 |
+| All 36 | 1.53 | 1.94 | 2.42 | 2.50 | 22 / 2 / 12 |
+
+- **The gain carries over** to new subjects and to another company's models, in English and Brazilian Portuguese.
+- **The copied phrases weren't doing the work.** Critics split 13 to 12 between 1.2.1 and 1.2.0.
+- **European Portuguese shows nothing.** 1.2.1 returned 11 of the 12 unchanged, 1.2.0 returned 10 and Humanizer 5.0.2 all 12, although critics found 3.8 AI patterns per text. The skill can still take a tidy AI text for a person's.
+- **Human texts were edited too often.** 1.2.1 changed 4 of 9 and 1.2.0 changed 1. Critics ranked all four edits above the source, but the score of the three English texts fell from 4.67 to 3.67.
+- **Edits still lose detail.** Critics noted small losses in most rebuilt texts, such as "sometimes", "typically" or a minor point.
+- There was one editor and one critic per language, so small differences mean little.
+
 ## What the tests changed
 
 - "Leave it" now needs evidence of a person.
@@ -66,7 +86,7 @@ The 40 AI texts and 9 human texts of round 2 in European Portuguese, Brazilian P
 
 ## Limits
 
-- Writers, editors, and critics are all Claude models. They may share blind spots, and critics may favour shorter texts.
+- Editors and critics are all Claude models, and so are the writers outside round 4. They may share blind spots, and critics may favour shorter texts.
 - Critics aren't native readers. No person has judged these texts yet.
 - 28 texts is a small sample: four per variety.
 - Edited texts still read closer to a model than to a person: 3.07 out of 5, against 4.8 for real human text.

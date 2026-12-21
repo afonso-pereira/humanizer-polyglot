@@ -26,7 +26,7 @@ Method, tables and limits: [research/measurements.md](research/measurements.md).
 
 ## Does it work?
 
-In a blind test on 40 AI texts in European Portuguese, Brazilian Portuguese and English, critics compared this fork with Humanizer 5.0.2. They preferred the fork in 19, the original in 2, and got the same text from both in 19. The average "sounds human" score was 2.6 out of 5 unedited, 2.8 with the original and 3.1 with the fork. Real human texts score about 4.9, so read the result yourself before you publish. The critics were AI agents, not people. Details, texts and verdicts: [research/agent-tests](research/agent-tests/README.md).
+In a single blind run on 36 new AI texts, critics preferred this fork to Humanizer 5.0.2 in 22, the original in 2, and got the same text from both in 12. The average "sounds human" score was 1.5 out of 5 unedited, 1.9 with the original and 2.5 with the fork. The gain came from English and Brazilian Portuguese. In European Portuguese the fork left 11 of 12 texts alone, although critics saw AI patterns in them. It also edited 4 of 9 human texts, so tell it when a text is yours. The critics were AI agents, not people. Details, texts and verdicts: [research/agent-tests](research/agent-tests/README.md).
 
 ## Install
 

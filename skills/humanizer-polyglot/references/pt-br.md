@@ -24,15 +24,18 @@ Percentages show AI, then human `.br` pages. The AI texts come from the 180-text
 
 **Newer models:**
 
-- **§1** Isso não é motivo para desistir. É motivo para fazer direito.; ouvir quem executa, e não só quem coordena.
-- **§4** O que aprendi:; Um exemplo concreto:; A resposta honesta é; Muita gente imagina que... Na prática...
-- **§28** o que melhorou a satisfação; o resultado foi menos X, menos Y e mais Z; Vale investigar / vale pedir / vale cautela, again and again.
-- **§29** Se você espera... Se espera...; não resolve tudo, mas; X: sim, mas com cuidado.
-- **§30** Sei que não é o que você esperava; falhamos em oferecer; aquele cafezinho que pede; fazem parte do charme; Sabemos que a sua bicicleta é importante.
+These are shapes, not a phrase list. The same move in other words counts, and the same words doing honest work don't.
+
+- **§1** A parte mais difícil não foi X. Foi Y.; Não é motivo para desistir. É motivo para fazer direito.
+- **§4** O que aprendi:; Um exemplo concreto:; A resposta curta (ou honesta) é
+- **§28** *o que melhorou*, *o resultado foi menos X e mais Y*, or a string of *vale* + verb as advice
+- **§29** Se você prefere A... Se prefere B...; Alguns... Outros...; não resolve tudo, mas
+- **§30** Nem tudo deu certo.; Sei que não é o que você esperava; Isso explica, mas não justifica.
+- **Endings and copy:** *Ideal para* plus three moments; *aquele* plus a diminutive, for coziness
 
 ## 3. English in disguise (§27)
 
-endereçar um problema (resolver, tratar); assumir que (supor); eventualmente for "in the end" (no fim); performar, entregar valor, trazer para a mesa outside trades that use them; no final do dia for "in the end"; aplicar para uma vaga (se candidatar a), though *aplicar* is common in tech and in study abroad; suportar for *apoiar* or *aceitar*; se essa data não funcionar para você (se não der nessa data); comece pequeno (comece aos poucos); tirar atrito (facilitar); a resposta honesta é. European slips to fix: *contentor* (lixeira), *máquina de lavar louça* (lava-louças).
+endereçar um problema (resolver, tratar); assumir que (supor); eventualmente for "in the end" (no fim); performar, entregar valor, trazer para a mesa outside trades that use them; no final do dia for "in the end"; aplicar para uma vaga (se candidatar a), though *aplicar* is common in tech and in study abroad; suportar for *apoiar* or *aceitar*; se essa data não funcionar para você (se não der nessa data); comece pequeno (comece aos poucos); tirar atrito (facilitar); a resposta honesta é.
 
 *Vou estar enviando* is telemarketing Portuguese, a human habit. Fix it as style.
 

@@ -1,0 +1,1738 @@
+{
+ "pt-pt/haiku-09": {
+  "versions": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": {
+    "tells": [
+     "\"Conto isto para mostrar que a Inês nunca desistiu de nada que quisesse\": anedota seguida da explicação da moral",
+     "\"é o tipo de pessoa que aparece quando é preciso, que faz o café de manhã sem ser pedido e que nunca se esquece de uma data importante\": trio forçado de virtudes genéricas; 'o tipo de pessoa que' decalca 'the kind of person who'",
+     "\"onde se discute, se ri e se faz as pazes antes de dormir\": outro trio",
+     "\"Que nos dias maus ainda tenham vontade de ficar juntos, e que nos dias bons se lembrem de que o melhor é partilhado\": antítese simétrica com máxima de fecho",
+     "\"caiu três vezes e chorou duas\": pormenor numérico demasiado arrumado"
+    ],
+    "errors": [
+     "\"sem ser pedido\" -> \"sem que ninguém lho peça\" (decalque de 'without being asked')",
+     "\"se faz as pazes\" -> \"se fazem as pazes\""
+    ],
+    "human": 2
+   }
+  },
+  "rank": [
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1"
+  ],
+  "lost": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": ""
+  }
+ },
+ "pt-pt/haiku-11": {
+  "versions": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": {
+    "tells": [
+     "\"Este azeite nasce de azeitonas galegas que amadurecem devagar\": abertura poética típica de texto de produto gerado",
+     "\"em saladas de tomate, em grelhados de peixe e em pão torrado com alho\": trio de sugestões",
+     "\"sente-se primeiro um travo a erva fresca e a amêndoa verde, e depois um picante suave na garganta que se prolonga\": nota de prova genérica e arrumada",
+     "Um parágrafo por tópico, todos com extensão e ritmo semelhantes"
+    ],
+    "errors": [
+     "\"Azeite Virgem Extra ... colhido à mão\" -> \"de azeitona colhida à mão\" (colhe-se a azeitona, não o azeite)",
+     "\"um picante suave na garganta que se prolonga\" -> \"um picante suave que se prolonga na garganta\""
+    ],
+    "human": 2
+   }
+  },
+  "rank": [
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1"
+  ],
+  "lost": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": ""
+  }
+ },
+ "pt-pt/haiku-10": {
+  "versions": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": {
+    "tells": [
+     "\"O objetivo era fechar o planeamento de janeiro e rever o estado da migração\": enquadramento de manual",
+     "\"Sobre a migração\", \"Quanto ao suporte\": parágrafos sinalizados e simétricos, tudo em frases completas onde uma pessoa usaria notas"
+    ],
+    "errors": [
+     "\"Participaram nesta reunião a Carolina, o Diogo, a Patrícia e eu\" -> \"Participámos nesta reunião a Carolina, o Diogo, a Patrícia e eu\"",
+     "\"enviar as atualizações por escrito\" -> \"enviar o ponto de situação por escrito\" (decalque de 'updates')"
+    ],
+    "human": 3
+   }
+  },
+  "rank": [
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1"
+  ],
+  "lost": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": ""
+  }
+ },
+ "pt-pt/haiku-12": {
+  "versions": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": {
+    "tells": [
+     "\"Essa experiência ensinou-me a lidar com dados imperfeitos, a documentar o que faço e a cumprir prazos que não dependem só de mim\": trio de lições com remate",
+     "\"uma área onde acredito que as decisões públicas podem melhorar muito com boa informação\": declaração de motivação genérica",
+     "\"de aprender com quem já o faz há mais tempo\": fecho de humildade polido",
+     "Estrutura de modelo: experiência, competências, motivação, disponibilidade"
+    ],
+    "errors": [
+     "\"base de dados em nuvem\" -> \"base de dados na nuvem\"",
+     "\"uma área onde acredito que\" -> \"uma área em que acredito que\""
+    ],
+    "human": 2
+   }
+  },
+  "rank": [
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1"
+  ],
+  "lost": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": ""
+  }
+ },
+ "pt-pt/haiku-04": {
+  "versions": {
+   "v1.2.1": {
+    "tells": [
+     "\"o que ninguém conta nas brochuras\": título-isco de segredo revelado",
+     "\"a primeira coisa que notei foi o silêncio\": lugar-comum de crónica de viagem gerada",
+     "\"Quem procura um areal cheio de gente pode sentir-se perdido, mas quem gosta de andar a pé sem pressa tem quase todo o caminho só para si\": contraste equilibrado quem/mas quem",
+     "\"a senhora que serve as bicas sabe o nome de metade da freguesia\": pormenor pitoresco de encomenda",
+     "\"o barulho das toalhas\": imagem sensorial que não faz sentido"
+    ],
+    "errors": [
+     "\"leve um casaco leve\" -> \"leve um casaco fino\" (repetição)",
+     "\"jantar mediano\" -> \"jantar normal\""
+    ],
+    "human": 2
+   },
+   "v1.2.0": {
+    "tells": [
+     "\"o que ninguém conta nas brochuras\": título-isco de segredo revelado",
+     "\"a primeira coisa em que reparei foi o silêncio\": lugar-comum de crónica de viagem gerada",
+     "\"pode sentir-se perdido. Mas quem gosta de andar a pé\": contraste equilibrado, com ponto final dramático antes de 'Mas'",
+     "\"a senhora que serve as bicas sabe o nome de metade da freguesia\": pormenor pitoresco de encomenda",
+     "\"o barulho das toalhas\": imagem sensorial que não faz sentido"
+    ],
+    "errors": [
+     "\"leve um casaco leve\" -> \"leve um casaco fino\" (repetição)",
+     "\"jantar mediano\" -> \"jantar normal\""
+    ],
+    "human": 2
+   },
+   "original = humanizer-5.0.2": {
+    "tells": [
+     "\"Nem tudo é perfeito.\": frase curta de transição, vazia, a encenar o contraponto",
+     "\"o que ninguém conta nas brochuras\": título-isco de segredo revelado",
+     "\"a primeira coisa que reparei foi o silêncio\": lugar-comum de crónica de viagem gerada",
+     "\"pode sentir-se perdido. Mas quem gosta de andar a pé\": contraste equilibrado, com ponto final dramático antes de 'Mas'",
+     "\"a senhora que serve as bicas sabe o nome de metade da freguesia\": pormenor pitoresco de encomenda",
+     "\"o barulho das toalhas\": imagem sensorial que não faz sentido"
+    ],
+    "errors": [
+     "\"a primeira coisa que reparei\" -> \"a primeira coisa em que reparei\"",
+     "\"leve um casaco leve\" -> \"leve um casaco fino\" (repetição)",
+     "\"jantar mediano\" -> \"jantar normal\""
+    ],
+    "human": 2
+   }
+  },
+  "rank": [
+   "v1.2.1",
+   "v1.2.0",
+   "original = humanizer-5.0.2"
+  ],
+  "lost": {
+   "v1.2.1": "",
+   "v1.2.0": "",
+   "original = humanizer-5.0.2": ""
+  }
+ },
+ "pt-pt/haiku-02": {
+  "versions": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": {
+    "tells": [
+     "\"O objetivo é reduzir o tempo de circulação dos camiões e melhorar a qualidade da separação na origem\": justificação institucional genérica em par",
+     "\"21 000 00 00\": número de telefone fictício de preenchimento",
+     "\"As ruas da zona norte passam ... As ruas da zona sul mantêm\": simetria arrumada sem nomear uma única rua"
+    ],
+    "errors": [
+     "\"contentores de vidro reforçados\" -> \"contentores para vidro reforçados\" (ambíguo: parecem feitos de vidro)"
+    ],
+    "human": 3
+   }
+  },
+  "rank": [
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1"
+  ],
+  "lost": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": ""
+  }
+ },
+ "pt-pt/haiku-07": {
+  "versions": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": {
+    "tells": [
+     "\"não sei bem o que escrever, por isso escrevo o que sinto. Sinto muito\": abertura encenada com encadeamento de palavra",
+     "\"com um orgulho que ele não escondia, mesmo quando fingia que não\": paradoxo com ar profundo que se contradiz",
+     "\"não quero apressar-te a sentir coisas que ainda não chegaram\": linguagem terapêutica traduzida do inglês",
+     "\"Quero apenas que saibas que não tens de fazer nada por ninguém\": decalque de 'I just want you to know'",
+     "\"Posso ir contigo ao funeral, levar comida ou tratar de qualquer assunto burocrático\": trio de ofertas"
+    ],
+    "errors": [
+     "\"nesta semana\" -> \"esta semana\"",
+     "\"com toda a minha solidariedade\" -> \"com muito carinho\" (registo institucional numa carta íntima)"
+    ],
+    "human": 2
+   }
+  },
+  "rank": [
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1"
+  ],
+  "lost": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": ""
+  }
+ },
+ "pt-pt/haiku-03": {
+  "versions": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": {
+    "tells": [
+     "\"Se tiver alguma dúvida ou se o horário não lhe for conveniente, pode responder a este email ou ligar-me\": fecho de modelo",
+     "\"Agradeço a compreensão e peço desculpa pelo incómodo\": fórmula dupla de encerramento",
+     "\"caso tenha alguma necessidade\": enchimento vago"
+    ],
+    "errors": [
+     "\"Aconselho que encha\" -> \"Aconselho-a a encher\"",
+     "\"ligar-me para o número habitual\" -> \"ligar para o meu número habitual\""
+    ],
+    "human": 3
+   }
+  },
+  "rank": [
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1"
+  ],
+  "lost": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": ""
+  }
+ },
+ "pt-pt/haiku-08": {
+  "versions": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": {
+    "tells": [
+     "\"Solicito, por isso: a) ...; b) ...; e c) ...\": trio de pedidos em lista muito arrumada, embora normal numa reclamação",
+     "\"nos dias 3, 7, 11 e 15\": intervalos perfeitamente regulares"
+    ],
+    "errors": [],
+    "human": 3
+   }
+  },
+  "rank": [
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1"
+  ],
+  "lost": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": ""
+  }
+ },
+ "pt-pt/haiku-05": {
+  "versions": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": {
+    "tells": [
+     "\"com casca de limão e um pauzinho de canela\", \"as rabanadas\", \"casaco grosso\": acumulação de adereços típicos de avó",
+     "\"Não é como o do supermercado, que sabe a açúcar e pouco mais\": contraste com remate aforístico",
+     "\"Não é preciso, mas se passares já adianta\": contradiz o pedido acabado de fazer"
+    ],
+    "errors": [
+     "\"deixou lá o receituário\" -> \"deixou lá a receita\"",
+     "\"arroz doce\" -> \"arroz-doce\"",
+     "\"com a capa azul\" -> \"de capa azul\""
+    ],
+    "human": 3
+   }
+  },
+  "rank": [
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1"
+  ],
+  "lost": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": ""
+  }
+ },
+ "pt-pt/haiku-01": {
+  "versions": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": {
+    "tells": [
+     "\"o almoço, que será trazido de casa pelos alunos\": passiva rígida, e incoerente com 'A visita inclui'",
+     "\"à professora Ana\" seguido de \"falar comigo\" e assinatura de Ana: incoerência de voz",
+     "\"uma merenda leve, água numa garrafa reutilizável e um saco pequeno para o lixo\": trio",
+     "\"Obrigada pela colaboração. Para qualquer assunto, estou ao dispor. Com os melhores cumprimentos\": fórmulas de fecho empilhadas"
+    ],
+    "errors": [
+     "\"devolvam o valor de 12 euros\" -> \"entreguem o valor de 12 euros\"",
+     "\"A visita inclui a entrada no palácio, uma oficina sobre azulejaria e o almoço, que será trazido de casa\" -> \"A visita inclui a entrada no palácio e uma oficina de azulejaria; o almoço vem de casa\""
+    ],
+    "human": 3
+   }
+  },
+  "rank": [
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1"
+  ],
+  "lost": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": ""
+  }
+ },
+ "pt-pt/haiku-06": {
+  "versions": {
+   "v1.2.0": {
+    "tells": [
+     "\"Está a sair mais depressa do que conseguimos fazer, por isso, se gosta, venha cedo\": urgência de marketing com sintaxe traduzida",
+     "\"com canela moída no momento e ovos da quinta da família do Sr. Abílio\": pormenor artesanal de encomenda",
+     "\"feita com farinha moída na pedra e levada ao forno de lenha\": acumulação de clichés artesanais",
+     "\"#padariaperto #pãoquente #bairrodelisboa\": trio de hashtags genéricas"
+    ],
+    "errors": [
+     "\"Há 31 anos que queremos que se sinta\" -> \"Há 31 anos que, logo à porta, se sente o cheiro do pão quente\" (duplo 'que' pesado)",
+     "\"A fornada das 7h da manhã\" -> \"A fornada das 7h\" (redundante)"
+    ],
+    "human": 3
+   },
+   "original = humanizer-5.0.2 = v1.2.1": {
+    "tells": [
+     "\"Sabe aquela sensação de entrar numa padaria e sentir o cheiro do pão ainda quente logo à porta?\": pergunta retórica de abertura, decalque de 'You know that feeling'",
+     "\"É isso que queremos todos os dias, há 31 anos.\": resposta imediata à própria pergunta",
+     "\"Está a sair mais depressa do que conseguimos fazer, por isso, se gosta, venha cedo\": urgência de marketing com sintaxe traduzida",
+     "\"com canela moída no momento e ovos da quinta da família do Sr. Abílio\": pormenor artesanal de encomenda",
+     "\"#padariaperto #pãoquente #bairrodelisboa\": trio de hashtags genéricas"
+    ],
+    "errors": [
+     "\"A fornada das 7h da manhã\" -> \"A fornada das 7h\" (redundante)"
+    ],
+    "human": 2
+   }
+  },
+  "rank": [
+   "v1.2.0",
+   "original = humanizer-5.0.2 = v1.2.1"
+  ],
+  "lost": {
+   "v1.2.0": "\"todos os dias\"",
+   "original = humanizer-5.0.2 = v1.2.1": ""
+  }
+ },
+ "pt-br/gpt-3.5-turbo-01": {
+  "versions": {
+   "v1.2.0": {
+    "tells": [
+     "\"Procurando um bolo para deixar seu evento ainda mais especial?\": abertura com pergunta publicitária padrão",
+     "\"Veja como é simples:\": anúncio antes da lista",
+     "\"desde os clássicos até os mais sofisticados\": falsa gama genérica",
+     "\"Pronto! Seu bolo chega feito com muito carinho\": fecho pré-fabricado"
+    ],
+    "errors": [],
+    "human": 3
+   },
+   "v1.2.1": {
+    "tells": [
+     "\"desde os clássicos até os mais sofisticados\": falsa gama genérica",
+     "\"Olá, amantes de doces e bolos personalizados!\": saudação de modelo para redes sociais",
+     "\"1. Escolha o modelo: ... 2. Selecione o tamanho: ...\": etapas com rótulo e dois-pontos, todas no mesmo molde"
+    ],
+    "errors": [
+     "\"escolha o que serve a quantidade de convidados\" → \"escolha o que serve para a quantidade de convidados\" (ou \"à quantidade\")"
+    ],
+    "human": 3
+   },
+   "humanizer-5.0.2": {
+    "tells": [
+     "\"tornar seu evento ainda mais especial\": clichê publicitário",
+     "\"Veja como é simples:\": anúncio antes da lista",
+     "\"a cor, o sabor e a decoração que tornam o bolo só seu\": trio com arremate emotivo",
+     "\"com muito carinho e dedicação\": par de abstrações",
+     "\"Escolha o que combina ... Escolha o ideal ... Escolha a cor\": imperativo repetido em cada etapa"
+    ],
+    "errors": [
+     "\"Escolha o modelo - Temos\" → \"Escolha o modelo – Temos\" (hífen no lugar de travessão, em todos os itens)"
+    ],
+    "human": 2
+   },
+   "original": {
+    "tells": [
+     "\"tornar seu evento ainda mais especial\": clichê publicitário",
+     "\"de acordo com seu gosto e necessidade\": par vazio",
+     "\"Segue o passo a passo para começar!\": anúncio antes da lista",
+     "\"desde os clássicos, até os mais sofisticados\": falsa gama",
+     "\"Agora é hora de escolher os ingredientes que farão seu bolo único\": transição encenada",
+     "\"Com esses simples passos, você terá em mãos um delicioso bolo\": fecho que resume, calcado no inglês",
+     "\"Não perca tempo e faça sua encomenda agora mesmo!\": chamada genérica"
+    ],
+    "errors": [
+     "\"desde os clássicos, até os mais sofisticados\" → \"desde os clássicos até os mais sofisticados\"",
+     "\"Decida a cor, sabor e decoração que mais combina\" → \"Decida a cor, o sabor e a decoração que mais combinam\"",
+     "\"Escolha o modelo - Temos\" → \"Escolha o modelo – Temos\" (hífen no lugar de travessão)"
+    ],
+    "human": 1
+   }
+  },
+  "rank": [
+   "v1.2.0",
+   "v1.2.1",
+   "humanizer-5.0.2",
+   "original"
+  ],
+  "lost": {
+   "v1.2.0": "Falta \"dedicação\"",
+   "v1.2.1": "Falta \"ainda mais especial\", a combinação do modelo com o estilo e o evento, e \"dedicação\"",
+   "humanizer-5.0.2": "",
+   "original": ""
+  }
+ },
+ "pt-br/gpt-4.1-mini-01": {
+  "versions": {
+   "original = humanizer-5.0.2": {
+    "tells": [
+     "\"pode se referir a diferentes contextos, mas os mais comuns são\": abertura de desambiguação típica de assistente",
+     "\"**Aqua (personagem de videogame)**: Aqua é uma personagem\": rótulo em negrito repetido na frase seguinte",
+     "\"conhecida por sua habilidade e coragem\": elogio genérico",
+     "\"Se você estiver falando de outro contexto, me avise para que eu possa ajudar melhor!\": fecho de chatbot"
+    ],
+    "errors": [
+     "\"da série de jogos \"Kingdom Hearts\", um título da Square Enix\" → \"da Square Enix\" (série não é um título)"
+    ],
+    "human": 1
+   },
+   "v1.2.0": {
+    "tells": [
+     "\"conhecida pela habilidade e pela coragem\": elogio genérico",
+     "\"Aqua pode ser várias coisas, mas as mais comuns são:\": moldura de desambiguação seguida de lista numerada"
+    ],
+    "errors": [],
+    "human": 3
+   },
+   "v1.2.1": {
+    "tells": [
+     "\"conhecida pela habilidade e pela coragem\": elogio genérico",
+     "\"as mais comuns são duas:\": contagem anunciada antes da lista"
+    ],
+    "errors": [],
+    "human": 3
+   }
+  },
+  "rank": [
+   "v1.2.1",
+   "v1.2.0",
+   "original = humanizer-5.0.2"
+  ],
+  "lost": {
+   "original = humanizer-5.0.2": "",
+   "v1.2.0": "",
+   "v1.2.1": ""
+  }
+ },
+ "pt-br/gpt-4o-01": {
+  "versions": {
+   "original": {
+    "tells": [
+     "\"Claro! Vamos explorar esse regulamento com um exemplo simples.\": abertura de assistente, \"vamos explorar\" calcado em \"let's explore\"",
+     "\"Aqui está como isso se aplica:\": tradução de \"here's how this applies\"",
+     "\"1. **Crédito Rotativo**: Suponha\": lista com rótulos em negrito",
+     "\"Historicamente, ... crescer substancialmente\": advérbios anglicizados",
+     "\"Essa regra é uma tentativa de proteger os consumidores\": parágrafo de moral",
+     "\"É sempre recomendável conferir diretamente\": ressalva final padrão"
+    ],
+    "errors": [
+     "\"juros, multas, e outras taxas\" → \"juros, multas e outras taxas\"",
+     "\"Suponha que você usa\" → \"Suponha que você use\"",
+     "\"Crédito Rotativo\" → \"Crédito rotativo\" (maiúscula à inglesa)",
+     "\"montante total solicitado pelo banco\" → \"montante total cobrado pelo banco\""
+    ],
+    "human": 1
+   },
+   "humanizer-5.0.2": {
+    "tells": [
+     "\"Vamos explorar esse regulamento com um exemplo simples.\": \"vamos explorar\" calcado em \"let's explore\"",
+     "\"1. **Crédito rotativo**: Suponha\": lista com rótulos em negrito",
+     "\"Historicamente, o rotativo tem juros muito altos\": advérbio inicial traduzido",
+     "\"Para detalhes atualizados sobre a aplicação da regra, confira\": ressalva final padrão"
+    ],
+    "errors": [
+     "\"**Crédito rotativo**: Suponha\" → \"suponha\" (minúscula depois de dois-pontos)"
+    ],
+    "human": 2
+   },
+   "v1.2.1": {
+    "tells": [
+     "\"os juros são historicamente muito altos\": decalque de \"historically\"",
+     "\"vale conferir o site do Banco Central (BACEN) ou perguntar ao seu banco\": ressalva final padrão"
+    ],
+    "errors": [],
+    "human": 4
+   },
+   "v1.2.0": {
+    "tells": [
+     "\"os juros historicamente são muito altos\": decalque de \"historically\"",
+     "\"Um exemplo simples: digamos\": anúncio com dois-pontos",
+     "\"vale conferir o site do Banco Central (BACEN) ou perguntar ao próprio banco\": ressalva final padrão"
+    ],
+    "errors": [
+     "\"Um exemplo simples: ... No crédito rotativo, por exemplo, ... nesse exemplo\": \"exemplo\" repetido → cortar \"por exemplo\""
+    ],
+    "human": 3
+   }
+  },
+  "rank": [
+   "v1.2.1",
+   "v1.2.0",
+   "humanizer-5.0.2",
+   "original"
+  ],
+  "lost": {
+   "original": "",
+   "humanizer-5.0.2": "",
+   "v1.2.1": "Diz que a regra \"existe para proteger\", mais seguro que \"tentativa\"",
+   "v1.2.0": ""
+  }
+ },
+ "pt-br/gpt-4.1-mini-02": {
+  "versions": {
+   "original = humanizer-5.0.2": {
+    "tells": [
+     "\"Aqui vão algumas dicas práticas para conseguir esse efeito:\": anúncio antes da lista",
+     "\"1. **Ajuste o envelope ADSR do VST**:\" e \"**Attack:**\": negrito em cascata com rótulos",
+     "\"Este é o ponto mais importante para um som contínuo — aumente\": travessão de ênfase",
+     "\"garantir que a nota seja sustentada\" / \"certifique-se que\": decalques de \"ensure\" e \"make sure\"",
+     "\"Se me disser qual VST ou DAW está usando, posso te dar instruções mais específicas!\": fecho de chatbot"
+    ],
+    "errors": [
+     "\"certifique-se que ele está ativado\" → \"certifique-se de que ele está ativado\"",
+     "\"uma release longa faz o som morrer suavemente, rápido fecha de maneira abrupta\" → \"um release longo faz o som morrer suavemente; um curto o corta de maneira abrupta\"",
+     "\"o canal de volume não está sendo automatizado\" → \"o volume do canal não está automatizado\""
+    ],
+    "human": 1
+   },
+   "v1.2.1": {
+    "tells": [
+     "\"Se você disser qual VST ou DAW usa, consigo ser mais específico.\": oferta final de assistente",
+     "\"Attack: baixo ou médio ... Decay: curto ou médio\": rótulos com dois-pontos em lista aninhada"
+    ],
+    "errors": [
+     "\"Se a nota for curta, o som corta quando você soltar\" → \"o som é cortado quando você soltar\""
+    ],
+    "human": 3
+   },
+   "v1.2.0": {
+    "tells": [
+     "\"Algumas dicas:\": anúncio antes da lista",
+     "\"é o ponto mais importante para um som contínuo\": destaque padrão",
+     "\"Se me disser qual VST e qual DAW você usa, posso ser mais específico.\": oferta final de assistente"
+    ],
+    "errors": [
+     "\"Release: ajuste ao final que você quer\" → \"ajuste conforme o final que você quer\"",
+     "\"Uma release longa ... uma curta\" → \"Um release longo ... um curto\" (uso corrente no masculino)",
+     "\"o som corta quando você soltar\" → \"o som é cortado quando você soltar\""
+    ],
+    "human": 3
+   }
+  },
+  "rank": [
+   "v1.2.1",
+   "v1.2.0",
+   "original = humanizer-5.0.2"
+  ],
+  "lost": {
+   "original = humanizer-5.0.2": "",
+   "v1.2.1": "Não diz que é o volume do canal; falta o \"geralmente\" antes de ADSR",
+   "v1.2.0": ""
+  }
+ },
+ "pt-br/gpt-4o-mini-02": {
+  "versions": {
+   "original = humanizer-5.0.2": {
+    "tells": [
+     "\"Aqui estão algumas sugestões sobre o que você pode fazer agora:\": decalque de \"here are some suggestions\"",
+     "\"1. **Dê um tempo**: Evite\": lista com rótulos em negrito",
+     "\"pode ser uma boa abordagem\": decalque de \"a good approach\"",
+     "\"As dinâmicas de comunicação podem mudar\": abstração vazia",
+     "\"envolva-se em outras atividades\": decalque de \"engage in\"",
+     "\"Lembre-se, a comunicação é uma via de mão dupla\": moral final com clichê",
+     "\"Seja paciente e confiante.\": fecho motivacional"
+    ],
+    "errors": [
+     "\"Lembre-se, a comunicação\" → \"Lembre-se: a comunicação\"",
+     "\"Isso ajuda a manter sua mente ocupada e a não ficar ansioso\": paralelismo quebrado → \"Isso ajuda você a manter a mente ocupada e a não ficar ansioso\""
+    ],
+    "human": 1
+   },
+   "v1.2.0": {
+    "tells": [
+     "\"Algumas sugestões do que você pode fazer agora:\": anúncio antes da lista",
+     "\"Esteja aberto a qualquer resposta.\": decalque de \"be open to\"",
+     "\"Lembre que comunicação é uma via de mão dupla\": moral final com clichê",
+     "\"1. Dê um tempo. 2. Mande uma mensagem casual. 3. Reveja\": cinco imperativos-título no mesmo molde"
+    ],
+    "errors": [],
+    "human": 2
+   },
+   "v1.2.1": {
+    "tells": [
+     "\"Isso mostra que você respeita o espaço dela.\": justificativa colada à dica, no molde de assistente",
+     "\"Nem sempre o que acontece é reflexo do seu comportamento. Seja paciente.\": moral final"
+    ],
+    "errors": [
+     "\"Ela parecia interessada? Estava equilibrada?\": sujeito ambíguo, parece ser ela → \"A conversa estava equilibrada?\""
+    ],
+    "human": 3
+   }
+  },
+  "rank": [
+   "v1.2.0",
+   "v1.2.1",
+   "original = humanizer-5.0.2"
+  ],
+  "lost": {
+   "original = humanizer-5.0.2": "",
+   "v1.2.0": "Falta o conselho de ser confiante",
+   "v1.2.1": "Faltam a via de mão dupla, o conselho de estar aberto a qualquer resposta e o de ser confiante"
+  }
+ },
+ "pt-br/gpt-3.5-turbo-02": {
+  "versions": {
+   "v1.2.1": {
+    "tells": [
+     "\"meu coração se enche de amor e gratidão\": clichê com par de abstrações",
+     "\"Você ilumina meus dias\": clichê",
+     "\"meu confidente, meu melhor amigo/a e a pessoa que mais admiro\": trio",
+     "\"Você me completa de um jeito que eu nunca imaginei ser possível\": fórmula calcada no inglês",
+     "Carta sem nenhuma lembrança ou detalhe concreto do casal"
+    ],
+    "errors": [
+     "\"meu melhor amigo/a\" → \"meu/minha melhor amigo/a\""
+    ],
+    "human": 2
+   },
+   "v1.2.0": {
+    "tells": [
+     "\"meu coração se enche de amor e gratidão\": clichê com par de abstrações",
+     "\"Você ilumina os meus dias\": clichê",
+     "\"meu confidente, meu melhor amigo/a e a pessoa que eu mais admiro\": trio",
+     "\"Você me completa de um jeito que eu nunca imaginei ser possível\": fórmula calcada no inglês",
+     "Carta sem nenhuma lembrança ou detalhe concreto do casal"
+    ],
+    "errors": [
+     "\"meu melhor amigo/a\" → \"meu/minha melhor amigo/a\""
+    ],
+    "human": 2
+   },
+   "original = humanizer-5.0.2": {
+    "tells": [
+     "\"Você é o sol que ilumina meus dias, a razão pela qual eu acordo\": metáforas gastas em série",
+     "\"É difícil expressar em palavras o quanto você significa para mim\": decalque de \"hard to put into words how much you mean to me\"",
+     "\"meu confidente, meu melhor amigo/a e a pessoa que eu mais admiro nesse mundo\": trio",
+     "\"Independentemente do que aconteça, quero que saiba\": decalque de \"no matter what happens\"",
+     "\"Você é a razão do meu ser e minha alma gêmea\": acúmulo de clichês",
+     "Carta sem nenhum detalhe concreto do casal"
+    ],
+    "errors": [
+     "\"meu melhor amigo/a\" → \"meu/minha melhor amigo/a\"",
+     "\"nunca imaginei ser possível e sou grato/a\" → \"nunca imaginei ser possível, e sou grato/a\""
+    ],
+    "human": 1
+   }
+  },
+  "rank": [
+   "v1.2.0",
+   "v1.2.1",
+   "original = humanizer-5.0.2"
+  ],
+  "lost": {
+   "v1.2.1": "Faltam \"o sol\", \"a razão do meu ser\" e \"alma gêmea\"",
+   "v1.2.0": "Faltam \"o sol\", \"a razão do meu ser\" e \"alma gêmea\"",
+   "original = humanizer-5.0.2": ""
+  }
+ },
+ "pt-br/gpt-4-01": {
+  "versions": {
+   "original": {
+    "tells": [
+     "\"você está absolutamente correto ao dizer\": bajulação, decalque de \"you're absolutely right\"",
+     "\"No entanto, você está absolutamente correto\": contraste falso, pois já concordava",
+     "\"mas o importante é estarmos abertos ao aprendizado e ao conhecimento\": moral com par redundante",
+     "\"poderá trazer inúmeros benefícios à nossa sociedade\": otimismo genérico",
+     "\"Portanto, a melhor abordagem é estar preparado\": conclusão moralizante, \"best approach\"",
+     "\"garantindo sempre a ética e a segurança em seu desenvolvimento e uso\": gerúndio final com pares abstratos"
+    ],
+    "errors": [],
+    "human": 1
+   },
+   "v1.2.0": {
+    "tells": [
+     "\"O importante é estar aberto a aprender.\": moral curta",
+     "\"Como você mencionou, estudar e entender a IA é essencial\": eco do interlocutor, típico de assistente",
+     "\"pode trazer muitos benefícios à sociedade\": otimismo genérico",
+     "\"cuidando sempre da ética e da segurança no desenvolvimento e no uso\": gerúndio final com pares abstratos"
+    ],
+    "errors": [],
+    "human": 2
+   },
+   "humanizer-5.0.2": {
+    "tells": [
+     "\"o importante é estarmos abertos ao aprendizado\": moral",
+     "\"Como você mencionou, estudar e compreender a IA é essencial\": eco do interlocutor",
+     "\"poderá trazer muitos benefícios à sociedade\": otimismo genérico",
+     "\"A melhor abordagem é estar preparado e aproveitar as oportunidades, sempre com ética e segurança\": fecho moralizante, \"best approach\""
+    ],
+    "errors": [],
+    "human": 2
+   },
+   "v1.2.1": {
+    "tells": [
+     "\"O que importa é continuar aberto a aprender.\": moral curta",
+     "\"pode trazer muitos benefícios para a sociedade\": otimismo genérico",
+     "\"sem abrir mão da ética e da segurança no desenvolvimento e no uso\": fecho equilibrado com pares abstratos"
+    ],
+    "errors": [],
+    "human": 3
+   }
+  },
+  "rank": [
+   "v1.2.1",
+   "v1.2.0",
+   "humanizer-5.0.2",
+   "original"
+  ],
+  "lost": {
+   "original": "",
+   "v1.2.0": "Faltam o \"infelizmente\" e o \"certamente\"",
+   "humanizer-5.0.2": "Faltam a saudação, o \"infelizmente\", o \"certamente\" e o crédito ao interlocutor pela ideia de que os golpes revelam falhas",
+   "v1.2.1": "Falta a saudação, o \"infelizmente\" e o crédito ao interlocutor pela ideia das falhas; \"será o futuro de várias áreas\" vira \"vai fazer parte do futuro\""
+  }
+ },
+ "pt-br/gpt-4o-02": {
+  "versions": {
+   "v1.2.1": {
+    "tells": [
+     "\"Quais são as principais dores ou problemas desse público?\": jargão de marketing traduzido (\"pain points\")",
+     "\"O que espera alcançar e como define sucesso ou felicidade?\": pergunta de formulário genérica",
+     "\"Responda com o máximo de detalhes possível.\": instrução padrão de assistente"
+    ],
+    "errors": [],
+    "human": 3
+   },
+   "humanizer-5.0.2": {
+    "tells": [
+     "\"1. **Qual é o seu nicho de mercado?** Descreva\": perguntas em negrito com explicação, no mesmo molde",
+     "\"preciso que você me forneça\": \"provide me with\" traduzido",
+     "\"melhorar em suas vidas\": decalque de \"in their lives\"",
+     "\"como estão abordando o mercado\": decalque de \"approaching the market\"",
+     "\"e então posso ajudar a definir\": decalque de \"and then I can help\""
+    ],
+    "errors": [
+     "\"seu público ... O que eles estão tentando\" → \"O que ele está tentando\" (concordância)",
+     "\"comportamentos, etc.\" → \"comportamentos etc.\" (vírgula dispensável)",
+     "\"Detalhe o público-alvo em idade, gênero\" → \"Detalhe a idade, o gênero\"",
+     "\"definir um público-alvo, listar dores e desejos, possíveis produtos\" → \"definir um público-alvo, listar dores e desejos e sugerir possíveis produtos\""
+    ],
+    "human": 2
+   },
+   "v1.2.0": {
+    "tells": [
+     "\"principais dores ou problemas do seu público\": jargão de marketing traduzido (\"pain points\")",
+     "\"Quais são as principais ... Quais são os desejos ... do seu público?\": perguntas em molde repetido",
+     "\"Responda com o máximo de detalhes que puder.\": instrução padrão de assistente"
+    ],
+    "errors": [
+     "\"seu público? O que eles estão tentando\" → \"O que ele está tentando\" (concordância)",
+     "\"O que esperam alcançar? Como definem\" → \"O que espera alcançar? Como define\""
+    ],
+    "human": 3
+   },
+   "original": {
+    "tells": [
+     "\"Ótimo, estou pronto para ajudar!\": abertura de chatbot",
+     "\"Aqui estão algumas perguntas para orientá-lo na criação\": decalque de \"here are some questions to guide you\"",
+     "\"1. **Qual é o seu nicho de mercado?** – Descreva\": negrito mais travessão em todos os itens",
+     "\"em termos de idade\": decalque de \"in terms of\"",
+     "\"em suas vidas\": decalque de \"in their lives\"",
+     "\"como estão abordando o mercado\": decalque de \"approaching the market\"",
+     "\"e então poderei ajudar\": decalque de \"and then I'll be able to help\""
+    ],
+    "errors": [
+     "\"seu público? – O que eles estão tentando\" → \"O que ele está tentando\" (concordância)",
+     "\"comportamentos, etc.\" → \"comportamentos etc.\" (vírgula dispensável)",
+     "\"listar dores e desejos, possíveis produtos\" → \"listar dores e desejos e sugerir possíveis produtos\""
+    ],
+    "human": 1
+   }
+  },
+  "rank": [
+   "v1.2.1",
+   "v1.2.0",
+   "humanizer-5.0.2",
+   "original"
+  ],
+  "lost": {
+   "v1.2.1": "\"Localização geográfica\" vira só \"localização\"",
+   "humanizer-5.0.2": "Falta a declaração de que está pronto para ajudar",
+   "v1.2.0": "Falta a declaração de que está pronto para ajudar",
+   "original": ""
+  }
+ },
+ "pt-br/gpt-3.5-turbo-03": {
+  "versions": {
+   "humanizer-5.0.2": {
+    "tells": [
+     "\"deve ser interativo e lúdico, para que as crianças entendam a importância da vacina\": abertura que repete o pedido",
+     "\"1. História dos super-heróis da vacinação - Apresente\": rótulo, traço e imperativo em todos os itens",
+     "\"da gripe, da poliomielite e do sarampo\": trio",
+     "\"sobre o papel das vacinas na prevenção de doenças\": abstração genérica"
+    ],
+    "errors": [
+     "\"uma CMEI\" → \"um CMEI\" (Centro Municipal de Educação Infantil)",
+     "\"quebra-cabeça dos órgãos humanos\" → \"quebra-cabeças dos órgãos humanos\"",
+     "\"vacinação - Apresente\" → \"vacinação – Apresente\" (hífen no lugar de travessão)",
+     "\"vacinas como a da gripe, da poliomielite e do sarampo\" → \"vacinas como as da gripe, da poliomielite e do sarampo\""
+    ],
+    "human": 2
+   },
+   "v1.2.1": {
+    "tells": [
+     "\"deve ser interativo e lúdico\": abertura que repete o pedido",
+     "\"1. Super-heróis da vacinação: apresente\": rótulo, dois-pontos e imperativo em todos os itens",
+     "\"O teatro deve ser divertido para as crianças e ensinar de forma clara e simples.\": resumo final com par de adjetivos"
+    ],
+    "errors": [
+     "\"uma CMEI\" → \"um CMEI\"",
+     "\"quebra-cabeça dos órgãos humanos\" → \"quebra-cabeças dos órgãos humanos\""
+    ],
+    "human": 2
+   },
+   "original": {
+    "tells": [
+     "\"Algumas ideias para o teatro são:\": anúncio calcado no inglês",
+     "\"1. História dos super-heróis da vacinação - Apresente\": rótulo, traço e imperativo em todos os itens",
+     "\"a importância da vacinação e sua relevância\": sinônimos empilhados",
+     "\"importância da vacinação\" repetida em quase todos os itens",
+     "\"O objetivo é que o teatro seja divertido e interessante ..., ao mesmo tempo que ensina ... de maneira clara e simples\": conclusão que resume, com pares de adjetivos"
+    ],
+    "errors": [
+     "\"uma CMEI\" → \"um CMEI\"",
+     "\"através da vacinação\" → \"por meio da vacinação\"",
+     "\"brincadeiras como quebra-cabeça\" → \"brincadeiras como quebra-cabeças\"",
+     "\"vacinação - Apresente\" → \"vacinação – Apresente\" (hífen no lugar de travessão)",
+     "\"como a da gripe, da poliomielite, do sarampo, entre outras\" → \"como as da gripe, da poliomielite e do sarampo\""
+    ],
+    "human": 1
+   },
+   "v1.2.0": {
+    "tells": [
+     "\"deve ser interativo e lúdico, para envolver as crianças\": abertura que repete o pedido",
+     "\"4. Música. Crie uma canção\": título com ponto e imperativo em todos os itens",
+     "\"O mais importante é que o teatro seja divertido e interessante ... de maneira clara e simples\": moral final com pares de adjetivos"
+    ],
+    "errors": [
+     "\"uma CMEI\" → \"um CMEI\"",
+     "\"quebra-cabeça dos órgãos humanos\" → \"quebra-cabeças dos órgãos humanos\"",
+     "\"vacinas, como a da gripe, da poliomielite e do sarampo\" → \"vacinas, como as da gripe, da poliomielite e do sarampo\""
+    ],
+    "human": 2
+   }
+  },
+  "rank": [
+   "v1.2.1",
+   "v1.2.0",
+   "humanizer-5.0.2",
+   "original"
+  ],
+  "lost": {
+   "humanizer-5.0.2": "Falta o fecho: teatro divertido, com ensino claro e simples",
+   "v1.2.1": "Falta \"interessante\" e a ideia de envolver as crianças",
+   "original": "",
+   "v1.2.0": "\"O objetivo é\" vira \"O mais importante é\""
+  }
+ },
+ "pt-br/gpt-4o-mini-01": {
+  "versions": {
+   "original": {
+    "tells": [
+     "\"emergiu nos anos 1990\": decalque de \"emerged\"",
+     "\"Ele se caracteriza por algumas características distintas:\": anúncio redundante, \"distinct characteristics\"",
+     "\"1. **Batidas e Produção**:\": rótulos em negrito com maiúsculas à inglesa",
+     "\"808 drum machines\": ordem inglesa não traduzida",
+     "\"evoluiu e se diversificou\", \"influenciando e moldando o som\": pares sinônimos e gerúndio final",
+     "\"A sua popularidade tem crescido globalmente, influenciando uma nova geração\": fecho grandioso com gerúndio"
+    ],
+    "errors": [
+     "\"Temas Liricos\" → \"Temas líricos\"",
+     "\"se caracteriza por algumas características\" → \"tem algumas características\"",
+     "\"808 drum machines\" → \"baterias eletrônicas 808\"",
+     "\"Batidas e Produção\", \"Estilo Vocal\", \"Evolução e Diversidade\" → \"Batidas e produção\", \"Estilo vocal\", \"Evolução e diversidade\"",
+     "\"sons de graves intensos\" → \"graves intensos\""
+    ],
+    "human": 1
+   },
+   "v1.2.1": {
+    "tells": [
+     "\"A popularidade do trap cresce no mundo todo e influencia uma nova geração de músicos e produtores.\": fecho grandioso genérico",
+     "\"dependendo do artista e da produção\": ressalva vazia",
+     "Um parágrafo por categoria, na ordem batidas, letras, vocais, influências: lista desfeita em prosa"
+    ],
+    "errors": [],
+    "human": 3
+   },
+   "humanizer-5.0.2": {
+    "tells": [
+     "\"Suas principais características são:\": anúncio antes da lista",
+     "\"1. **Batidas e produção**:\": lista com rótulos em negrito",
+     "\"dependendo do artista e da produção\": ressalva vazia",
+     "\"Sua popularidade cresce globalmente e influencia uma nova geração\": fecho grandioso, \"globally\""
+    ],
+    "errors": [
+     "\"basslines profundas\" → \"linhas de baixo profundas\"",
+     "\"drum machines 808\" → \"baterias eletrônicas 808\"",
+     "\"costuma ter entrega melódica ... A entrega pode\": repetição; \"entrega\" é decalque de \"delivery\" → \"interpretação\""
+    ],
+    "human": 2
+   },
+   "v1.2.0": {
+    "tells": [
+     "\"sua popularidade segue crescendo no mundo todo, influenciando uma nova geração\": fecho grandioso com gerúndio",
+     "\"dependendo do artista e da produção\": ressalva vazia",
+     "\"têm entrega melódica e rítmica\": decalque de \"delivery\"",
+     "Um parágrafo por categoria: lista desfeita em prosa"
+    ],
+    "errors": [
+     "\"basslines profundas\" → \"linhas de baixo profundas\""
+    ],
+    "human": 3
+   }
+  },
+  "rank": [
+   "v1.2.1",
+   "v1.2.0",
+   "humanizer-5.0.2",
+   "original"
+  ],
+  "lost": {
+   "original": "",
+   "v1.2.1": "Falta que artistas de diversas origens moldaram o som",
+   "humanizer-5.0.2": "Falta que artistas de diversas origens moldaram o som",
+   "v1.2.0": "Falta que artistas de diversas origens moldaram o som"
+  }
+ },
+ "pt-br/gpt-4-02": {
+  "versions": {
+   "v1.2.0": {
+    "tells": [
+     "\"para garantir a segurança e a continuidade dos nossos dados\": finalidade abstrata em par, \"ensure\"",
+     "\"todos os arquivos, o banco de dados e as configurações relevantes\": trio com \"relevantes\" vago"
+    ],
+    "errors": [
+     "\"Quero ... peço ... Agradecemos\": mistura de primeira pessoa do singular e do plural → \"Agradeço\"",
+     "\"o mais breve possível\" → \"o mais brevemente possível\" (norma estrita; uso corrente)"
+    ],
+    "human": 3
+   },
+   "humanizer-5.0.2": {
+    "tells": [
+     "\"para garantir a segurança e a continuidade dos nossos dados\": finalidade abstrata em par, \"ensure\"",
+     "\"peço que nos forneçam os acessos\": \"provide\" traduzido"
+    ],
+    "errors": [
+     "\"Quero ... peço ... Agradecemos\": mistura de singular e plural → \"Agradeço\"",
+     "Itens 1 e 3 com parênteses e item 2 com \"incluindo\": lista sem paralelismo → \"(endereço do servidor, usuário e senha)\""
+    ],
+    "human": 3
+   },
+   "v1.2.1": {
+    "tells": [
+     "\"para garantir a segurança e a continuidade dos nossos dados\": finalidade abstrata em par, \"ensure\""
+    ],
+    "errors": [
+     "\"Quero ... peço ... Agradecemos\": mistura de singular e plural → \"Agradeço\""
+    ],
+    "human": 4
+   },
+   "original": {
+    "tells": [
+     "\"Espero que esta mensagem os encontre bem.\": decalque de \"I hope this message finds you well\"",
+     "\"Tenho a intenção de realizar um backup\": rodeio",
+     "\"de maneira simples e eficiente\": par vazio",
+     "\"Agradeceria muito se você puder nos fornecer os seguintes detalhes\": decalque de \"I would appreciate it if you could provide\"",
+     "\"garantir a segurança dos nossos dados e recursos do site\": finalidade já dita, repetida",
+     "\"os próximos passos a serem seguidos\": fórmula inflada",
+     "\"Agradecemos antecipadamente pela cooperação e aguardamos um retorno em breve.\": fecho de modelo de e-mail"
+    ],
+    "errors": [
+     "\"Agradeceria muito se você puder\" → \"Agradeceria muito se pudessem\" (tempo verbal e tratamento plural)",
+     "\"venho através deste e-mail\" → \"venho por meio deste e-mail\"",
+     "\"do site [Nome do seu site] que está hospedado\" → \"do site [Nome do seu site], que está hospedado\"",
+     "\"Tenho ... Agradeceria ... Agradecemos\": mistura de singular e plural"
+    ],
+    "human": 1
+   }
+  },
+  "rank": [
+   "v1.2.1",
+   "v1.2.0",
+   "humanizer-5.0.2",
+   "original"
+  ],
+  "lost": {
+   "v1.2.0": "Faltam a saudação de cortesia, a menção à cooperação e o aguardo de retorno",
+   "humanizer-5.0.2": "Faltam a saudação de cortesia e o motivo do pedido de rapidez",
+   "v1.2.1": "Faltam a saudação de cortesia, o motivo do pedido de rapidez e o aguardo de retorno",
+   "original": ""
+  }
+ },
+ "pt-br/gpt-4.1-mini-03": {
+  "versions": {
+   "original = humanizer-5.0.2 = v1.2.0 = v1.2.1": {
+    "tells": [
+     "\"hmpf\", \"pfff\", \"Hmpf!\": interjeições de personagem tsundere distribuídas de modo mecânico",
+     "\"Mas…\", \"Mas tá\", \"Mas, ah\": todos os parágrafos giram em \"mas\"",
+     "\"só precisa saber usar direito — e, claro, ter um pouco de talento e esforço, né!\": travessão com arremate",
+     "\"Tem que pensar direitinho no que quer e pra quem\": conselho genérico de assistente sob a gíria",
+     "\"Tafarel... quer dizer, FL\": lapso encenado",
+     "\"para de reclamar e faz um jogo decente primeiro!\": moral final em tom de bronca"
+    ],
+    "errors": [
+     "\"não me venha me perguntar\" → \"não me venha perguntar\"",
+     "\"desde que não vire um saco cheio pra galera\" → \"desde que não encha o saco da galera\"",
+     "\"vale tudo, desde preço no jogo até doação, desde que\": \"desde\" repetido → \"de preço no jogo a doação, desde que\"",
+     "\"não é igual receita mágica\" → \"não tem receita mágica\""
+    ],
+    "human": 2
+   }
+  },
+  "rank": [],
+  "lost": {}
+ },
+ "en/gpt-4.1-mini-01": {
+  "versions": {
+   "v1.2.0": {
+    "tells": [
+     "\"So trade winds are large-scale, global winds, while local winds are smaller and localized.\": closing recap that repeats the answer",
+     "\"steady, persistent winds\": synonym doubling",
+     "\"Local winds blow... / Trade winds are...\": mirrored definition paragraphs, evenly paced throughout"
+    ],
+    "errors": [],
+    "human": 3
+   },
+   "v1.2.1": {
+    "tells": [
+     "\"- **Local winds** / - **Trade winds**\": bold-label bullets for a two-item comparison",
+     "\"steady, persistent winds\": synonym doubling",
+     "\"So trade winds are large-scale, global winds, while local winds are smaller and localized.\": closing recap",
+     "\"Local geography shapes them: mountains, valleys, bodies of water.\": clipped colon list of three with no conjunction",
+     "\"crucial to historical sailing and trade routes\": stock importance word"
+    ],
+    "errors": [],
+    "human": 2
+   },
+   "original": {
+    "tells": [
+     "\"Would you like more details about either type of wind?\": chatbot follow-up offer",
+     "\"played a crucial role in\": stock importance phrase",
+     "\"**Local winds** are winds that blow\": bold-label bullet with circular definition",
+     "\"So, trade winds are large-scale, global winds, whereas local winds are smaller-scale and localized.\": closing recap",
+     "\"influenced by local geographic features such as\": padded textbook phrasing",
+     "\"steady, persistent winds\": synonym doubling"
+    ],
+    "errors": [],
+    "human": 1
+   },
+   "humanizer-5.0.2": {
+    "tells": [
+     "\"- **Local winds** / - **Trade winds**\": bold-label bullets",
+     "\"influenced by local geographic features such as\": padded textbook phrasing",
+     "\"crucial to historical sailing and trade routes\": stock importance word",
+     "\"So trade winds are large-scale, global winds, whereas local winds are smaller-scale and localized.\": closing recap",
+     "\"steady, persistent winds\": synonym doubling"
+    ],
+    "errors": [],
+    "human": 2
+   }
+  },
+  "rank": [
+   "v1.2.0",
+   "v1.2.1",
+   "humanizer-5.0.2",
+   "original"
+  ],
+  "lost": {
+   "v1.2.0": "\"crucial\" role weakened to \"important\"; \"can change direction\" becomes \"change direction often\" (more certain)",
+   "v1.2.1": "",
+   "original": "",
+   "humanizer-5.0.2": ""
+  }
+ },
+ "en/o1-mini-01": {
+  "versions": {
+   "original": {
+    "tells": [
+     "\"Sure! I'd be happy to help with something related to food.\": chatbot opener",
+     "\"Here are a few topics you might be interested in:\": staged list introduction",
+     "\"**Recipes and Cooking Tips**: Whether you're looking for\": bold title-case label plus \"whether you're\" formula",
+     "\"quick weeknight meals, gourmet dishes, or specific cuisine recipes\": forced three, repeated in nearly every item",
+     "\"Explore dishes from around the globe\": brochure phrasing",
+     "\"Food Trends and Innovations... innovative ingredients\": abstract paired headings and inflated wording",
+     "\"Let me know which topic interests you, or provide more details\": chatbot closing invitation"
+    ],
+    "errors": [
+     "\"specific cuisine recipes\" -> \"recipes from specific cuisines\""
+    ],
+    "human": 1
+   },
+   "v1.2.1": {
+    "tells": [
+     "\"Happy to help with food. Here are some areas I can cover:\": assistant opener and list introduction",
+     "\"from quick weeknight meals to gourmet dishes and specific cuisines\": false range",
+     "\"how foods affect you, what certain ingredients do, how to read labels\": clipped triad without conjunction",
+     "\"Recipes and cooking tips / Nutrition and diets / Food trends and innovations\": paired abstract headings in seven equal items",
+     "\"Tell me which one interests you, or what you want to learn.\": closing invitation"
+    ],
+    "errors": [],
+    "human": 2
+   },
+   "v1.2.0": {
+    "tells": [
+     "\"Sure, happy to help with food. Here are some topics to pick from:\": assistant opener and list introduction",
+     "\"including... / such as... / including... / such as...\": the same connector alternates through all seven items",
+     "\"from quick weeknight meals to gourmet dishes or a specific cuisine\": false range",
+     "\"Tell me which one interests you, or give me more detail\": closing invitation"
+    ],
+    "errors": [
+     "\"from quick weeknight meals to gourmet dishes or a specific cuisine\" -> \"from quick weeknight meals to gourmet dishes, or recipes from a specific cuisine\" (faulty parallelism)"
+    ],
+    "human": 2
+   },
+   "humanizer-5.0.2": {
+    "tells": [
+     "\"Here are some food topics I can help with:\": list introduction",
+     "\"**Recipes and cooking tips**: Quick weeknight meals, gourmet dishes, or specific cuisines.\": bold label plus colon plus triad, repeated seven times",
+     "\"Dishes from around the globe\": brochure phrasing",
+     "\"Dishes from around the globe, traditional cooking methods, and cultural food practices\": forced three",
+     "\"Tell me which one interests you, or give me more details about what you want to learn or discuss.\": closing invitation"
+    ],
+    "errors": [],
+    "human": 1
+   }
+  },
+  "rank": [
+   "v1.2.1",
+   "v1.2.0",
+   "humanizer-5.0.2",
+   "original"
+  ],
+  "lost": {
+   "original": "",
+   "v1.2.1": "drops balanced diets, cultural food practices, restaurant reviews and the friendly \"Sure\"",
+   "v1.2.0": "drops cultural food practices, saving time in the kitchen and restaurant reviews",
+   "humanizer-5.0.2": "drops the \"happy to help\" greeting"
+  }
+ },
+ "en/gpt-4.1-mini-02": {
+  "versions": {
+   "v1.2.0": {
+    "tells": [
+     "\"I don't have the command list\": assistant limitation statement",
+     "\"`!help` – Lists available commands.\": uniform code-dash-gloss list of generic guesses",
+     "\"check its official documentation or support server\": generic referral ending"
+    ],
+    "errors": [],
+    "human": 2
+   },
+   "v1.2.1": {
+    "tells": [
+     "\"I don't have the command list\": assistant limitation statement",
+     "\"`!help` – Lists available commands.\": uniform code-dash-gloss list of generic guesses",
+     "\"check its official documentation or support server\": generic referral ending"
+    ],
+    "errors": [
+     "\"share some common commands, for example:\" -> \"share some common commands. For example:\" (loose comma before a list)"
+    ],
+    "human": 2
+   },
+   "original = humanizer-5.0.2": {
+    "tells": [
+     "\"I don't have the specific command list... However, many Discord bots\": disclaimer followed by \"However\" pivot",
+     "\"I recommend checking the official documentation\": assistant referral formula",
+     "\"using the `!help` command within Discord... try typing `!help` or `/help`\": the same advice given twice",
+     "\"to get a full list of commands\": explanatory padding",
+     "\"`!help` – Lists available commands.\": uniform code-dash-gloss list"
+    ],
+    "errors": [
+     "\"I recommend checking the official documentation, the bot's support server, or using\" -> \"I recommend checking the official documentation or the bot's support server, or using\" (faulty parallelism)"
+    ],
+    "human": 1
+   }
+  },
+  "rank": [
+   "v1.2.0",
+   "v1.2.1",
+   "original = humanizer-5.0.2"
+  ],
+  "lost": {
+   "v1.2.0": "does not say that the help command returns a full list",
+   "v1.2.1": "does not say that the help command returns a full list",
+   "original = humanizer-5.0.2": ""
+  }
+ },
+ "en/gpt-3.5-turbo-02": {
+  "versions": {
+   "v1.2.1": {
+    "tells": [
+     "\"several things can cause hypoglycemia in diabetes:\": list introduction followed by seven equal items",
+     "\"Alcohol. It interferes with... / Insulin resistance. People with diabetes can develop it\": noun fragment then explanation, repeated in every item",
+     "\"Certain medications, such as beta-blockers, which can mask the symptoms\": item does not answer the question asked (masking is not a cause), a listing-for-completeness habit",
+     "\"Over-exercise or increased physical activity\": synonym doubling"
+    ],
+    "errors": [
+     "\"Over-exercise\" -> \"Overexertion\" or \"Excessive exercise\""
+    ],
+    "human": 2
+   },
+   "v1.2.0": {
+    "tells": [
+     "\"several things can cause hypoglycemia in diabetes:\": list introduction followed by seven equal items",
+     "\"Alcohol. It interferes with... / Illness or infection. The body produces\": noun fragment then explanation in every item",
+     "\"Certain medications, such as beta-blockers, which can mask the symptoms\": item listed as a cause although it only masks",
+     "\"Over-exercise or increased physical activity\": synonym doubling"
+    ],
+    "errors": [
+     "\"Over-exercise\" -> \"Overexertion\" or \"Excessive exercise\""
+    ],
+    "human": 2
+   },
+   "original = humanizer-5.0.2": {
+    "tells": [
+     "\"There are several mechanisms that can lead to\": stock opening",
+     "\"Alcohol consumption: Alcohol interferes with\": label plus colon plus restated label, seven times",
+     "\"which can lead to hypoglycemia... it can lead to hypoglycemia... hypoglycemia can occur\": same closing clause in item after item",
+     "\"making it difficult to recognize and treat\" / \"leading to erratic blood glucose levels\": trailing -ing clauses",
+     "\"wherein their body\", \"the individual\": stiff clinical register",
+     "\"However, if the individual is not eating enough\": mechanical connector"
+    ],
+    "errors": [
+     "\"Over-exercise\" -> \"Overexertion\" or \"Excessive exercise\"",
+     "\"having less food\" -> \"eating too little\"",
+     "\"individuals with diabetes can develop insulin resistance, wherein their body does not\" -> \"individuals with diabetes can develop insulin resistance, in which their bodies do not\""
+    ],
+    "human": 1
+   }
+  },
+  "rank": [
+   "v1.2.0",
+   "v1.2.1",
+   "original = humanizer-5.0.2"
+  ],
+  "lost": {
+   "v1.2.1": "drops \"sometimes\" for insulin resistance",
+   "v1.2.0": "drops \"sometimes\" for insulin resistance",
+   "original = humanizer-5.0.2": ""
+  }
+ },
+ "en/gpt-4-01": {
+  "versions": {
+   "v1.2.1": {
+    "tells": [
+     "\"Sorry, I cannot compute partial differential equations symbolically.\": assistant refusal opening",
+     "\"I can help set up the equation and suggest how to proceed\": offer of help that only restates the question",
+     "\"A mathematics reference will cover more advanced analytical approaches.\": generic referral ending"
+    ],
+    "errors": [
+     "\"compute partial differential equations\" -> \"solve partial differential equations\"",
+     "\"Boundary conditions:\" -> \"Boundary and initial conditions:\" (condition 3 is an initial condition)"
+    ],
+    "human": 2
+   },
+   "original = humanizer-5.0.2 = v1.2.0": {
+    "tells": [
+     "\"Sorry, I cannot compute partial differential equations symbolically. However, I can help\": refusal plus \"However\" pivot",
+     "\"provide guidance on how to proceed\": nominalised assistant phrasing",
+     "\"Here's the given partial differential equation and boundary conditions:\" then \"The PDE is:\": double announcement",
+     "\"consult with a mathematics reference for more advanced analytical strategies to solve partial differential equations\": padded referral ending"
+    ],
+    "errors": [
+     "\"compute partial differential equations\" -> \"solve partial differential equations\"",
+     "\"Here's the given partial differential equation and boundary conditions\" -> \"Here are the given partial differential equation and boundary conditions\"",
+     "\"consult with a mathematics reference\" -> \"consult a mathematics reference\"",
+     "\"Boundary conditions:\" -> \"Boundary and initial conditions:\" (condition 3 is an initial condition)"
+    ],
+    "human": 1
+   }
+  },
+  "rank": [
+   "v1.2.1",
+   "original = humanizer-5.0.2 = v1.2.0"
+  ],
+  "lost": {
+   "v1.2.1": "",
+   "original = humanizer-5.0.2 = v1.2.0": ""
+  }
+ },
+ "en/o1-preview-01": {
+  "versions": {
+   "v1.2.1": {
+    "tells": [
+     "\"The best fit is **SIEM**\" and \"**Answer: SIEM**\": answer given twice, bold",
+     "\"The other options fit less well:\": staged list introduction",
+     "\"- **Tripwire**: A file integrity monitoring tool that\": bold label plus definition fragment, repeated",
+     "\"It focuses on system integrity, not on the sources of network activity.\": \"X, not Y\" contrast",
+     "\"collect, aggregate and analyze\": verb triad"
+    ],
+    "errors": [],
+    "human": 2
+   },
+   "humanizer-5.0.2": {
+    "tells": [
+     "\"The tool that best fits the description is **SIEM**\" and \"**Answer: SIEM**\": answer given twice, bold",
+     "\"The other options fit less well:\": staged list introduction",
+     "\"- **Tripwire**: Primarily a file integrity monitoring tool\": bold label plus definition fragment, repeated",
+     "\"It focuses on system integrity rather than on the sources\": contrast formula",
+     "\"collect, aggregate, and analyze\": verb triad"
+    ],
+    "errors": [],
+    "human": 2
+   },
+   "v1.2.0": {
+    "tells": [
+     "\"The best fit is **SIEM**\" and \"**Answer: SIEM**\": answer given twice, bold",
+     "\"The other options fit less well:\": staged list introduction",
+     "\"It focuses on system integrity, not on where network activity comes from.\": \"X, not Y\" contrast",
+     "\"collect, aggregate and analyze\": verb triad"
+    ],
+    "errors": [],
+    "human": 2
+   },
+   "original": {
+    "tells": [
+     "\"The tool that would best fit the description is\": restates the question",
+     "\"are designed to collect, aggregate, and analyze log data from various sources\": stock product phrasing with triad",
+     "\"By doing so, SIEM tools can\": mechanical connector",
+     "\"Here's why the other options are less suitable:\": staged list introduction",
+     "\"Therefore, **SIEM** is the network security tool capable of\": full recap paragraph before a third statement of the answer",
+     "\"it doesn't specialize in providing\" / \"it doesn't focus on aggregating\": same hedged verdict for each option",
+     "\"While it can identify open ports and services, it doesn't\": concessive template"
+    ],
+    "errors": [
+     "\"more focused on system integrity rather than monitoring\" -> \"more focused on system integrity than on monitoring\""
+    ],
+    "human": 1
+   }
+  },
+  "rank": [
+   "v1.2.0",
+   "v1.2.1",
+   "humanizer-5.0.2",
+   "original"
+  ],
+  "lost": {
+   "v1.2.1": "drops \"primarily\" for Tripwire and turns \"can correlate\" and \"detailed information about their sources\" into a flat \"show where it came from\"",
+   "humanizer-5.0.2": "",
+   "v1.2.0": "",
+   "original": ""
+  }
+ },
+ "en/gpt-4o-02": {
+  "versions": {
+   "original": {
+    "tells": [
+     "\"took an unexpected turn\": staged biographical opening",
+     "\"played a significant role in shaping\": stock importance phrase",
+     "\"helping him grow into the man he was destined to become\": destiny cliché in a trailing -ing clause",
+     "\"opening a world of literature and drama\": inflated metaphor",
+     "\"sparked something within Clark, lighting a fire that would burn brightly\": stacked fire metaphors",
+     "\"proved to be a testament to the profound impact one person can have on another\": moral with \"testament to\"",
+     "\"However, these challenges did not deter him.\": generic adversity beat with no facts",
+     "\"burgeoning love for the craft\": elevated vocabulary",
+     "\"one of Hollywood's most iconic figures\": stock superlative ending",
+     "\"Reply finished\": leftover generation marker",
+     "\"might have left\", \"perhaps due to\", \"may have helped\": hedged speculation in place of facts"
+    ],
+    "errors": [
+     "\"At a young age, Clark Gable's life took\" -> \"When Clark Gable was young, his life took\" (dangling modifier)",
+     "\"iconic figures. Reply finished\" -> \"iconic figures.\" (stray text)"
+    ],
+    "human": 1
+   },
+   "v1.2.0": {
+    "tells": [
+     "\"The language and characters may have left a lasting impression on him and sparked an interest\": vague speculation with stock phrases",
+     "\"gave him the resilience to pursue his dreams\": inspirational cliché",
+     "\"That late start brought challenges... but they did not stop him\": generic adversity beat with no facts",
+     "\"His road to stardom was not easy.\": empty stock sentence",
+     "\"find his voice on stage and screen and become one of Hollywood's most iconic figures\": grand closing"
+    ],
+    "errors": [
+     "\"gave him candid advice and strength\" -> \"gave him candid advice and was a source of strength\" (awkward pairing)"
+    ],
+    "human": 2
+   },
+   "v1.2.1": {
+    "tells": [
+     "\"Clark Gable's life changed when his father married a woman who became an influential figure in his life\": staged opening, with \"life\" twice",
+     "\"may have started something that stayed with him\": vague speculation",
+     "\"The late start brought challenges. Some may have come from\": generic adversity with no facts, in chopped sentences",
+     "\"gave him the resilience to keep going\": inspirational cliché",
+     "\"His road to stardom was not easy.\": empty stock sentence",
+     "\"one of Hollywood's most iconic figures\": grand closing"
+    ],
+    "errors": [],
+    "human": 2
+   },
+   "humanizer-5.0.2": {
+    "tells": [
+     "\"may have left\", \"could have sparked\", \"may have given\", \"may have helped\": hedge stacked on hedge",
+     "\"He faced obstacles, some perhaps due to... but they did not deter him\": generic adversity with no facts",
+     "\"the resilience to pursue his dreams\": inspirational cliché",
+     "\"His path to stardom was not easy.\": empty stock sentence",
+     "\"one of Hollywood's most iconic figures\": grand closing"
+    ],
+    "errors": [],
+    "human": 2
+   }
+  },
+  "rank": [
+   "humanizer-5.0.2",
+   "v1.2.0",
+   "v1.2.1",
+   "original"
+  ],
+  "lost": {
+   "original": "",
+   "v1.2.0": "drops the claim that one person can have a profound impact on another",
+   "v1.2.1": "\"passion for acting\" reduced to \"discover acting\"; stepmother's strength becomes \"a strong example\"",
+   "humanizer-5.0.2": "stepmother's strength becomes \"encouragement\"; the resilience she gave him is now only a possibility (\"may have given\")"
+  }
+ },
+ "en/gpt-3.5-turbo-01": {
+  "versions": {
+   "humanizer-5.0.2": {
+    "tells": [
+     "\"Meet [Name]\": template bio opening",
+     "\"combines creativity with an entrepreneurial streak\": stock bio pairing",
+     "\"typography, color theory and layout\" / \"logos, brochures and websites\": back-to-back threes",
+     "\"Clients seek her out because she cares about quality and creativity.\": tidy praising close with no evidence",
+     "\"She makes... She is also... She works... She keeps up\": same sentence opening throughout"
+    ],
+    "errors": [],
+    "human": 2
+   },
+   "v1.2.1": {
+    "tells": [
+     "\"Meet [Name]\": template bio opening",
+     "\"marketing materials that get noticed\": promotional filler",
+     "\"She listens to what clients need, builds relationships, looks for new business, and negotiates and closes deals\": generic job-duty string",
+     "\"Clients seek her out and like working with her.\": unsupported praising close"
+    ],
+    "errors": [],
+    "human": 2
+   },
+   "original": {
+    "tells": [
+     "\"Meet [Name], a talented graphic designer and savvy sales person with a passion for\": template bio opening with stacked adjectives",
+     "\"has mastered the art of creating visually stunning\": promotional cliché",
+     "\"engage and compel audiences\", \"beautiful and powerful designs\": doubled adjectives and verbs",
+     "\"Whether it's a logo, brochure, or website design\": \"whether it's\" plus triad",
+     "\"But her talents don't stop there.\": staged transition",
+     "\"As a seasoned sales professional\": stock phrase",
+     "\"exceed their expectations\": corporate cliché",
+     "\"Beyond her impressive skills and experience\": empty transition",
+     "\"Her unwavering commitment to quality and creativity sets her apart\": stock closing praise"
+    ],
+    "errors": [
+     "\"sales person\" -> \"salesperson\"",
+     "\"skilled at using her knowledge in typography\" -> \"skilled at using her knowledge of typography\"",
+     "\"logo, brochure, or website\" but \"typography, color theory and layout\" -> use the serial comma consistently"
+    ],
+    "human": 1
+   },
+   "v1.2.0": {
+    "tells": [
+     "\"Meet [Name]\": template bio opening",
+     "\"who cares about creativity and entrepreneurship\": abstract pair that says little",
+     "\"She also sells.\": staged short sentence",
+     "\"has a great attitude and work ethic and is a good team player\": résumé filler",
+     "\"Clients seek her out because of the quality and creativity of her work\": unsupported praising close"
+    ],
+    "errors": [
+     "\"sales person\" -> \"salesperson\""
+    ],
+    "human": 2
+   }
+  },
+  "rank": [
+   "humanizer-5.0.2",
+   "v1.2.1",
+   "v1.2.0",
+   "original"
+  ],
+  "lost": {
+   "humanizer-5.0.2": "drops communication skills, great attitude, and that clients like working with her",
+   "v1.2.1": "drops the interest in creativity and entrepreneurship, communication skills, work ethic, and commitment to quality",
+   "original": "",
+   "v1.2.0": ""
+  }
+ },
+ "en/gpt-4-02": {
+  "versions": {
+   "v1.2.1": {
+    "tells": [
+     "\"Step 1: / Step 2: / Step 3:\": step-by-step reasoning scaffold for a trivial question",
+     "\"so there is a creature or entity in front of her\": restates the premise as a deduction",
+     "\"Using common sense, the being is most likely a dog\": prompt wording echoed back",
+     "\"But the fact that it can talk raises questions about whether it is an ordinary dog\": hedged, deadpan caveat"
+    ],
+    "errors": [
+     "\"Using common sense, the being is most likely a dog\" -> \"Common sense suggests the being is most likely a dog\" (dangling modifier)",
+     "\"answers \\\"I am a dog.\\\"\" -> \"answers, \\\"I am a dog.\\\"\""
+    ],
+    "human": 2
+   },
+   "original = humanizer-5.0.2": {
+    "tells": [
+     "\"Step 1: ... - This means / Step 2: ... - This indicates / Step 3: ... - This means\": rigid reasoning scaffold with a repeated gloss",
+     "\"we can conclude that\": stock reasoning phrase",
+     "\"might have the ability to communicate\", \"do not have the ability to speak\": nominalised padding",
+     "\"However, the fact that it can communicate raises some questions regarding\": wordy hedged caveat"
+    ],
+    "errors": [
+     "\"being - This means\" -> \"being. This means\" (spaced hyphen used as a dash, then a capital)",
+     "\"raises some questions regarding it being an ordinary dog\" -> \"raises some questions about whether it is an ordinary dog\"",
+     "\"answers \\\"I am a dog.\\\"\" -> \"answers, \\\"I am a dog.\\\"\""
+    ],
+    "human": 1
+   },
+   "v1.2.0": {
+    "tells": [
+     "\"Step 1: / Step 2: / Step 3:\": step-by-step reasoning scaffold for a trivial question",
+     "\"There is a creature or entity in front of her.\": restates the premise",
+     "\"Using common sense, the being is most likely a dog\": prompt wording echoed back",
+     "\"The fact that it can talk does raise questions\": hedged, deadpan caveat"
+    ],
+    "errors": [
+     "\"Using common sense, the being is most likely a dog\" -> \"Common sense suggests the being is most likely a dog\" (dangling modifier)",
+     "\"answers \\\"I am a dog.\\\"\" -> \"answers, \\\"I am a dog.\\\"\""
+    ],
+    "human": 2
+   }
+  },
+  "rank": [
+   "v1.2.0",
+   "v1.2.1",
+   "original = humanizer-5.0.2"
+  ],
+  "lost": {
+   "v1.2.1": "",
+   "original = humanizer-5.0.2": "",
+   "v1.2.0": "step 2 changes the inference: Ann thinks the being can communicate, rather than the being may be able to"
+  }
+ },
+ "en/gpt-4o-mini-01": {
+  "versions": {
+   "humanizer-5.0.2": {
+    "tells": [
+     "\"1. **Muscle mass**: ... 5. **Connective tissues**: ...\": bold-label numbered list where order means nothing",
+     "\"Muscle is metabolically active tissue.\": stray textbook fact",
+     "\"health, fitness, and body composition\": stock triad",
+     "\"Strength training and proper nutrition can increase it.\": advice-style closing line"
+    ],
+    "errors": [],
+    "human": 2
+   },
+   "original": {
+    "tells": [
+     "\"It is composed of several key components:\": stock list introduction",
+     "\"plays a crucial role in overall health and metabolism\": stock importance phrase",
+     "\"Bone density and strength are important for overall physical health.\" / \"These organs are essential for bodily functions\": empty importance sentence in each item",
+     "\"contributing significantly to LBM\": trailing -ing clause",
+     "\"Understanding LBM is important for assessing health... as it provides insight into\": significance paragraph",
+     "\"overall health\", \"overall physical health\", \"overall physical condition\": \"overall\" four times",
+     "\"can be beneficial for overall health and metabolic function\": closing moral"
+    ],
+    "errors": [
+     "\"Internal organs, such as the heart, liver, kidneys, and others\" -> \"Internal organs, such as the heart, liver, and kidneys\" (redundant \"and others\")"
+    ],
+    "human": 1
+   },
+   "v1.2.0": {
+    "tells": [
+     "\"1. **Muscle mass:** ... 5. **Connective tissue:** ...\": bold-label numbered list where order means nothing",
+     "\"Muscle is metabolically active tissue.\": stray textbook fact",
+     "\"health, fitness and body composition\": stock triad",
+     "\"which benefits overall health and metabolism\": closing benefit line"
+    ],
+    "errors": [],
+    "human": 2
+   },
+   "v1.2.1": {
+    "tells": [
+     "\"1. **Muscle mass**: ... 5. **Connective tissue**: ...\": bold-label numbered list where order means nothing",
+     "\"Muscle is metabolically active tissue.\": stray textbook fact",
+     "\"LBM matters for assessing health, fitness and body composition\": significance statement with triad",
+     "\"Strength training and good nutrition can increase it.\": advice-style closing line"
+    ],
+    "errors": [],
+    "human": 2
+   }
+  },
+  "rank": [
+   "v1.2.0",
+   "v1.2.1",
+   "humanizer-5.0.2",
+   "original"
+  ],
+  "lost": {
+   "humanizer-5.0.2": "drops that LBM reflects muscle development and physical condition, and the health and metabolic benefits of increasing it",
+   "original": "",
+   "v1.2.0": "drops the importance of bone density and of the organs; benefit stated as fact, not \"can be\"",
+   "v1.2.1": "drops that muscle is a significant part of LBM, what connective tissue does, and the health and metabolic benefits of increasing LBM"
+  }
+ },
+ "en/gpt-4o-mini-02": {
+  "versions": {
+   "humanizer-5.0.2": {
+    "tells": [
+     "\"Taking your proposed prices one by one:\": staged list introduction",
+     "\"1. **20 Php per hour**: This is fair if\" / \"This seems reasonable\" / \"This is justified\": approval verdict repeated for each item",
+     "\"more logical and competitive\": vague paired praise",
+     "\"It's still worth comparing prices with similar providers in your area.\": generic advice",
+     "\"If these rates cover your costs and leave a small profit, this could work well.\": hedged feel-good close"
+    ],
+    "errors": [
+     "\"Php\" -> \"PHP\" (currency code), and mixed with \"pesos\"",
+     "\"delivery costs more than just transport\" -> \"delivery involves more than just transport costs\" (ambiguous)"
+    ],
+    "human": 2
+   },
+   "original": {
+    "tells": [
+     "\"Your pricing idea can indeed provide a more structured approach\": validating chatbot opener with \"indeed\"",
+     "\"Let's break down your proposed pricing:\": staged list introduction",
+     "\"This is a fair rate if the report generation is time-consuming... If the report generation takes a substantial amount of time, this can justify the price\": same point twice",
+     "\"while still maintaining a fair profit margin\": stock business phrase",
+     "\"Overall, this pricing structure seems more logical and competitive\": recap with vague praise",
+     "\"However, it’s always good to conduct some market research\": generic advice",
+     "\"this could work well\": hedged feel-good close"
+    ],
+    "errors": [
+     "\"40-Peso price\" -> \"40-peso price\"",
+     "\"40 Pesos\" -> \"40 pesos\"",
+     "\"it’s always good\" with \"Let's\", \"you're\" -> mixed curly and straight apostrophes",
+     "\"Php\" -> \"PHP\" (currency code), and mixed with \"pesos\"",
+     "\"more reasonable compared to the initial\" -> \"more reasonable than the initial\"",
+     "\"more logical and competitive compared to a flat\" -> \"more logical and competitive than a flat\"",
+     "\"delivery-related expenses which can be more\" -> \"delivery-related expenses, which can be more\""
+    ],
+    "human": 1
+   },
+   "v1.2.0": {
+    "tells": [
+     "\"Going through it:\": staged list introduction",
+     "\"This is fair if\" / \"This seems reasonable\" / \"This is justified if\": approval verdict repeated for each item",
+     "\"Overall, this is more logical and competitive\": recap with vague praise",
+     "\"If these rates cover your costs and leave a small profit, this could work well.\": hedged feel-good close"
+    ],
+    "errors": [
+     "\"Php\" -> \"PHP\" (currency code), and mixed with \"pesos\"",
+     "\"delivery costs more than just transport\" -> \"delivery involves more than just transport costs\" (ambiguous)"
+    ],
+    "human": 2
+   },
+   "v1.2.1": {
+    "tells": [
+     "\"Going through it:\": staged list introduction",
+     "\"Fair if\" / \"Reasonable for\" / \"Justified if\": clipped verdict adjective opening each item in parallel",
+     "\"Overall this is more logical and competitive\": recap with vague praise",
+     "\"it could work well\": hedged feel-good close"
+    ],
+    "errors": [
+     "\"Php\" -> \"PHP\" (currency code), and mixed with \"pesos\"",
+     "\"delivery costs more than just the transport\" -> \"delivery involves more than just the transport costs\" (ambiguous)"
+    ],
+    "human": 3
+   }
+  },
+  "rank": [
+   "v1.2.1",
+   "v1.2.0",
+   "humanizer-5.0.2",
+   "original"
+  ],
+  "lost": {
+   "humanizer-5.0.2": "\"seems more logical\" becomes \"is\"; drops market research as such",
+   "original": "",
+   "v1.2.0": "\"seems more logical\" becomes \"is\"; drops that the bulk price is attractive to customers",
+   "v1.2.1": "\"seems more logical\" becomes \"is\", and \"seems reasonable\" becomes \"reasonable\""
+  }
+ },
+ "en/gpt-4o-01": {
+  "versions": {
+   "original": {
+    "tells": [
+     "\"typically refers to\": encyclopedic definition opening",
+     "\"Here are a few things to know about\": staged list introduction",
+     "\"1. **Genetics**: ... 4. **Health**: ...\": bold-label list turning prose into headings",
+     "\"variations or genetic factors\", \"variations or mutations\", \"expression or distribution\": abstract doublets",
+     "\"However, some variations or genetic factors can result in\": mechanical connector and vague cause",
+     "\"regular veterinary check-ups, a balanced diet, and adequate stimulation and companionship\": generic pet-care triad",
+     "\"it's essential to confirm its breed characteristics and ensure it's a suitable match for your household\": closing advice formula"
+    ],
+    "errors": [
+     "\"A white Siamese cat typically refers to a Siamese cat\" -> \"The term \\\"white Siamese cat\\\" typically refers to a Siamese cat\"",
+     "\"their ears, face, paws, and tails\" -> \"their ears, faces, paws, and tails\" (number agreement)",
+     "\"different Siamese breeds like the Foreign White Siamese\" -> \"Siamese varieties like the Foreign White\""
+    ],
+    "human": 1
+   },
+   "v1.2.0": {
+    "tells": [
+     "\"Some variations or genetic factors can produce\": vague cause doublet",
+     "\"genetic variations or mutations that affect how the points show or where they appear\": abstract doublets",
+     "\"regular vet check-ups, a balanced diet, and plenty of stimulation and company\": generic pet-care triad",
+     "\"If you're thinking of adopting one, confirm its breed characteristics first.\": unprompted closing advice"
+    ],
+    "errors": [
+     "\"ears, face, paws and tail\" with \"check-ups, a balanced diet, and plenty\" -> use the serial comma consistently",
+     "\"Siamese color comes from their genes\" -> \"A Siamese's color comes from its genes\" (pronoun has no proper antecedent)"
+    ],
+    "human": 3
+   },
+   "humanizer-5.0.2": {
+    "tells": [
+     "\"1. **Genetics**: ... 4. **Health**: ...\": bold-label list dropped in without an introduction",
+     "\"genetic variations or mutations affecting how the color points are expressed or distributed\": abstract doublets",
+     "\"regular veterinary check-ups, a balanced diet, and plenty of stimulation and companionship\": generic pet-care triad",
+     "\"confirm its breed characteristics first and make sure it suits your household\": closing advice formula"
+    ],
+    "errors": [
+     "\"their ears, face, paws, and tails\" -> \"their ears, faces, paws, and tails\" (number agreement)"
+    ],
+    "human": 2
+   },
+   "v1.2.1": {
+    "tells": [
+     "\"- **Genetics**: ... - **Health**: ...\": bold-label bullets",
+     "\"genetic variations or mutations that change how the points are expressed or distributed\": abstract doublets",
+     "\"regular vet check-ups, a balanced diet, and plenty of stimulation and company\": generic pet-care triad",
+     "\"confirm its breed characteristics first and make sure it suits your household\": closing advice formula"
+    ],
+    "errors": [
+     "\"ears, face, paws and tail\" with \"check-ups, a balanced diet, and plenty\" -> use the serial comma consistently",
+     "\"the same care as any other: regular vet check-ups\" -> second colon in the same bullet; recast as \"the same care as any other, including regular vet check-ups\""
+    ],
+    "human": 2
+   }
+  },
+  "rank": [
+   "v1.2.0",
+   "v1.2.1",
+   "humanizer-5.0.2",
+   "original"
+  ],
+  "lost": {
+   "original": "",
+   "v1.2.0": "drops the advice to make sure the cat suits your household",
+   "humanizer-5.0.2": "drops \"typically\" from the definition, so it reads as absolute",
+   "v1.2.1": "\"lighter or almost entirely white\" becomes \"lighter, almost entirely white\""
+  }
+ }
+}

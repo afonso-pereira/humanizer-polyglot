@@ -25,11 +25,14 @@ Percentages show AI replies, then human web pages from before 2021. The AI sampl
 
 **Newer models:**
 
-- **§1** La parte più difficile non è stata la tecnologia. Sono stati i clienti.; un posto dove si sta, non solo un posto che si attraversa.
-- **§4** Il nostro lavoro è semplice:; Ho imparato due cose; Prendiamo un esempio concreto; Però c'è un punto che mi preoccupa.
-- **§28** Questo dato dice molto; Questo ci permette di; Il dato è incoraggiante, ma va letto con cautela.
-- **§29** Se preferisce non aspettare... Se invece vuole; Durante... Parallelamente... Al termine; o semplicemente, before the last item.
-- **§30** Non è una giustificazione, ma; Non l'abbiamo fatto, e questo è un nostro errore; È pensato per; Ti diciamo con sincerità; la ringrazio per aver condiviso.
+These are shapes, not a phrase list. The same move in other words counts, and the same words doing honest work don't.
+
+- **§1** La parte più difficile non è stata X. È stata Y.; Non è un motivo per rinunciare. È un motivo per farlo bene.
+- **§4** Ho imparato due cose; La risposta breve (o sincera) è; un esempio concreto:
+- **§28** *questo dice molto*, *questo ci permette di* right after a fact
+- **§29** Se preferisce A... Se invece preferisce B...; Alcuni... Altri...; *o semplicemente* before the last item
+- **§30** Lo spiega, ma non lo giustifica.; Non tutto è andato bene.; La ringrazio per aver condiviso
+- **Endings and copy:** an invitation to drop by, even just for a chat
 
 ## 3. English in disguise (§27)
 
@@ -47,8 +50,6 @@ Percentages show AI replies, then human web pages from before 2021. The AI sampl
 | applicare per un lavoro | candidarsi a |
 | Spero che questa email ti trovi bene | cut it |
 | Che tu sia X o Y | start with the thing itself |
-| hai preso cura di | ti sei preso cura di |
-| i miei più sinceri saluti | cordiali saluti |
 
 Italian drops subject pronouns. *Lei aprì la porta. Lei guardò* becomes *Aprì la porta e guardò*. Possessives take the article (*il tuo account*, never *tuo account*), except singular family members (*mia madre*), and vanish where ownership is obvious: *mi lavo le mani*.
 

@@ -7,7 +7,7 @@ description: |
   mixed language varieties and spelling norms, such as Brazilian forms in pt-PT.
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Humanizer Polyglot
@@ -86,7 +86,7 @@ One sighting of §1 to §5 or §22 justifies an edit. Patterns marked *weak alon
 
 ### Staging instead of stating
 
-- **§1 Not X but Y.** The negative half denies something nobody claimed. It often hides across two sentences ("I didn't ask her to buy a chair. I asked her to raise the screen.") or in a tail ("a guide, not a rule"). State the positive half. Keep a real correction, or a contrast where both halves inform.
+- **§1 Not X but Y.** The negative half denies something nobody claimed. It often hides across two sentences ("The delay wasn't the weather. It was the paperwork.") or in a tail ("a guide, not a rule"). State the positive half. Keep a real correction, or a contrast where both halves inform.
 - **§2 One-line closers and dramatic fragments.** A last line repeats the paragraph or hands over a moral. Cut it, and don't write another. Keep a consequence the reader couldn't infer.
 - **§3 Sayings that sound deep.** An ordinary point is dressed as wisdom. Say what happened.
 - **§4 Staged run-up.** The text announces the point or performs candor: "The honest answer is", "What I learned:", "My advice is simple:", "One concrete example:". Start with the point. Keep real warnings.
@@ -133,6 +133,6 @@ One sighting of §1 to §5 or §22 justifies an edit. Patterns marked *weak alon
 
 Current models avoid the famous AI words. These three give them away.
 
-- **§28 Explaining the fact.** A plain fact is followed by what it means, why it's good, or the same number worked out again: "Dishwasher safe, so cleaning is easy." "From 9% to 6%, a drop of three points." "This is a clear improvement." Keep the fact. Keep the explanation only when the reader couldn't supply it.
+- **§28 Explaining the fact.** A plain fact is followed by what it means, why it's good, or the same number worked out again: "The case is waterproof, so rain is no problem." "Sales rose from 40 to 60, an increase of 20." "This is a clear improvement." Keep the fact. Keep the explanation only when the reader couldn't supply it.
 - **§29 The template.** Even paragraphs that each open with a signpost and close with a lesson. Mirrored options ("If you want to wait... If you prefer to cancel..."). Matched pairs ("Some... Others..."). An objection raised on schedule and solved at once. A bold label on every short section. Let the content set the shape.
 - **§30 Performed warmth and virtue.** Values stated instead of shown ("we believe", "every customer matters"). Sympathy by script ("I know how frustrating this is"). A scheduled confession ("not everything went well"). A flaw sold as charm. "That explains it, but doesn't excuse it." Keep one plain sentence.

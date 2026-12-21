@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1
+
+- The "Newer models" lists quoted phrases from the test texts, many of them seen in a single text. They now describe the move, with general examples.
+- Tested once on 36 new AI texts, 24 of them by OpenAI models, and changed nothing afterwards. The gain over Humanizer 5.0.2 held in English and Brazilian Portuguese. In European Portuguese the skill left almost every text alone, so that test shows nothing.
+- Added rules against overfitting to `AGENTS.md`.
+
 ## 1.2.0
 
 - Added `scripts/check_edit.py`. It compares the draft with the edit and lists changed numbers, words of quantity, frequency or certainty, and lost thanks or apologies. For pt-PT it also runs the spelling checker, so there is one command to run.

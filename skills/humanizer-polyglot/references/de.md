@@ -27,11 +27,14 @@ Percentages show AI replies, then human web pages from before 2021. Points marke
 
 **Newer models:**
 
-- **§1** Das ist kein Grund, darauf zu verzichten. Es ist ein Grund, es richtig zu machen.; keine fertige Lösung, sondern eine Grundlage.
-- **§4** Mein Rat:; Was ich daraus mitnehme:; Das klingt paradox, doch; Der Vorteil liegt darin, dass.
-- **§28** , also ist die Pflege unkompliziert; damit Sie genau wissen; Das entspricht einem Rückgang von; genug für einen großen Kaffee.
-- **§29** Wer X, der... Wer Y, der...; Trotzdem... Deshalb... Außerdem; Genau darin liegt.
-- **§30** Das erklärt die Wartezeit, rechtfertigt sie aber nicht; Das entspricht nicht unserem Anspruch; kein Mangel, sondern Teil des Charakters; Ich weiß, dass das nicht selbstverständlich ist.
+These are shapes, not a phrase list. The same move in other words counts, and the same words doing honest work don't.
+
+- **§1** Das Schwierigste war nicht X. Es war Y.; Das ist kein Grund, es zu lassen. Es ist ein Grund, es richtig zu machen.
+- **§4** Was ich daraus mitnehme:; Mein Rat:; Die kurze (oder ehrliche) Antwort:
+- **§28** *damit Sie genau wissen*, *also*, *das entspricht einem Rückgang von* right after a fact
+- **§29** Wer A will, ... Wer B will, ...; Einige... Andere...; Genau darin liegt
+- **§30** Das erklärt es, entschuldigt es aber nicht.; Nicht alles lief gut.; Das entspricht nicht unserem Anspruch
+- **Endings and copy:** a maxim about people as the last sentence
 
 ## 3. English in disguise (§27)
 
@@ -45,8 +48,6 @@ Percentages show AI replies, then human web pages from before 2021. Points marke
 | realisieren = realize | merken, erkennen |
 | auf das nächste Level heben | name the improvement |
 | Lassen Sie uns eintauchen | cut it |
-| an Mittwochen | mittwochs |
-| eine Oberfläche ist fühlbar | rau, glatt |
 | nicht wirklich = not really, everywhere | kaum, eigentlich nicht |
 | für zwei Jahre arbeiten (duration) | zwei Jahre (lang) arbeiten |
 
