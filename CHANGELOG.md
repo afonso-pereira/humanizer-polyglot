@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.1.0
+
+Tested on 240 new AI texts and 28 human ones, by agents that didn't know what was being tested. Version 1.0.0 left human texts alone but was too timid with AI ones.
+
+- Editing now has three levels: leave it, touch it, or rebuild it from its facts. "Leave it" needs evidence of a person.
+- Added §28 Explaining the fact, §29 The template, and §30 Performed warmth and virtue. Blind critics reported all three in every language.
+- Added a "Newer models" list to each guide, in native wording.
+- Protected thanks, promises, offers, certainty, blank lines, and references after a cut.
+- The Portuguese checker is now a required step.
+- Raised the word limit for `SKILL.md` from 1,800 to 1,900.
+- Added the test texts, edits and verdicts in `research/agent-tests/`.
+
 ## 1.0.0
 
 First release of Humanizer Polyglot, forked from Humanizer 5.0.2.

@@ -1,6 +1,6 @@
 # Português de Portugal
 
-Percentages show the share of texts with the form. "PT" is pages on `.pt` sites from before 2021, "BR" is `.br` sites, and "AI" is Portuguese chatbot replies. See `research/measurements.md`.
+Percentages show the share of texts with the form. "PT" is pages on `.pt` sites from before 2021, "BR" is `.br` sites, and "AI" is Portuguese chatbot replies. The method is in the repo's `research/` folder; you don't need it to edit. The word figures come mostly from 2023 to 2025 models. Newer ones avoid many of those words, so weigh the "Newer models" section more.
 
 ## 1. Spelling norm: decide first
 
@@ -8,7 +8,7 @@ Percentages show the share of texts with the form. "PT" is pages on `.pt` sites 
 - **If the text mixes norms, or you are writing something new, ask or follow the user's saved preference.** With neither, use **pre-AO90**, this fork's default, and say so in one line.
 - To change the default, edit the line above.
 
-Run `python3 scripts/check_portuguese.py --norm pre FILE` (or `--norm ao`) on the result. It also flags Brazilian forms. If you can't run scripts, check by eye.
+**You must run the checker on every result** when you can run scripts: `python3 scripts/check_portuguese.py --norm pre FILE`, or `--norm ao`. It also flags Brazilian forms. For several files, loop over them. If you can't run scripts, check by eye. The usual slip is a lowercase month or season in a pre-AO90 text (*14 de novembro* beside *actualização*).
 
 Pre-AO90 in brief: *acção, direcção, projecto, objectivo, actual, óptimo, adoptar, excepção, percepção, facto*; *vêem, lêem*; *pára* (verb); *jóia, heróico*; *hão-de, há-de*; *fim-de-semana, auto-estrada, anti-social*; *Janeiro, Primavera*.
 
@@ -47,16 +47,25 @@ The clearest sign that a pt-PT text came from a model. In our sample only 3 of 9
 - **Noun piles:** *a optimização da gestão do tempo permitiu a melhoria da produtividade*. Put the verbs back: *a equipa organizou melhor o tempo e passou a fazer mais*.
 - **Office Portuguese** in a friendly text: venho por este meio, no sentido de, proceder a, o mesmo as a pronoun. Old human habit, not AI. Fix it only when the register is wrong.
 
+**Newer models:**
+
+- **§1** A parte mais difícil não foi a tecnologia. Foram os clientes.; Não é razão para desistir. É razão para fazer bem.
+- **§4** O que aprendi:; o meu conselho é simples:; A resposta curta é: depende.; Os benefícios são fáceis de ver.
+- **§28** por isso é fácil de limpar; o que a torna; É uma melhoria clara; Parece um detalhe, mas explica quase tudo.
+- **§29** Se quiser manter... Se preferir cancelar...; Alguns... Outros...; Faz sentido. / Vale a pena. as a one-line verdict.
+- **§30** fazem parte do seu encanto; Nem tudo correu bem.; Falhámos nisso.; Obrigado por ter partilhado a sua experiência; Acreditamos que; por isso cada cliente conta.
+- **Product copy:** Côdea escura, miolo denso, sabor com carácter; Ideal para o pequeno-almoço, para o chá ou para; manhãs lentas.
+
 ## 4. English in disguise (§27)
 
-fazer sentido is fine; *faz a diferença* is fine. Replace: endereçar um problema (tratar, resolver); assumir que for *supor que*; eventualmente meaning "in the end" (por fim); suportar for *apoiar* or *ser compatível com*; aplicar a uma vaga (candidatar-se a); no final do dia as "in the end"; realizar for *perceber*; em ordem a; tomar vantagem de (aproveitar); ter um impacto em, repeated (afectar, or say how).
+fazer sentido is fine; *faz a diferença* is fine. Replace: endereçar um problema (tratar, resolver); assumir que for *supor que*; eventualmente meaning "in the end" (por fim); suportar for *apoiar* or *ser compatível com*; aplicar a uma vaga (candidatar-se a); no final do dia as "in the end"; realizar for *perceber*; em ordem a; tomar vantagem de (aproveitar); ter um impacto em, repeated (afectar, or say how); começar pequeno (começar por pouco); a resposta curta é; os resultados de que mais me orgulho; queimar algo (queimar combustível). Bread has a *côdea*, and ceramics are *vidradas*.
 
 ## 5. Punctuation and format
 
 - **Dashes (§8).** The travessão opens dialogue and marks asides. A spaced en dash is on 22% of PT pages and 2% of AI replies, so it is not a tell. Keep the writer's. Don't replace dashes with colons.
 - **Quotes (§21).** « » and “ ” are both correct. Keep the writer's.
 - **Titles.** Capital on the first word and names only.
-- **Numbers.** 3,5; 1500 or 12 000; 10 €; 25 %, or 25% if the writer does; 15h30; 3 de Março de 2026 (AO90: março).
+- **Numbers.** 3,5; 1500 without a space, but 12 000; 10 €; 25 %, or 25% if the writer does; 15h30; 3 de Março de 2026 (AO90: março).
 - **Email.** *Olá, Ana,* or *Cara Ana,*. Close with *Cumprimentos* or *Com os melhores cumprimentos*. "Espero que este email o encontre bem" is a calque: cut it.
 
 ## 6. Leave alone

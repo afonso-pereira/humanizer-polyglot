@@ -1,6 +1,6 @@
 # Italiano
 
-Percentages show AI replies, then human web pages from before 2021. The AI sample is small (220 texts), so read the figures as direction only. Points marked (HL) come from the separate measurements in `SametDemirtas/humanizer-lists`. See `research/measurements.md`.
+Percentages show AI replies, then human web pages from before 2021. The AI sample is small (220 texts), so read the figures as direction only. Points marked (HL) come from the separate measurements in `SametDemirtas/humanizer-lists`. The method is in the repo's `research/` folder; you don't need it to edit. The word figures come mostly from 2023 to 2025 models. Newer ones avoid many of those words, so weigh the "Newer models" section more.
 
 ## 1. Register: decide first
 
@@ -23,6 +23,14 @@ Percentages show AI replies, then human web pages from before 2021. The AI sampl
 - **§22** Certo!; Ecco un esempio (24 / 0.7); È importante sottolineare che (5 / 0); In sintesi (4 / 0.2); Assicurati di (9 / 0.7); Se vuoi, posso.
 - **Burocratese.** *procedere all'effettuazione di, al fine di, provvedere a, in data odierna* become *fare, per, oggi*. An old human habit: fix it where the register is wrong.
 
+**Newer models:**
+
+- **§1** La parte più difficile non è stata la tecnologia. Sono stati i clienti.; un posto dove si sta, non solo un posto che si attraversa.
+- **§4** Il nostro lavoro è semplice:; Ho imparato due cose; Prendiamo un esempio concreto; Però c'è un punto che mi preoccupa.
+- **§28** Questo dato dice molto; Questo ci permette di; Il dato è incoraggiante, ma va letto con cautela.
+- **§29** Se preferisce non aspettare... Se invece vuole; Durante... Parallelamente... Al termine; o semplicemente, before the last item.
+- **§30** Non è una giustificazione, ma; Non l'abbiamo fatto, e questo è un nostro errore; È pensato per; Ti diciamo con sincerità; la ringrazio per aver condiviso.
+
 ## 3. English in disguise (§27)
 
 | Calque | Italian |
@@ -39,6 +47,8 @@ Percentages show AI replies, then human web pages from before 2021. The AI sampl
 | applicare per un lavoro | candidarsi a |
 | Spero che questa email ti trovi bene | cut it |
 | Che tu sia X o Y | start with the thing itself |
+| hai preso cura di | ti sei preso cura di |
+| i miei più sinceri saluti | cordiali saluti |
 
 Italian drops subject pronouns. *Lei aprì la porta. Lei guardò* becomes *Aprì la porta e guardò*. Possessives take the article (*il tuo account*, never *tuo account*), except singular family members (*mia madre*), and vanish where ownership is obvious: *mi lavo le mani*.
 

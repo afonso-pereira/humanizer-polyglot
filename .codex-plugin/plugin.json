@@ -1,6 +1,6 @@
 {
   "name": "humanizer-polyglot",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says, in English, Portuguese (Portugal or Brazil), Spanish, French, German or Italian.",
   "author": {
     "name": "Afonso dos Santos Pereira",

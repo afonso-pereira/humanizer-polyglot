@@ -1,6 +1,6 @@
 # Português do Brasil
 
-Percentages show AI, then human `.br` pages. The AI texts come from the 180-text corpus of `samuelevi87/humanizador-ptbr`, by six model families. See `research/measurements.md`.
+Percentages show AI, then human `.br` pages. The AI texts come from the 180-text corpus of `samuelevi87/humanizador-ptbr`, by six model families. The method is in the repo's `research/` folder; you don't need it to edit. The word figures come mostly from 2023 to 2025 models. Newer ones avoid many of those words, so weigh the "Newer models" section more.
 
 ## 1. Variety and register
 
@@ -22,9 +22,17 @@ Percentages show AI, then human `.br` pages. The AI texts come from the 180-text
 - **§16** no coração de; uma experiência única; um convite para; feito para quem ama.
 - **§22** Aqui está uma sugestão (13 / 0.1); Espero que ajude (5 / 0); Em resumo (5 / 0.1); Claro!; Se quiser, posso (4 / 0); placeholders such as *[Nome da Empresa]*, the strongest tell in that corpus.
 
+**Newer models:**
+
+- **§1** Isso não é motivo para desistir. É motivo para fazer direito.; ouvir quem executa, e não só quem coordena.
+- **§4** O que aprendi:; Um exemplo concreto:; A resposta honesta é; Muita gente imagina que... Na prática...
+- **§28** o que melhorou a satisfação; o resultado foi menos X, menos Y e mais Z; Vale investigar / vale pedir / vale cautela, again and again.
+- **§29** Se você espera... Se espera...; não resolve tudo, mas; X: sim, mas com cuidado.
+- **§30** Sei que não é o que você esperava; falhamos em oferecer; aquele cafezinho que pede; fazem parte do charme; Sabemos que a sua bicicleta é importante.
+
 ## 3. English in disguise (§27)
 
-endereçar um problema (resolver, tratar); assumir que (supor); eventualmente for "in the end" (no fim); performar, entregar valor, trazer para a mesa outside trades that use them; no final do dia for "in the end"; aplicar para uma vaga (se candidatar a), though *aplicar* is common in tech and in study abroad; suportar for *apoiar* or *aceitar*.
+endereçar um problema (resolver, tratar); assumir que (supor); eventualmente for "in the end" (no fim); performar, entregar valor, trazer para a mesa outside trades that use them; no final do dia for "in the end"; aplicar para uma vaga (se candidatar a), though *aplicar* is common in tech and in study abroad; suportar for *apoiar* or *aceitar*; se essa data não funcionar para você (se não der nessa data); comece pequeno (comece aos poucos); tirar atrito (facilitar); a resposta honesta é. European slips to fix: *contentor* (lixeira), *máquina de lavar louça* (lava-louças).
 
 *Vou estar enviando* is telemarketing Portuguese, a human habit. Fix it as style.
 

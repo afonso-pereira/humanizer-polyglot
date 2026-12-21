@@ -1,6 +1,6 @@
 # Deutsch
 
-Percentages show AI replies, then human web pages from before 2021. Points marked (HL) come from the separate measurements in `SametDemirtas/humanizer-lists`. See `research/measurements.md`.
+Percentages show AI replies, then human web pages from before 2021. Points marked (HL) come from the separate measurements in `SametDemirtas/humanizer-lists`. The method is in the repo's `research/` folder; you don't need it to edit. The word figures come mostly from 2023 to 2025 models. Newer ones avoid many of those words, so weigh the "Newer models" section more.
 
 ## 1. Variety and register: decide first
 
@@ -25,6 +25,14 @@ Percentages show AI replies, then human web pages from before 2021. Points marke
 - **Nominalstil.** *die Durchführung der Optimierung erfolgt durch* becomes *wir optimieren*. *Eine Entscheidung treffen* becomes *entscheiden*. This is also a human office habit: fix it where the register is wrong, and leave legal text alone.
 - *sowohl ... als auch* (11 / 3) for a plain *und*.
 
+**Newer models:**
+
+- **§1** Das ist kein Grund, darauf zu verzichten. Es ist ein Grund, es richtig zu machen.; keine fertige Lösung, sondern eine Grundlage.
+- **§4** Mein Rat:; Was ich daraus mitnehme:; Das klingt paradox, doch; Der Vorteil liegt darin, dass.
+- **§28** , also ist die Pflege unkompliziert; damit Sie genau wissen; Das entspricht einem Rückgang von; genug für einen großen Kaffee.
+- **§29** Wer X, der... Wer Y, der...; Trotzdem... Deshalb... Außerdem; Genau darin liegt.
+- **§30** Das erklärt die Wartezeit, rechtfertigt sie aber nicht; Das entspricht nicht unserem Anspruch; kein Mangel, sondern Teil des Charakters; Ich weiß, dass das nicht selbstverständlich ist.
+
 ## 3. English in disguise (§27)
 
 | Calque | German |
@@ -37,6 +45,8 @@ Percentages show AI replies, then human web pages from before 2021. Points marke
 | realisieren = realize | merken, erkennen |
 | auf das nächste Level heben | name the improvement |
 | Lassen Sie uns eintauchen | cut it |
+| an Mittwochen | mittwochs |
+| eine Oberfläche ist fühlbar | rau, glatt |
 | nicht wirklich = not really, everywhere | kaum, eigentlich nicht |
 | für zwei Jahre arbeiten (duration) | zwei Jahre (lang) arbeiten |
 

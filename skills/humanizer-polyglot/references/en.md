@@ -1,6 +1,6 @@
 # English
 
-Condensed from Humanizer 5.0.2 by Siqi Chen, with counts from `research/measurements.md`. Percentages show the share of AI replies, then of human web pages, that contain the form.
+Condensed from Humanizer 5.0.2 by Siqi Chen, with counts from this repo's `research/` folder, which you don't need to edit. Percentages show the share of AI replies, then of human web pages, that contain the form. The word figures come mostly from 2023 to 2025 models. Newer ones avoid many of those words, so weigh "Newer models" more.
 
 ## Watch for
 
@@ -15,6 +15,15 @@ Condensed from Humanizer 5.0.2 by Siqi Chen, with counts from `research/measurem
 - **§16** nestled in the heart of; breathtaking; groundbreaking; must-visit.
 - **§18** serves as; stands as; boasts; features.
 - **§22** Great question!; I hope this helps; feel free to; Want me to go deeper?
+
+## Newer models
+
+- **§1** The hard part wasn't X. It was Y.; on the floor, not just in the office.
+- **§4** The honest answer is; What I learned:; So when does it make sense?
+- **§28** so you can wash it without worry; That may sound small, but; This is a clear improvement.
+- **§29** If you'd like to wait... If you'd rather cancel...; how X works, where Y breaks, and what Z needs.
+- **§30** That explains what happened, but it doesn't excuse it.; and that's on us; We don't believe in overselling.
+- **Endings:** Come in, say hello, and let us...; I'd love to hear your experience in the comments.
 
 ## Leave alone
 

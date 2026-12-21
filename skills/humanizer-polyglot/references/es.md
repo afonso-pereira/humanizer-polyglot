@@ -1,6 +1,6 @@
 # Español
 
-Percentages show AI replies, then human web pages from before 2021. Points marked (HL) come from the separate measurements in `SametDemirtas/humanizer-lists`. See `research/measurements.md`.
+Percentages show AI replies, then human web pages from before 2021. Points marked (HL) come from the separate measurements in `SametDemirtas/humanizer-lists`. The method is in the repo's `research/` folder; you don't need it to edit. The word figures come mostly from 2023 to 2025 models. Newer ones avoid many of those words, so weigh the "Newer models" section more.
 
 ## 1. Variety and register: decide first
 
@@ -22,6 +22,14 @@ Percentages show AI replies, then human web pages from before 2021. Points marke
 - **§18** se erige como, se posiciona como, constituye. Use *es, tiene, hay*.
 - **§22** Aquí tienes (8 / 0.2); ¡Claro!; En resumen (9 / 0.2); Es importante destacar que (5 / 0.1); Recuerda que (5 / 0.7); Asegúrate de (5 / 0.2); Si quieres, puedo.
 
+**Newer models:**
+
+- **§1** No produce calor, sino que lo traslada, as an opening; un lugar para estar, no solo para atravesar.
+- **§4** La respuesta corta es que depende; Aprendimos tres cosas; con una idea sencilla:; conviene hacerse tres preguntas.
+- **§28** Es una mejora clara; No es una cifra espectacular, pero sí reveladora; Eso dice mucho sobre; justo lo que hace falta para un buen café.
+- **§29** Algunos no tenían... otros desconfiaban... y otros; Durante ese periodo... En paralelo... Al final; desde la bici de paseo hasta la de carretera; conviene pedir, as the ending.
+- **§30** y ahí está lo lindo; de toda la vida; Seguro que tiene arreglo.
+
 ## 3. English in disguise (§27)
 
 | Calque | Spanish |
@@ -37,6 +45,8 @@ Percentages show AI replies, then human web pages from before 2021. Points marke
 | en base a | según, a partir de |
 | aplicar a un trabajo | solicitar (Spain). Keep it in Latin America |
 | rojo, verde, y azul | rojo, verde y azul |
+| la respuesta corta es | cut it, and answer |
+| empezar en pequeño, everywhere | empezar poco a poco |
 
 Drop subject pronouns that Spanish leaves out: *Ella abrió la puerta. Ella miró* becomes *Abrió la puerta y miró*. A run of *fue realizado por* reads translated. Use the active, or *se* when there is no actor.
 

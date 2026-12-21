@@ -1,6 +1,6 @@
 # Français
 
-Percentages show AI replies, then human web pages from before 2021. See `research/measurements.md`.
+Percentages show AI replies, then human web pages from before 2021. The method is in the repo's `research/` folder; you don't need it to edit. The word figures come mostly from 2023 to 2025 models. Newer ones avoid many of those words, so weigh the "Newer models" section more.
 
 ## 1. Variety and register: decide first
 
@@ -23,6 +23,14 @@ Percentages show AI replies, then human web pages from before 2021. See `researc
 - **§22** Voici un exemple (17 / 2); Bien sûr !; En résumé (10 / 0.2); En conclusion (4 / 0); Il est important de noter que (4 / 0.1); Il convient de noter (2 / 0.1); Assurez-vous de (3 / 0.3); J'espère que cela vous aide; Si vous le souhaitez, je peux.
 - **Noun style.** *la mise en place de l'optimisation des processus* becomes *on a simplifié la procédure*. Administrative French does this too: fix it only where the register is wrong.
 
+**Newer models:**
+
+- **§1** La partie la plus difficile n'a pas été technique. Ce sont les clients.; un complément, pas une obligation; elle ne produit pas de chaleur : elle la déplace.
+- **§4** Ce que j'en retiens :; La réponse honnête :; Sur le papier, c'était simple. En pratique; la cause est la même :.
+- **§28** ce qui explique; ce qui limite; signe de; Cette baisse confirme; Ces échanges permettront de.
+- **§29** Certains rangeaient... D'autres n'avaient...; two courtesies in a row; two or three polished sentences in every section.
+- **§30** Nous aimons aussi transmettre; une petite irrégularité qui fait sa personnalité; Pour moi, la performance repose sur; Ensemble, faisons.
+
 ## 3. English in disguise (§27)
 
 | Calque | French |
@@ -39,6 +47,8 @@ Percentages show AI replies, then human web pages from before 2021. See `researc
 | prendre avantage de | profiter de |
 | opportunité, everywhere | occasion, possibilité |
 | J'espère que ce message vous trouve bien | cut it |
+| compatible lave-vaisselle | passe au lave-vaisselle |
+| foire aux sciences | fête de la science, expo-sciences |
 
 Trade loanwords (*feedback, brief, sprint*) stay when the reader uses them. Quebec often prefers French terms.
 

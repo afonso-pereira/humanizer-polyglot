@@ -14,7 +14,7 @@ An agent skill that rewrites AI-sounding text so it reads like the person who wr
 
 ## Small context
 
-The agent reads one shared file of about 1,500 words, then only the guide for the text's language, 450 to 1,200 words. Upstream loads about 3,500 words for English alone.
+The agent reads one shared file of about 1,900 words, then only the guide for the text's language, 600 to 1,450 words. Upstream loads about 3,500 words for English alone.
 
 ## What differs from upstream
 
@@ -23,6 +23,10 @@ The agent reads one shared file of about 1,500 words, then only the guide for th
 - European Portuguese keeps the writer's spelling norm, with pre-AO90 as the default when nothing settles it. A small script reports mixed norms, invented consonants (*producção*) and Brazilian forms.
 
 Method, tables and limits: [research/measurements.md](research/measurements.md).
+
+## Does it work?
+
+In a blind test on 28 unseen AI texts in seven varieties, critics preferred version 1.1 to the original in 19 and never preferred the original; the other 9 were left unchanged. The average "sounds human" score rose from 2.2 to 3.1 out of 5. Real human texts score about 4.8, so read the result yourself before you publish. The critics were AI agents, not people. Details, texts and verdicts: [research/agent-tests](research/agent-tests/README.md).
 
 ## Install
 
@@ -53,7 +57,7 @@ python3 skills/humanizer-polyglot/scripts/check_portuguese.py --norm pre text.md
 
 - It improves writing. It doesn't promise to pass AI detectors, and it doesn't tell you who wrote a text.
 - The Spanish, French, German and Italian guides have not been reviewed by native speakers. Corrections are welcome.
-- No blind preference test has been run yet.
+- No person has blind-tested it yet, only AI agents.
 
 ## License
 

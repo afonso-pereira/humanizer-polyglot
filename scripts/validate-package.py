@@ -39,8 +39,8 @@ linked = set(re.findall(r"`references/([\w-]+\.md)`", skill))
 present = {p.name for p in (SKILL_DIR / "references").glob("*.md")}
 if linked != present:
     problems.append(f"SKILL.md and references/ differ: {sorted(linked ^ present)}")
-if len(skill.split()) > 1800:
-    problems.append("Keep SKILL.md at 1,800 words or fewer")
+if len(skill.split()) > 1900:
+    problems.append("Keep SKILL.md at 1,900 words or fewer")
 for path in sorted((SKILL_DIR / "references").glob("*.md")):
     text = path.read_text(encoding="utf-8")
     if len(text.split()) > 1500:
