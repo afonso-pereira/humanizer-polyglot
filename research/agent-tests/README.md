@@ -77,6 +77,34 @@ The version was then frozen and tested once. [The protocol](round-4/PROTOCOL.md)
 - **Edits still lose detail.** Critics noted small losses in most rebuilt texts, such as "sometimes", "typically" or a minor point.
 - There was one editor and one critic per language, so small differences mean little.
 
+## Round 5: European Portuguese, on published datasets
+
+Round 4 had only Claude Haiku texts in European Portuguese, and the skill left them alone. This round used texts from other sources, still with version 1.2.1:
+
+- answers by EuroLLM, AMALIA and Claude Sonnet 4.6 in [Lusopol](https://huggingface.co/datasets/amalia-llm/lusopol) (CC BY 4.0), and writing tasks by Gemma 3 27B in [Persona Instruction Following](https://huggingface.co/datasets/amalia-llm/persona_instruction_following), both from the AMALIA project;
+- news by GPT-4o, Mistral Large and Llama 3.3 70B, with the Portuguese newspaper articles they were modelled on, from [Rodrigues' dataset](https://github.com/flaviarodrigues2/article-llms-misinformation) (only the set based on true news);
+- Portuguese web pages from before 2021.
+
+Half the texts were for finding a weakness and half were sealed. In the first half, 1.2.1 edited 19 of 20 AI texts and changed one word in one of 8 human texts. **There was nothing to fix, so the skill stayed the same** and the sealed half was run once, with two blind critics per text ([protocol](round-5/PROTOCOL.md)).
+
+| Human score, mean of two critics | Unedited | Humanizer 5.0.2 | 1.2.1 | Judgements for 1.2.1 / 5.0.2 |
+|---|---|---|---|---|
+| GPT-4o news (8) | 1.00 | 2.38 | 2.88 | 14 / 2 |
+| Mistral Large news (8) | 1.00 | 2.25 | 2.81 | 14 / 2 |
+| Claude Sonnet 4.6 answers (5) | 1.00 | 1.00 | 2.40 | 10 / 0 |
+| Gemma 3 27B writing (6) | 1.00 | 2.25 | 2.17 | 5 / 7 |
+| All 27 AI texts | 1.00 | 2.06 | 2.61 | 43 / 11 |
+| 12 human texts | 5.00 | 5.00 | 5.00 | |
+
+- The two critics agreed on 26 of the 27 AI texts: 1.2.1 in 21, Humanizer 5.0.2 in 5.
+- Errors per AI text fell from 5.2 to 2.8 with 5.0.2 and to 1.6 with 1.2.1. Many were Brazilian forms in texts meant to be European.
+- 1.2.1 left 10 of the 12 human texts unchanged and fixed slips in the other two. Critics preferred both fixes.
+- With Gemma's writing tasks it did no better than 5.0.2.
+- These AI texts are easy to spot. Round 4 still stands for tidy, specific texts: the skill leaves many of those alone.
+- Edits still drop minor points. Critics noted something missing in 37 of 54 judgements, against 47 for 5.0.2.
+
+The texts aren't copied here because some sources state no licence. `split.py` rebuilds the draw and `scores.json` has every score.
+
 ## What the tests changed
 
 - "Leave it" now needs evidence of a person.
@@ -86,7 +114,7 @@ The version was then frozen and tested once. [The protocol](round-4/PROTOCOL.md)
 
 ## Limits
 
-- Editors and critics are all Claude models, and so are the writers outside round 4. They may share blind spots, and critics may favour shorter texts.
+- Editors and critics are all Claude models, and so are the writers of rounds 1 to 3. They may share blind spots, and critics may favour shorter texts.
 - Critics aren't native readers. No person has judged these texts yet.
 - 28 texts is a small sample: four per variety.
 - Edited texts still read closer to a model than to a person: 3.07 out of 5, against 4.8 for real human text.

@@ -3,7 +3,8 @@
 ## 1.2.1
 
 - The "Newer models" lists quoted phrases from the test texts, many of them seen in a single text. They now describe the move, with general examples.
-- Tested once on 36 new AI texts, 24 of them by OpenAI models, and changed nothing afterwards. The gain over Humanizer 5.0.2 held in English and Brazilian Portuguese. In European Portuguese the skill left almost every text alone, so that test shows nothing.
+- Tested once on 36 new AI texts, 24 of them by OpenAI models, and changed nothing afterwards. The gain over Humanizer 5.0.2 held in English and Brazilian Portuguese. In European Portuguese the skill left almost every text alone.
+- Tested the same version on 39 European Portuguese texts from published datasets. It beat 5.0.2 in 21 of 27 AI texts and lost 5, and the 12 human texts kept their score.
 - Added rules against overfitting to `AGENTS.md`.
 
 ## 1.2.0
